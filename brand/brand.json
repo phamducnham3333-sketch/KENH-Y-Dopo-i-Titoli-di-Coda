@@ -1,0 +1,72 @@
+{
+  "channel": "Dopo i Titoli di Coda",
+  "source": "Bộ nhận diện tập 1 (chủ kênh) + các luật chủ kênh duyệt ngày 07/12/2026. Xem brand/README.md.",
+  "canvas": [1920, 1080],
+  "fps": 30,
+  "colors": {
+    "bg_center": "#5E1C22",
+    "bordeaux_dark": "#1C070A",
+    "bordeaux": "#6B1E23",
+    "gold": "#D6AF5A",
+    "gold_box": "#C9A14A",
+    "gold_line2": "#8A6E34",
+    "ivory": "#ECDEBA",
+    "ink": "#280A0E"
+  },
+  "fonts": {
+    "display": ["PlayfairDisplay-VF.ttf", "ExtraBold"],
+    "display_italic": ["PlayfairDisplay-Italic-VF.ttf", "Black Italic"],
+    "text": ["Lora-VF.ttf", "Medium"],
+    "text_italic": ["Lora-Italic-VF.ttf", "Italic"],
+    "thumb": ["Anton-Regular.ttf", null]
+  },
+  "font_features": ["lnum"],
+  "text_min_px": 40,
+  "sizes": {
+    "name": 96,
+    "role": 52,
+    "quote": 50,
+    "portrait_line1": 92,
+    "portrait_line2": 270,
+    "counter_number": 220,
+    "counter_label": 54,
+    "title": 88,
+    "label": 50,
+    "grid_label": 52,
+    "badge": 40
+  },
+  "screen_frame": false,
+  "photo_border_px": 10,
+  "background": {"velvet_radius": 0.62, "velvet_power": 1.4, "grain": 2.2},
+  "motion": {
+    "min_move_sec": 3.0,
+    "amp_large": 0.10,
+    "amp_small": 0.06,
+    "small_px": 950,
+    "cover_ratio": 1.3,
+    "cycle": ["zoom_in", "pan_left", "zoom_out", "pan_right", "pan_up", "pan_down"],
+    "crossfade_sec": 0.3,
+    "scene_crossfade_sec": 0.25
+  },
+  "typewriter_cps": {"portrait": 18, "quote": 22},
+  "sfx": {
+    "dir": "sfx",
+    "line": {"file": "sfx_typewriter_line.mp3", "offset": 0.0, "gain": 1.0, "fade": 0.12, "trim_lead": true},
+    "tick": {"file": "sfx_counter_tick.mp3", "offset": -0.13, "gain": 1.0},
+    "whoosh": {"file": "sfx_text_whoosh.mp3", "offset": -0.10, "gain": 0.6},
+    "audible_db": -40,
+    "gap_after_line_sec": 0.25
+  },
+  "music": {
+    "track": "Precious Memories - Shane Ivers (Silverman Sound), CC BY 4.0",
+    "credit": "Musica: Precious Memories by Shane Ivers - https://www.silvermansound.com\nLicenza: Creative Commons Attribution 4.0 - https://creativecommons.org/licenses/by/4.0/",
+    "under_voice": 0.12,
+    "intro_sec": 5,
+    "intro_outro": 0.30,
+    "memoriam": 0.07,
+    "loop_crossfade_sec": 2.5
+  },
+  "end_screen_sec": 20,
+  "first_face_sec": 3,
+  "clip_max_sec": 5
+}

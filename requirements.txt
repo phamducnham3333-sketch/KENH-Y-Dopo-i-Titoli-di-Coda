@@ -1,0 +1,5 @@
+numpy>=1.26
+pillow>=10.3
+openpyxl>=3.1
+pytest>=8
+# hệ thống: ffmpeg + ffprobe

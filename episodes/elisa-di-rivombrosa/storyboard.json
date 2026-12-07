@@ -1,0 +1,45 @@
+{
+  "episode": "elisa-di-rivombrosa",
+  "title": "Elisa di Rivombrosa – che fine hanno fatto gli attori oggi",
+  "source": "source.json",
+  "audio": "audio_local/voice.mp3",
+  "music": "audio_local/precious-memories.mp3",
+  "assets_dir": "assets",
+  "full_episode": false,
+  "end": 60.3,
+  "note": "1 phút đầu, chủ kênh duyệt bản v11 ngày 07/12/2026. Mốc cắt lấy từ khoảng lặng (scripts/cut_points.py).",
+  "scenes": [
+    {"row": 1, "start": 0.0, "end": 3.2, "layout": "portrait_text", "side": "A", "at": 0.15,
+     "image": "MV5BNDVhNWUzOTMtNjQ4YS00OWJjLTk0NWQtNWVmOTA4MTM1MzFiXkEyXkFqcGc@._V1_ (1).jpg",
+     "people": ["Alessandro Preziosi", "Vittoria Puccini"], "text": "17 DICEMBRE 2003"},
+    {"row": 2, "start": 3.2, "end": 13.9, "layout": "shots", "shots": [
+      {"image": "Vittoria-Puccini-Alessandro-Preziosi-Elisa-di-Rivombrosa-1000x600.webp", "people": ["Vittoria Puccini", "Alessandro Preziosi"]},
+      {"image": "castello-di-aglie.jpg", "people": []}]},
+    {"row": 3, "start": 13.9, "end": 17.1, "layout": "counter", "target": 12000000, "label": "DI SPETTATORI",
+     "text": "12.000.000 DI SPETTATORI"},
+    {"row": 4, "start": 17.1, "end": 21.3, "layout": "then_now", "labels": ["2003", "OGGI"],
+     "old": {"image": "Il-conte-Fabziio-Ristori-e1685881869495.jpg", "people": ["Alessandro Preziosi"]},
+     "new": {"image": "ale-preziosi-1200x675.avif", "people": ["Alessandro Preziosi"]}},
+    {"row": 5, "start": 21.3, "end": 24.3, "layout": "quote", "image": "alessandro-preziosi.jpg",
+     "people": ["Alessandro Preziosi"], "text": "«Non rifarei Elisa di Rivombrosa»"},
+    {"row": 6, "start": 24.3, "end": 32.1, "layout": "shots", "note": "Bảng ghi chuyển đen trắng, bỏ vì hai người còn sống (luật kênh).", "shots": [
+      {"image": "MV5BYjFjYzIyMjAtMjI0Mi00M2VmLWI2MGUtZGFjOGVkYzY1MjAzXkEyXkFqcGc@._V1_.jpg", "people": ["Alessandro Preziosi", "Vittoria Puccini"]},
+      {"image": "69274773700ba.jpeg", "people": ["Alessandro Preziosi", "Vittoria Puccini"]}]},
+    {"row": 7, "start": 32.1, "end": 39.5, "layout": "shots", "shots": [
+      {"image": "d59f36536ac7adb2de5e0f1dcbf25439.jpg", "people": ["Cesare Bocci"]},
+      {"image": "163445234_ebbc4d.jpg", "people": ["Jane Alexander"]},
+      {"image": "Luca Ward.jpg", "people": ["Luca Ward"]},
+      {"image": "Angelo-Buondio-in-Elisa-di-Rivombrosa-1-compressed.jpg", "people": ["Pierluigi Coppola"]}]},
+    {"row": 8, "start": 39.5, "end": 50.2, "layout": "versus", "title": "ELISA O LUCREZIA?", "text": "ELISA O LUCREZIA?",
+     "labels": ["Elisa", "Lucrezia"],
+     "left": {"image": "puccini_03.jpg", "people": ["Vittoria Puccini"]},
+     "right": {"image": "images (1).jpg", "crop": [0, 0, 0.72, 0.8], "people": ["Jane Alexander"]},
+     "after": {"image": "203.jpg", "people": ["Jane Alexander", "Vittoria Puccini"]}},
+    {"row": 9, "start": 50.2, "end": 54.4, "layout": "like", "shots": [
+      {"image": "images (55).jpg", "people": ["Alessandro Preziosi", "Vittoria Puccini"]},
+      {"image": "images (56).jpg", "people": ["Alessandro Preziosi", "Vittoria Puccini"]}]},
+    {"row": 10, "start": 54.4, "end": 60.3, "layout": "name_card", "side": "B", "solo": true,
+     "image": "Antonio-Ceppi-Cesare-Bocci.webp", "crop": [0, 0, 0.5, 1], "people": ["Cesare Bocci"],
+     "name": "CESARE BOCCI", "role": "dottor Antonio Ceppi", "text": "CESARE BOCCI\ndottor Antonio Ceppi"}
+  ]
+}

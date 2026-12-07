@@ -1,0 +1,108 @@
+# AGENTS.md: luật làm video kênh «Dopo i Titoli di Coda»
+
+Đọc file này trước khi đụng vào bất kỳ tập nào. Mọi luật ở đây đã được chủ kênh duyệt; không tự ý đổi.
+Kênh YouTube tiếng Ý: diễn viên các phim truyền hình Ý cũ giờ ra sao. Giọng đọc ElevenLabs, ảnh thật, dựng bằng Python.
+
+## 0. Cách làm việc với chủ kênh
+
+- Trả lời tiếng Việt, ngắn gọn. Chủ kênh không muốn bị hỏi chi tiết nhỏ: tự quyết theo luật dưới đây rồi báo.
+- Khi chủ kênh nói «trao đổi», «làm ảnh trước», «duyệt trước»: chỉ gửi ảnh tĩnh/đề xuất, KHÔNG dựng video cho đến khi được đồng ý.
+- Mỗi góp ý của chủ kênh thành luật: ghi vào mục «Nhật ký luật» cuối file này, sửa `brand/brand.json` hoặc engine, và thêm test trong `tests/test_rules.py`. Không sửa riêng một tập rồi quên.
+- Nhận diện ảnh chỉ bằng tên file, chú thích, logo phim, trang phục. Không dùng nhận dạng khuôn mặt. Ảnh không chắc là ai: hỏi chủ kênh, không đoán.
+
+## 1. Quy trình một tập
+
+1. Chủ kênh gửi bảng phân cảnh `.xlsx` (tab Nhân vật / Cảnh dựng / Hướng dẫn), `ảnh.zip`, giọng đọc `.mp3`.
+2. `python scripts/import_xlsx.py <bảng.xlsx> episodes/<tập>/source.json`
+3. Giải nén ảnh vào `episodes/<tập>/assets/`, audio vào `episodes/<tập>/audio_local/` (hai thư mục này không commit).
+4. `python scripts/contact_sheet.py episodes/<tập>/assets episodes/<tập>/review`: xem bảng ảnh, chọn ảnh từng dòng.
+5. `python scripts/cut_points.py episodes/<tập>/audio_local/voice.mp3`: mốc cắt cảnh đặt trong khoảng lặng, không cắt giữa câu.
+6. Viết `episodes/<tập>/storyboard.json` (mẫu: `episodes/elisa-di-rivombrosa/storyboard.json`).
+7. `python scripts/preflight.py episodes/<tập>/storyboard.json`: phải 0 lỗi. Cảnh báo thì đọc và ghi lý do vào `note` của cảnh.
+8. Gửi ảnh tĩnh để duyệt: `python -m engine.render <storyboard> --out out/x.mp4 --stills out/stills` (hoặc `--start/--end` cho một đoạn).
+9. Dựng: `python -m engine.render episodes/<tập>/storyboard.json --out out/<ten-file>.mp4`
+10. `python scripts/qa_check.py out/<ten-file>.mp4 --storyboard episodes/<tập>/storyboard.json`: phải 0 lỗi.
+11. `python -m pytest -q tests` trước mỗi commit.
+
+## 2. Nhận diện (chi tiết: `brand/README.md`, số liệu: `brand/brand.json`)
+
+- 1920×1080, 30 fps, h264 crf 18, aac 192k. Đỉnh âm ≤ -1 dB (engine có limiter).
+- Nền nhung đỏ bordeaux toả tròn (#5E1C22 → #1C070A), hạt nhẹ. **Không có khung vàng quanh màn hình.**
+- Ảnh đặt trên nền nhung: viền ngà #ECDEBA 10 px.
+- Màu: vàng chữ #D6AF5A, vàng hộp/đường #C9A14A, vàng tối #8A6E34, ngà #ECDEBA, nhãn bordeaux #6B1E23, mực #280A0E.
+- Font (chỉ font của kênh trong `brand/fonts/`):
+  - Playfair Display ExtraBold: tên người, số lớn, tiêu đề.
+  - Lora Medium: vai diễn, chú thích, dòng chữ đánh máy.
+  - Lora Italic 50 px: câu trích dẫn.
+  - Anton: chỉ dùng cho thumbnail.
+- Chữ nhỏ nhất 40 px (engine báo lỗi nếu nhỏ hơn). Số luôn dùng kiểu số thẳng hàng (OpenType `lnum`), engine bật sẵn.
+
+## 3. Chuyển động ảnh
+
+- Ảnh trên nền nhung (poster, ảnh dọc, ảnh nhỏ, thẻ tên, ảnh ghép xưa/nay, versus) **luôn đứng im**.
+- Ảnh tràn màn hình (tỉ lệ ≥ 1.3) chỉ chuyển động khi hiện ≥ 3 giây. Hiện dưới 3 giây: đứng im.
+- Ảnh tràn chuyển động luân phiên: zoom in, pan trái, zoom out, pan phải, pan lên, pan xuống.
+  Biên độ 10% với ảnh ≥ 950 px rộng, 6% với ảnh nhỏ hơn. Resize subpixel, không được rung.
+- Chuyển cảnh: hoà 0.25 s giữa cảnh, 0.3 s giữa các ảnh trong một cảnh.
+
+## 4. Bố cục (engine/layouts.py)
+
+| Bố cục | Dùng khi | Cách hiện |
+|---|---|---|
+| `shots` | ảnh minh hoạ theo lời đọc | 1 ảnh hoặc chuỗi ảnh, luật chuyển động mục 3 |
+| `portrait_text` | ảnh dọc + chữ (ngày tháng, sự kiện) | A: ảnh trái chữ phải, B: ngược lại, **luân phiên A/B**. Ảnh đứng im 700×900. Dòng 1 Lora Medium 92 đánh máy 18 ký tự/s; vạch vàng; dòng 2 Playfair ExtraBold 270 trồi lên sau khi tiếng gõ dứt + 0.25 s |
+| `counter` | con số lớn | số chạy, dừng ở 1.65 s cùng tiếng tick; nhãn mờ dần hiện sau, không âm thanh |
+| `then_now` | xưa và nay | 2 ô ảnh đứng im trượt vào, nhãn hộp #6B1E23 |
+| `quote` | câu nói | Lora Italic 50 đánh máy 22 ký tự/s |
+| `versus` | A hay B? | tiêu đề có «?» vàng, 2 ô ảnh viền ngà, không có chữ «o» giữa hai ảnh, sau đó ảnh lớn |
+| `like` | kêu gọi thích | chuỗi ảnh + nhãn «MI PIACE» |
+| `name_card` | lần đầu giới thiệu một diễn viên | **chỉ ảnh của đúng người đó** (`solo: true`), viền ngà, A/B luân phiên; cả khối trượt từ trái 40 px + mờ dần 0.5 s, một tiếng whoosh |
+
+Chữ trên màn hình phải khớp đúng cột chữ của bảng phân cảnh (preflight kiểm). `portrait_text` có thể tách dòng bằng `line1`/`line2`.
+
+## 5. Âm thanh hiệu ứng (brand/sfx/)
+
+- **Không bao giờ hai hiệu ứng kêu chồng nhau.** Engine đo đoạn nghe được (> -40 dB) của từng tiếng và từ chối dựng nếu chồng.
+- Chữ đánh máy: `sfx_typewriter_line`, cắt đúng bằng thời gian gõ + mờ 0.12 s (bỏ đoạn lặng đầu).
+- Số chạy: `sfx_counter_tick` (lệch -0.13 s để tick khớp lúc số dừng). Chữ bên dưới số: không âm thanh.
+- Chữ/khối trượt vào: `sfx_text_whoosh` (lệch -0.10 s, âm lượng 0.6).
+- Nếu hai thành phần hiện cùng lúc thì cho hiện thành một khối, một tiếng. Hai thành phần khác nhau thì hiện lần lượt, mỗi cái một tiếng, không chồng.
+- Không dùng tiếng «ding». Không dùng `sfx_typewriter_key` (tiếng từng phím).
+
+## 6. Nhạc nền
+
+- Precious Memories (Shane Ivers, CC BY 4.0), ghi credit trong mô tả video. Không bao giờ dùng nhạc phim gốc.
+- Âm lượng: 0.12 dưới giọng; 0.30 ở phần mở đầu và 20 s cuối; 0.07 ở cảnh tưởng niệm (`memoriam`). Lặp có hoà 2.5 s.
+- File nhạc đặt tại `episodes/<tập>/audio_local/precious-memories.mp3` (không commit).
+
+## 7. An toàn nội dung (preflight chặn)
+
+- Không ảnh con cái, vợ/chồng của diễn viên (đánh dấu `"family": true` nếu lỡ có, preflight chặn).
+- Không ảnh do AI tạo/khôi phục/nâng cấp/tô màu (tên file có «khôi phục», «phục hồi», «restored», «upscale»… bị chặn; đánh dấu `"ai": true` nếu biết).
+- Không logo Rai/Mediaset/Canale 5/Italia 1, không watermark, chữ ký, ảnh ghép «ieri e oggi» của trang khác: phải `crop` bỏ (`"logo": true` đánh dấu ảnh cần cắt).
+- Clip phim gốc tối đa 5 s, tắt tiếng.
+- Không bao giờ làm người còn sống trông như đã mất: không đen trắng, không nến, không «In memoria». Đen trắng (`"bw": true`) và `memoriam` chỉ cho người đã mất theo tab Nhân vật.
+- Không nội dung chính trị.
+- 3 giây đầu phải có khuôn mặt diễn viên.
+
+## 8. Xuất bản
+
+- Tên file: chữ thường, không dấu, nối bằng gạch ngang, ví dụ `elisa-di-rivombrosa-che-fine-hanno-fatto-gli-attori-oggi.mp4`.
+- Tập đầy đủ (`"full_episode": true`): end screen 20 s ở cuối (bố cục chưa thiết kế: phải gửi chủ kênh duyệt trước).
+- Thumbnail theo `brand/README.md` mục Thumbnail (Anton, ảnh trước/sau, câu móc trong hộp vàng).
+
+## Nhật ký luật (góp ý của chủ kênh → luật)
+
+| Ngày | Góp ý | Luật |
+|---|---|---|
+| 07/12/2026 | Ảnh poster nhỏ bị rung/chuyển động | Ảnh trên nền nhung luôn đứng im; resize subpixel |
+| 07/12/2026 | «Số 0 ở giữa 2 ảnh để làm gì?» | versus không có chữ «o» giữa hai ảnh |
+| 07/12/2026 | Ảnh lớn hiện lâu không chuyển động, ảnh hiện ngắn lại chuyển động | Ảnh tràn ≥ 3 s mới chuyển động, chu kỳ 6 kiểu |
+| 07/12/2026 | Người có tên thì dùng thẻ tên | name_card, chỉ ảnh của đúng người đó |
+| 07/12/2026 | Bỏ khung vàng ngoài cùng | `screen_frame: false` |
+| 07/12/2026 | Hai bố cục ảnh dọc + chữ dùng luân phiên, chữ đánh máy, dùng font kênh | portrait_text A/B, typewriter, font trong brand/fonts |
+| 07/12/2026 | Chữ quá bé, không cân đối | chữ tối thiểu 40 px, dòng lớn 270 px |
+| 07/12/2026 | Chữ đánh máy dùng `sfx_typewriter_line` | một tiếng cho cả dòng, cắt theo thời gian gõ |
+| 07/12/2026 | Âm thanh không được ra cùng lúc | kiểm tra chồng âm trong engine, chặn khi dựng |
+| 07/12/2026 | Số chạy chỉ dùng `sfx_counter_tick`, chữ dưới không âm thanh | counter: tick, nhãn im lặng |
+| 07/12/2026 | Thẻ tên: trượt và mờ dần, cả khối một lần | name_card trượt 40 px + mờ 0.5 s, một whoosh |

@@ -1,0 +1,1334 @@
+{
+ "source_file": "sb.xlsx",
+ "cast": [
+  {
+   "name": "Cesare Bocci",
+   "role": "dottor Antonio Ceppi",
+   "life": "1957 –",
+   "alive": true,
+   "status": "Còn sống (69)",
+   "notes": ""
+  },
+  {
+   "name": "Kaspar Capparoni",
+   "role": "conte Giulio Drago",
+   "life": "1964 –",
+   "alive": true,
+   "status": "Còn sống (62)",
+   "notes": "⚠️ KHÔNG ảnh vợ/con."
+  },
+  {
+   "name": "Jane Alexander",
+   "role": "marchesa Lucrezia Van Necker",
+   "life": "1972 –",
+   "alive": true,
+   "status": "Còn sống",
+   "notes": "Đừng nhầm với nữ diễn viên Mỹ Jane Alexander (sinh 1939)."
+  },
+  {
+   "name": "Philippe Leroy",
+   "role": "re Carlo Emanuele III",
+   "life": "1930 – 2024",
+   "alive": false,
+   "status": "✝ 1/6/2024 (93t)",
+   "notes": "Không dùng ảnh lúc ốm hoặc đám tang."
+  },
+  {
+   "name": "Corrado Solari",
+   "role": "viên chức tay sai của Ranieri",
+   "life": "khoảng 1947 – 2026",
+   "alive": false,
+   "status": "✝ 6/2026 (79t)",
+   "notes": "Ảnh nhận diện ít, kiểm tra kỹ tên trên trang nguồn."
+  },
+  {
+   "name": "Fiorenza Marchegiani",
+   "role": "Cristinella di Conegliano",
+   "life": "1953 – 2026",
+   "alive": false,
+   "status": "✝ 8/2026 (73t)",
+   "notes": "Không dùng ảnh lúc ốm."
+  },
+  {
+   "name": "Luca Ward",
+   "role": "duca Ottavio Ranieri",
+   "life": "1960 –",
+   "alive": true,
+   "status": "Còn sống (66)",
+   "notes": "KHÔNG dùng hình phim Gladiator/Bond/Notting Hill."
+  },
+  {
+   "name": "Pierluigi Coppola",
+   "role": "Angelo Buondio (người chăn ngựa)",
+   "life": "1977 –",
+   "alive": true,
+   "status": "Còn sống",
+   "notes": "Chỉ dùng ảnh anh ấy công bố; không ảnh đời tư."
+  },
+  {
+   "name": "Vittoria Puccini",
+   "role": "Elisa Scalzi",
+   "life": "1981 –",
+   "alive": true,
+   "status": "Còn sống",
+   "notes": "⚠️ NHẠY CẢM: KHÔNG ảnh con gái, KHÔNG ảnh đời thường với Preziosi hay người yêu hiện tại."
+  },
+  {
+   "name": "Alessandro Preziosi",
+   "role": "conte Fabrizio Ristori",
+   "life": "1973 –",
+   "alive": true,
+   "status": "Còn sống (53)",
+   "notes": "⚠️ NHẠY CẢM: KHÔNG ảnh con gái, KHÔNG ảnh đời thường với Puccini. KHÔNG dùng clip Belve."
+  }
+ ],
+ "rows": [
+  {
+   "row": 1,
+   "it": "Diciassette dicembre duemilatré.",
+   "vi": "Ngày 17 tháng 12 năm 2003.",
+   "need": "Poster / ảnh quảng bá Elisa di Rivombrosa 2003",
+   "screen_text": "17 DICEMBRE 2003",
+   "kind": "POSTER",
+   "count": 1,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Elisa+di+Rivombrosa+2003+locandina"
+   ],
+   "notes": "Chữ hiện theo nhịp đọc ngày tháng."
+  },
+  {
+   "row": 2,
+   "it": "Su Canale 5 comincia una storia ambientata nel Piemonte del Settecento: una serva, un conte e un amore che nessuno, a corte, avrebbe permesso.",
+   "vi": "Trên Canale 5 bắt đầu một câu chuyện lấy bối cảnh Piemonte thế kỷ 18: một cô hầu gái, một bá tước, và một tình yêu mà triều đình không bao giờ cho phép.",
+   "need": "1) Elisa và Fabrizio trong trang phục thế kỷ 18 (ảnh phim)\n2) Toàn cảnh dinh thự Rivombrosa trong phim",
+   "screen_text": "",
+   "kind": "CŨ",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Vittoria+Puccini+Alessandro+Preziosi+Elisa+di+Rivombrosa",
+    "2) https://www.google.com/search?tbm=isch&q=Elisa+di+Rivombrosa+villa+castello+scena"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~5s. Zoom in chậm."
+  },
+  {
+   "row": 3,
+   "it": "Arriverà a dodici milioni di spettatori.",
+   "vi": "Phim sẽ đạt tới 12 triệu khán giả.",
+   "need": "—",
+   "screen_text": "12.000.000 DI SPETTATORI",
+   "kind": "CHỮ",
+   "count": 0,
+   "links": [],
+   "notes": "Số đếm nhảy lên tới 12.000.000."
+  },
+  {
+   "row": 4,
+   "it": "Ventidue anni dopo, l'uomo che era il conte Fabrizio si siede davanti a una",
+   "vi": "22 năm sau, người từng đóng bá tước Fabrizio ngồi trước ống kính và nói:",
+   "need": "1) Fabrizio 2003\n2) Preziosi hiện nay",
+   "screen_text": "",
+   "kind": "GHÉP\nCŨ | MỚI",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Alessandro+Preziosi+Fabrizio+Ristori",
+    "2) https://www.google.com/search?tbm=isch&q=Alessandro+Preziosi+2025"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~3s. ⚠️ 3 GIÂY ĐẦU của hook phải có mặt người. Trượt ngang cũ → mới."
+  },
+  {
+   "row": 5,
+   "it": "telecamera e dice: «Non rifarei Elisa di Rivombrosa».",
+   "vi": "«Tôi sẽ không đóng lại Elisa di Rivombrosa».",
+   "need": "Preziosi cận mặt (ảnh báo chí 2025, KHÔNG dùng clip Belve)",
+   "screen_text": "«Non rifarei Elisa di Rivombrosa»",
+   "kind": "MỚI",
+   "count": 1,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Alessandro+Preziosi+2025+intervista"
+   ],
+   "notes": "Câu trích chữ TRẮNG nghiêng, giữa màn hình."
+  },
+  {
+   "row": 6,
+   "it": "E né lui né la sua Elisa sono mai più tornati a Rivombrosa.",
+   "vi": "Và cả anh lẫn Elisa của anh đều không bao giờ trở lại Rivombrosa nữa.",
+   "need": "Elisa và Fabrizio trong phim, chuyển dần đen trắng",
+   "screen_text": "",
+   "kind": "CŨ",
+   "count": 1,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Elisa+e+Fabrizio+Rivombrosa"
+   ],
+   "notes": "Fade sang đen trắng."
+  },
+  {
+   "row": 7,
+   "it": "Oggi vi racconto perché. E vi racconto che cosa è successo, dopo, a tutti gli altri.",
+   "vi": "Hôm nay tôi kể các bạn nghe vì sao. Và kể cả chuyện gì đã xảy ra sau đó với tất cả những người khác.",
+   "need": "1) Ceppi\n2) Lucrezia\n3) Ranieri\n4) Angelo",
+   "screen_text": "",
+   "kind": "DÙNG LẠI / CŨ",
+   "count": 4,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Cesare+Bocci+Elisa+di+Rivombrosa",
+    "2) https://www.google.com/search?tbm=isch&q=Jane+Alexander+Lucrezia",
+    "3) https://www.google.com/search?tbm=isch&q=Luca+Ward+Ranieri+Rivombrosa",
+    "4) https://www.google.com/search?tbm=isch&q=Pierluigi+Coppola+Angelo+Buondio"
+   ],
+   "notes": "4 ảnh, mỗi ảnh ~2s. Mỗi ảnh khoảng 1,5 giây."
+  },
+  {
+   "row": 8,
+   "it": "Prima però una domanda, da scrivere nei commenti: voi, all'epoca, stavate con Elisa o con la marchesa Lucrezia? Tenete a mente la risposta, perché alla fine ci torniamo.",
+   "vi": "Nhưng trước hết là một câu hỏi để các bạn viết vào bình luận: hồi đó các bạn đứng về phía Elisa hay nữ hầu tước Lucrezia? Hãy nhớ câu trả lời, vì cuối video ta sẽ quay lại.",
+   "need": "1) Elisa\n2) Lucrezia\n3) Elisa và Lucrezia cùng khung hình trong phim",
+   "screen_text": "ELISA O LUCREZIA?",
+   "kind": "GHÉP\nCŨ",
+   "count": 3,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Vittoria+Puccini+Elisa+Scalzi",
+    "2) https://www.google.com/search?tbm=isch&q=Jane+Alexander+Lucrezia+Van+Necker",
+    "3) https://www.google.com/search?tbm=isch&q=Elisa+Lucrezia+Rivombrosa+scena"
+   ],
+   "notes": "3 ảnh, mỗi ảnh ~4s. Dấu ? vàng. ⚠️ Nghe lại 0:39–0:42: có thể có tiếng thừa «grazie ciao»."
+  },
+  {
+   "row": 9,
+   "it": "E se questo viaggio vi fa piacere, un like mi aiuta tantissimo.",
+   "vi": "Và nếu chuyến đi này làm bạn vui, một lượt thích giúp tôi rất nhiều.",
+   "need": "1) Ảnh nhóm cast\n2) Ảnh nhóm cast mùa 2",
+   "screen_text": "",
+   "kind": "CŨ",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Elisa+di+Rivombrosa+cast",
+    "2) https://www.google.com/search?tbm=isch&q=Elisa+di+Rivombrosa+seconda+serie+cast"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~3s. Biểu tượng like nhỏ góc phải. ⚠️ Nghe lại ~0:57: có thể có «ciao» thừa."
+  },
+  {
+   "row": 10,
+   "it": "Cominciamo dal medico. Il dottor Antonio Ceppi aveva perso il titolo nobiliare per aver sposato una donna del popolo, ed era rimasto l'amico più fedele di Elisa e Fabrizio.",
+   "vi": "Bắt đầu từ vị bác sĩ. Bác sĩ Antonio Ceppi đã mất tước hiệu quý tộc vì cưới một phụ nữ thường dân, và là người bạn trung thành nhất của Elisa và Fabrizio.",
+   "need": "1) Bocci vai bác sĩ Ceppi\n2) Ceppi cùng Elisa trong phim\n3) Ceppi cận mặt trong phim",
+   "screen_text": "CESARE BOCCI\ndottor Antonio Ceppi",
+   "kind": "CŨ",
+   "count": 3,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Cesare+Bocci+Antonio+Ceppi+Rivombrosa",
+    "2) https://www.google.com/search?tbm=isch&q=Ceppi+Elisa+Rivombrosa+scena",
+    "3) https://www.google.com/search?tbm=isch&q=dottor+Ceppi+Cesare+Bocci"
+   ],
+   "notes": "3 ảnh, mỗi ảnh ~4s. Tên VÀNG to, vai TRẮNG nhỏ góc dưới trái."
+  },
+  {
+   "row": 11,
+   "it": "Lo interpretava Cesare Bocci. Anni dopo, ha detto qual era per lui la scena più dura di",
+   "vi": "Người đóng vai này là Cesare Bocci. Nhiều năm sau, ông kể cảnh khó nhất với ông trong cả bộ phim:",
+   "need": "1) Bocci đầu thập niên 2000\n2) Bocci thời quay Rivombrosa (sự kiện 2004)",
+   "screen_text": "",
+   "kind": "CŨ",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Cesare+Bocci+2003",
+    "2) https://www.google.com/search?tbm=isch&q=Cesare+Bocci+2004"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~4s. —"
+  },
+  {
+   "row": 12,
+   "it": "tutta la serie: la morte di Fabrizio. Pioggia battente, urla, una corsa giù per le scale.",
+   "vi": "cái chết của Fabrizio. Mưa xối xả, tiếng la hét, chạy lao xuống cầu thang. Dữ dội hơn bất kỳ cảnh nào khác.",
+   "need": "1) STOCK mưa đêm, tối\n2) STOCK cầu thang đá cũ trong mưa",
+   "screen_text": "",
+   "kind": "STOCK",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=pioggia+notte+cinematico",
+    "2) https://www.google.com/search?tbm=isch&q=scala+pietra+pioggia+notte"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~5s. KHÔNG dùng hình cảnh chết của Fabrizio."
+  },
+  {
+   "row": 13,
+   "it": "Più intensa di qualsiasi altra. Ma Bocci, a Rivombrosa, viveva già una doppia vita. Dal millenovecentonovantanove era anche Mimì Augello, il vice del commissario Montalbano.",
+   "vi": "Nhưng Bocci, ở Rivombrosa, đã sống một cuộc đời kép. Từ năm 1999 ông còn là Mimì Augello, phó của thanh tra Montalbano.",
+   "need": "1) Bocci vai Mimì Augello trong Montalbano\n2) Bocci cùng Zingaretti trong Montalbano",
+   "screen_text": "",
+   "kind": "CŨ",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Cesare+Bocci+Mim%C3%AC+Augello+Montalbano",
+    "2) https://www.google.com/search?tbm=isch&q=Cesare+Bocci+Luca+Zingaretti+Montalbano"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~5s. —"
+  },
+  {
+   "row": 14,
+   "it": "Mentre in Piemonte indossava parrucca e redingote, in Sicilia inseguiva colpevoli, e donne, tra i vicoli di Vigàta.",
+   "vi": "Trong khi ở Piemonte ông đội tóc giả, mặc áo choàng dài, thì ở Sicilia ông đuổi bắt tội phạm, và cả các cô gái, trong những con hẻm của Vigàta.",
+   "need": "1) Ceppi (Piemonte)\n2) Mimì (Sicilia)",
+   "screen_text": "",
+   "kind": "GHÉP",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Cesare+Bocci+Rivombrosa",
+    "2) https://www.google.com/search?tbm=isch&q=Cesare+Bocci+Mim%C3%AC+Augello"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~5s. Trượt ngang."
+  },
+  {
+   "row": 15,
+   "it": "È un ruolo che non ha più lasciato: Mimì è rimasto con lui per oltre vent'anni.",
+   "vi": "Đó là vai ông không bao giờ rời bỏ: Mimì gắn với ông hơn hai mươi năm.",
+   "need": "Mimì Augello những mùa gần đây",
+   "screen_text": "",
+   "kind": "CŨ",
+   "count": 1,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Cesare+Bocci+Montalbano+2020"
+   ],
+   "notes": "—"
+  },
+  {
+   "row": 16,
+   "it": "Poi, nel duemiladiciotto, ha vinto Ballando con le stelle, in coppia con Alessandra Tripoli.",
+   "vi": "Rồi năm 2018, ông vô địch Ballando con le stelle, cặp cùng Alessandra Tripoli.",
+   "need": "1) Bocci ở Ballando con le stelle 2018\n2) Bocci cùng Alessandra Tripoli",
+   "screen_text": "",
+   "kind": "CŨ",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Cesare+Bocci+Ballando+con+le+stelle+2018",
+    "2) https://www.google.com/search?tbm=isch&q=Cesare+Bocci+Alessandra+Tripoli"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~3s. KHÔNG dùng logo Rai."
+  },
+  {
+   "row": 17,
+   "it": "Oggi ha sessantanove anni, è nato a Camerino, e nel duemilaventicinque era nel cast di Balene, Amiche per sempre.",
+   "vi": "Hôm nay ông 69 tuổi, sinh ở Camerino, và năm 2025 có mặt trong dàn diễn viên phim Balene, Amiche per sempre.",
+   "need": "1) Bocci ảnh gần đây\n2) Poster Balene – Amiche per sempre",
+   "screen_text": "OGGI • 69 ANNI",
+   "kind": "MỚI",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Cesare+Bocci+2025",
+    "2) https://www.google.com/search?tbm=isch&q=Balene+Amiche+per+sempre+Rai+locandina"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~5s. Zoom in nhẹ. ⚠️ Nghe lại ~2:08: có thể có «grazie» thừa."
+  },
+  {
+   "row": 18,
+   "it": "Se Ceppi era l'amico fedele, il conte Giulio Drago era l'amico che tradisce. Si unisce ai congiurati, e la sua storia finisce in modo tragico, stretto tra le pressioni di Lucrezia e del duca Ranieri.",
+   "vi": "Nếu Ceppi là người bạn trung thành, thì bá tước Giulio Drago là người bạn phản bội. Hắn theo phe âm mưu, và câu chuyện của hắn kết thúc bi thảm, kẹt giữa sức ép của Lucrezia và công tước Ranieri.",
+   "need": "1) Capparoni vai Giulio Drago\n2) Drago cùng Fabrizio trong phim\n3) Drago cận mặt, trang phục cổ",
+   "screen_text": "KASPAR CAPPARONI\nconte Giulio Drago",
+   "kind": "CŨ",
+   "count": 3,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Kaspar+Capparoni+Giulio+Drago+Rivombrosa",
+    "2) https://www.google.com/search?tbm=isch&q=Giulio+Drago+Fabrizio+Rivombrosa",
+    "3) https://www.google.com/search?tbm=isch&q=Kaspar+Capparoni+Rivombrosa+costume"
+   ],
+   "notes": "3 ảnh, mỗi ảnh ~5s. —"
+  },
+  {
+   "row": 19,
+   "it": "A interpretarlo era Kaspar Capparoni, romano. Sul set di Rivombrosa, ha raccontato, il cast restava in costume per circa l'ottanta per cento della giornata di lavoro.",
+   "vi": "Người đóng là Kaspar Capparoni, người Roma. Anh kể rằng trên phim trường Rivombrosa, diễn viên mặc trang phục khoảng 80% thời gian làm việc mỗi ngày.",
+   "need": "1) Ảnh hậu trường / trang phục thế kỷ 18\n2) Capparoni thời quay Rivombrosa (sự kiện 2004)",
+   "screen_text": "",
+   "kind": "CŨ",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Elisa+di+Rivombrosa+backstage+costumi",
+    "2) https://www.google.com/search?tbm=isch&q=Kaspar+Capparoni+2004"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~6s. —"
+  },
+  {
+   "row": 20,
+   "it": "E nelle pause, lezioni di equitazione, di scherma e di danza d'epoca.",
+   "vi": "Còn giờ nghỉ thì học cưỡi ngựa, đấu kiếm và khiêu vũ cổ.",
+   "need": "1) cưỡi ngựa\n2) đấu kiếm\n3) khiêu vũ cổ",
+   "screen_text": "",
+   "kind": "STOCK",
+   "count": 3,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=equitazione+storica",
+    "2) https://www.google.com/search?tbm=isch&q=scherma+storica",
+    "3) https://www.google.com/search?tbm=isch&q=danza+settecento"
+   ],
+   "notes": "3 ảnh, mỗi ảnh ~2s. Mỗi ảnh khoảng 1,5 giây."
+  },
+  {
+   "row": 21,
+   "it": "Dopo Drago, il pubblico lo ha ritrovato in Capri, dal duemilasei, nel ruolo di Massimo Galiano. Poi in Rex, come commissario Lorenzo Fabbri, e in Donna Detective.",
+   "vi": "Sau Drago, khán giả gặp lại anh trong Capri, từ năm 2006, vai Massimo Galiano. Rồi trong Rex, vai thanh tra Lorenzo Fabbri, và trong Donna Detective.",
+   "need": "1) Poster Capri\n2) Poster Rex\n3) Poster Donna Detective",
+   "screen_text": "",
+   "kind": "POSTER",
+   "count": 3,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Capri+fiction+Capparoni",
+    "2) https://www.google.com/search?tbm=isch&q=Rex+Kaspar+Capparoni",
+    "3) https://www.google.com/search?tbm=isch&q=Donna+Detective+Capparoni"
+   ],
+   "notes": "3 ảnh, mỗi ảnh ~4s. Mỗi poster khoảng 4 giây."
+  },
+  {
+   "row": 22,
+   "it": "Aveva cominciato a teatro a diciotto anni, con Giuseppe Patroni Griffi, e tra i suoi primi film c'era Phenomena di Dario Argento.",
+   "vi": "Anh bắt đầu đóng kịch năm 18 tuổi, với Giuseppe Patroni Griffi, và trong những phim đầu tiên của anh có Phenomena của Dario Argento.",
+   "need": "1) Capparoni thời trẻ thập niên 80\n2) STOCK sân khấu kịch, rèm đỏ",
+   "screen_text": "",
+   "kind": "CŨ",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Kaspar+Capparoni+giovane+anni+80",
+    "2) https://www.google.com/search?tbm=isch&q=teatro+sipario+rosso"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~4s. Không dùng cảnh trong phim Phenomena (bản quyền)."
+  },
+  {
+   "row": 23,
+   "it": "Oggi ha sessantadue anni, e nel gennaio del duemilaventisei è tornato protagonista su Canale 5 in Una nuova vita, accanto ad Anna Valle. Fa Raul Chiesa, un uomo di montagna rude e autorevole.",
+   "vi": "Hôm nay anh 62 tuổi, và tháng 1 năm 2026 anh trở lại vai chính trên Canale 5 trong Una nuova vita, cùng Anna Valle. Anh đóng Raul Chiesa, một người đàn ông miền núi thô ráp và uy quyền.",
+   "need": "1) Poster Una nuova vita / Capparoni vai Raul Chiesa (ảnh 1)\n2) Poster Una nuova vita / Capparoni vai Raul Chiesa (ảnh 2)\n3) Capparoni cùng Anna Valle trong Una nuova vita",
+   "screen_text": "OGGI • 62 ANNI",
+   "kind": "POSTER + MỚI",
+   "count": 3,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Una+nuova+vita+Canale+5+locandina",
+    "2) https://www.google.com/search?tbm=isch&q=Kaspar+Capparoni+Raul+Chiesa",
+    "3) https://www.google.com/search?tbm=isch&q=Kaspar+Capparoni+Anna+Valle+Una+nuova+vita"
+   ],
+   "notes": "3 ảnh, mỗi ảnh ~5s. —"
+  },
+  {
+   "row": 24,
+   "it": "Per la parte si è presentato con un look che nessuno gli aveva mai visto: capelli lunghi e biondi.",
+   "vi": "Cho vai này, anh xuất hiện với vẻ ngoài chưa ai từng thấy: tóc dài vàng.",
+   "need": "1) Capparoni tóc dài vàng (2026)\n2) Capparoni 2026 (phỏng vấn / sự kiện)",
+   "screen_text": "",
+   "kind": "MỚI",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Kaspar+Capparoni+capelli+lunghi+biondi+2026",
+    "2) https://www.google.com/search?tbm=isch&q=Kaspar+Capparoni+Verissimo+2026"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~4s. ⚠️ Nghe lại ~3:25: có thể có «sì» thừa."
+  },
+  {
+   "row": 25,
+   "it": "E adesso la marchesa che tutti amavano odiare. Lucrezia Van Necker, ex amante di Fabrizio, rivale di Elisa, complice del duca Ranieri.",
+   "vi": "Và giờ là nữ hầu tước mà ai cũng thích ghét. Lucrezia Van Necker, người tình cũ của Fabrizio, đối thủ của Elisa, đồng phạm của công tước Ranieri.",
+   "need": "1) Lucrezia trong phim, tóc đỏ\n2) Lucrezia cùng Ranieri trong phim",
+   "screen_text": "JANE ALEXANDER\nmarchesa Lucrezia Van Necker",
+   "kind": "CŨ",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Jane+Alexander+Lucrezia+Van+Necker",
+    "2) https://www.google.com/search?tbm=isch&q=Lucrezia+Ranieri+Rivombrosa"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~5s. —"
+  },
+  {
+   "row": 26,
+   "it": "Quel ruolo, però, non era stato scritto per lei. Doveva interpretarlo Lucrezia Lante della Rovere, che si ritirò per motivi familiari una decina di giorni prima dell'inizio delle riprese.",
+   "vi": "Nhưng vai này không được viết cho cô. Người lẽ ra đóng là Lucrezia Lante della Rovere, người đã rút lui vì lý do gia đình khoảng mười ngày trước khi bấm máy.",
+   "need": "1) Lucrezia trong phim, làm mờ nhẹ\n2) Lucrezia toàn thân trong váy dạ hội\n3) Lucrezia nhìn nghiêng",
+   "screen_text": "",
+   "kind": "CŨ",
+   "count": 3,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Jane+Alexander+Lucrezia+Elisa+di+Rivombrosa",
+    "2) https://www.google.com/search?tbm=isch&q=Lucrezia+Van+Necker+abito",
+    "3) https://www.google.com/search?tbm=isch&q=Jane+Alexander+Lucrezia+primo+piano"
+   ],
+   "notes": "3 ảnh, mỗi ảnh ~4s. Không dùng ảnh Lucrezia Lante della Rovere."
+  },
+  {
+   "row": 27,
+   "it": "Al suo posto arrivò Jane Alexander. E con lei, una parrucca rossa che sarebbe diventata il simbolo del personaggio.",
+   "vi": "Thay vào đó là Jane Alexander. Và cùng với cô, bộ tóc giả màu đỏ sau này trở thành biểu tượng của nhân vật.",
+   "need": "1) Lucrezia cận mặt, bộ tóc giả đỏ\n2) Lucrezia và Elisa đối đầu",
+   "screen_text": "",
+   "kind": "CŨ",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Jane+Alexander+parrucca+rossa+Lucrezia",
+    "2) https://www.google.com/search?tbm=isch&q=Lucrezia+Elisa+Rivombrosa"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~5s. Zoom vào mái tóc."
+  },
+  {
+   "row": 28,
+   "it": "Jane è nata a Watford, in Inghilterra, nel millenovecentosettantadue, da padre britannico e madre croata. È arrivata a Roma da piccolissima, in una famiglia di doppiatori, e ha esordito al cinema a ventun anni.",
+   "vi": "Jane sinh ở Watford, nước Anh, năm 1972, bố người Anh, mẹ người Croatia. Cô đến Roma từ khi còn rất nhỏ, trong một gia đình làm lồng tiếng, và đóng phim lần đầu năm 21 tuổi.",
+   "need": "1) Jane Alexander thập niên 90\n2) Jane Alexander khoảng 2003\n3) STOCK phố Roma xưa",
+   "screen_text": "",
+   "kind": "CŨ",
+   "count": 3,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Jane+Alexander+anni+90",
+    "2) https://www.google.com/search?tbm=isch&q=Jane+Alexander+2003",
+    "3) https://www.google.com/search?tbm=isch&q=Roma+anni+70+strada"
+   ],
+   "notes": "3 ảnh, mỗi ảnh ~5s. —"
+  },
+  {
+   "row": 29,
+   "it": "Una curiosità che lei stessa racconta sorridendo: «Pare che ci sia anche Winston Churchill nel mio albero genealogico».",
+   "vi": "Một chi tiết thú vị chính cô vừa cười vừa kể: «Hình như trong cây gia phả của tôi có cả Winston Churchill».",
+   "need": "1) Jane Alexander cười (ảnh mới)\n2) Jane Alexander ở sự kiện",
+   "screen_text": "",
+   "kind": "MỚI",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Jane+Alexander+sorriso",
+    "2) https://www.google.com/search?tbm=isch&q=Jane+Alexander+evento"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~4s. Câu trích chữ trắng nghiêng. Không dùng ảnh Churchill."
+  },
+  {
+   "row": 30,
+   "it": "Dopo la serie, è stata l'unica del cast originale a tornare in La figlia di Elisa, Ritorno a Rivombrosa, nel duemilasette.",
+   "vi": "Sau bộ phim, cô là người duy nhất trong dàn diễn viên gốc trở lại trong La figlia di Elisa, Ritorno a Rivombrosa, năm 2007. Lại là Lucrezia.",
+   "need": "1) Poster La figlia di Elisa – Ritorno a Rivombrosa\n2) Lucrezia trong La figlia di Elisa (2007)",
+   "screen_text": "",
+   "kind": "POSTER",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=La+figlia+di+Elisa+Ritorno+a+Rivombrosa+locandina",
+    "2) https://www.google.com/search?tbm=isch&q=Jane+Alexander+La+figlia+di+Elisa+2007+Lucrezia"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~5s. —"
+  },
+  {
+   "row": 31,
+   "it": "Di nuovo Lucrezia. Poi la conduzione, la radio, e nel duemiladiciotto il Grande Fratello Vip.",
+   "vi": "Rồi làm dẫn chương trình, radio, và năm 2018 là Grande Fratello Vip.",
+   "need": "Jane Alexander năm 2018",
+   "screen_text": "",
+   "kind": "CŨ",
+   "count": 1,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Jane+Alexander+2018"
+   ],
+   "notes": "KHÔNG dùng logo GF."
+  },
+  {
+   "row": 32,
+   "it": "Una scelta che lei stessa, quattro anni dopo, ha giudicato così: «Mi ha distrutto come attrice, per due anni non ho più lavorato». Eppure, nella stessa intervista, ha detto che ci tornerebbe.",
+   "vi": "Một lựa chọn mà chính cô, bốn năm sau, đã đánh giá thế này: «Nó phá hỏng tôi với tư cách diễn viên, suốt hai năm tôi không có việc». Vậy mà trong cùng cuộc phỏng vấn, cô nói sẽ quay lại. Ngày mai, ngay lập tức.",
+   "need": "1) Jane Alexander ảnh khoảng 2022\n2) Jane Alexander phỏng vấn\n3) Jane Alexander chân dung",
+   "screen_text": "«Mi ha distrutto come attrice, per due anni non ho più lavorato»",
+   "kind": "MỚI",
+   "count": 3,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Jane+Alexander+2022",
+    "2) https://www.google.com/search?tbm=isch&q=Jane+Alexander+intervista",
+    "3) https://www.google.com/search?tbm=isch&q=Jane+Alexander+ritratto"
+   ],
+   "notes": "3 ảnh, mỗi ảnh ~5s. Câu trích chữ trắng nghiêng."
+  },
+  {
+   "row": 33,
+   "it": "Domani, subito. Oggi lavora tra web, radio, doppiaggio e moda. Vi dico la verità: non ho trovato un grande ruolo recente da raccontarvi, e preferisco ammetterlo piuttosto che inventarlo.",
+   "vi": "Hôm nay cô làm việc giữa mạng xã hội, radio, lồng tiếng và thời trang. Nói thật với các bạn: tôi không tìm được vai diễn lớn nào gần đây để kể, và tôi thà thừa nhận còn hơn bịa ra.",
+   "need": "1) Jane Alexander ảnh mới nhất\n2) Jane Alexander ở radio / phòng thu\n3) Jane Alexander chụp ảnh thời trang",
+   "screen_text": "",
+   "kind": "MỚI",
+   "count": 3,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Jane+Alexander+2025",
+    "2) https://www.google.com/search?tbm=isch&q=Jane+Alexander+radio",
+    "3) https://www.google.com/search?tbm=isch&q=Jane+Alexander+moda"
+   ],
+   "notes": "3 ảnh, mỗi ảnh ~4s. ⚠️ Nghe lại ~5:01–5:06: có thể có «ciao ciao» thừa."
+  },
+  {
+   "row": 34,
+   "it": "Ora devo fermarmi su tre persone che non ci sono più.",
+   "vi": "Giờ tôi phải dừng lại với ba người đã không còn nữa.",
+   "need": "Nền đen, 3 ngọn nến",
+   "screen_text": "IN MEMORIA",
+   "kind": "CHỮ / STOCK",
+   "count": 1,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=tre+candele+sfondo+nero"
+   ],
+   "notes": "Nhạc trầm. ⚠️ Nghe lại ~5:10: có thể có tiếng «tre» thừa."
+  },
+  {
+   "row": 35,
+   "it": "Nella serie era il re, Carlo Emanuele Terzo. Philippe Leroy era nato a Parigi nel millenovecentotrenta, in una famiglia aristocratica di militari.",
+   "vi": "Trong phim ông là nhà vua, Carlo Emanuele Đệ Tam. Philippe Leroy sinh ở Paris năm 1930, trong một gia đình quý tộc nhà binh.",
+   "need": "1) Leroy vai vua Carlo Emanuele III\n2) Nhà vua cùng Fabrizio trong phim",
+   "screen_text": "PHILIPPE LEROY\nre Carlo Emanuele III",
+   "kind": "CŨ",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Philippe+Leroy+Elisa+di+Rivombrosa+re",
+    "2) https://www.google.com/search?tbm=isch&q=re+Carlo+Emanuele+Rivombrosa+Fabrizio"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~5s. —"
+  },
+  {
+   "row": 36,
+   "it": "A diciassette anni si imbarcò come mozzo per l'America. Poi la Legione straniera, da paracadutista, in Indocina e in Algeria.",
+   "vi": "17 tuổi ông xuống tàu làm thủy thủ học việc sang Mỹ. Rồi gia nhập Lê dương Pháp, làm lính dù, ở Đông Dương và Algeria.",
+   "need": "1) Leroy thời trẻ, đen trắng / STOCK tàu biển cũ\n2) STOCK tàu biển cũ, đen trắng",
+   "screen_text": "",
+   "kind": "CŨ / STOCK",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Philippe+Leroy+giovane",
+    "2) https://www.google.com/search?tbm=isch&q=nave+anni+40+bianco+e+nero"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~5s. —"
+  },
+  {
+   "row": 37,
+   "it": "In Italia arrivò nel millenovecentosessantadue, e la televisione lo rese immortale come Yanez, accanto a Kabir Bedi in Sandokan.",
+   "vi": "Ông đến Ý năm 1962, và truyền hình đã khiến ông bất tử với vai Yanez, bên cạnh Kabir Bedi trong Sandokan.",
+   "need": "1) Leroy vai Yanez trong Sandokan\n2) Leroy cùng Kabir Bedi",
+   "screen_text": "",
+   "kind": "CŨ",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Philippe+Leroy+Yanez+Sandokan",
+    "2) https://www.google.com/search?tbm=isch&q=Philippe+Leroy+Kabir+Bedi+Sandokan"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~5s. —"
+  },
+  {
+   "row": 38,
+   "it": "Dopo i cinquant'anni si mise a lanciarsi col paracadute: più di duemila lanci, alcuni dopo gli ottanta. «Ho costruito con le mie mani cinque case», raccontava.",
+   "vi": "Sau tuổi 50 ông chuyển sang nhảy dù: hơn 2.000 lần nhảy, có lần sau tuổi 80. «Tôi đã tự tay xây năm ngôi nhà», ông kể.",
+   "need": "1) Leroy nhảy dù (ảnh báo chí) / STOCK dù\n2) STOCK dù trên bầu trời",
+   "screen_text": "",
+   "kind": "CŨ / STOCK",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Philippe+Leroy+paracadute",
+    "2) https://www.google.com/search?tbm=isch&q=paracadute+cielo"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~5s. Câu trích «Ho costruito con le mie mani cinque case»."
+  },
+  {
+   "row": 39,
+   "it": "Se n'è andato a Roma il primo giugno duemilaventiquattro, a novantatré anni.",
+   "vi": "Ông ra đi tại Roma ngày 1 tháng 6 năm 2024, ở tuổi 93.",
+   "need": "1) Leroy chân dung đen trắng\n2) Leroy những năm 2010",
+   "screen_text": "1930 – 2024",
+   "kind": "CŨ",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Philippe+Leroy+ritratto",
+    "2) https://www.google.com/search?tbm=isch&q=Philippe+Leroy+2015"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~3s. Fade chậm. ⚠️ Nghe lại ~5:55: CC ghi «si è sposato». Nếu audio có câu này thì PHẢI CẮT (sai sự thật)."
+  },
+  {
+   "row": 40,
+   "it": "Corrado Solari, a Rivombrosa, era un funzionario cinico, il braccio che eseguiva gli ordini del duca Ranieri.",
+   "vi": "Corrado Solari, ở Rivombrosa, là một viên chức lạnh lùng, cánh tay thực thi mệnh lệnh của công tước Ranieri.",
+   "need": "1) Solari trong vai viên chức\n2) Solari trong phim cùng Ranieri",
+   "screen_text": "CORRADO SOLARI",
+   "kind": "CŨ",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Corrado+Solari+attore",
+    "2) https://www.google.com/search?tbm=isch&q=Corrado+Solari+Rivombrosa"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~4s. —"
+  },
+  {
+   "row": 41,
+   "it": "Aveva lavorato con Sergio Leone in Giù la testa, con Elio Petri, con Marco Bellocchio, ed era un volto del poliziesco italiano degli anni Settanta.",
+   "vi": "Ông từng đóng với Sergio Leone trong Giù la testa, với Elio Petri, với Marco Bellocchio, và là gương mặt quen của dòng phim cảnh sát Ý thập niên 70.",
+   "need": "1) Poster Giù la testa\n2) Solari thời trẻ thập niên 70",
+   "screen_text": "",
+   "kind": "POSTER",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Gi%C3%B9+la+testa+locandina+1971",
+    "2) https://www.google.com/search?tbm=isch&q=Corrado+Solari+anni+70"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~5s. —"
+  },
+  {
+   "row": 42,
+   "it": "Diceva che il compito di un attore non è giudicare il personaggio, ma comprenderlo. È morto nel giugno di quest'anno, a settantanove anni.",
+   "vi": "Ông nói nhiệm vụ của diễn viên không phải phán xét nhân vật, mà là thấu hiểu nó. Ông mất vào tháng 6 năm nay, ở tuổi 79.",
+   "need": "1) Solari chân dung, đen trắng\n2) Solari chân dung khác",
+   "screen_text": "† GIUGNO 2026",
+   "kind": "CŨ",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Corrado+Solari+ritratto",
+    "2) https://www.google.com/search?tbm=isch&q=Corrado+Solari+attore+ritratto"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~5s. ⚠️ Nghe lại ~6:24: có thể có «grazie» thừa."
+  },
+  {
+   "row": 43,
+   "it": "E poi Fiorenza Marchegiani, la Cristinella di Conegliano. Il suo esordio al cinema era stato accanto a Massimo Troisi, in Ricomincio da tre.",
+   "vi": "Và rồi Fiorenza Marchegiani, nàng Cristinella di Conegliano. Bà ra mắt điện ảnh bên cạnh Massimo Troisi, trong Ricomincio da tre.",
+   "need": "1) Marchegiani vai Cristinella / poster Ricomincio da tre (ảnh 1)\n2) Marchegiani vai Cristinella / poster Ricomincio da tre (ảnh 2)",
+   "screen_text": "FIORENZA MARCHEGIANI\nCristinella di Conegliano",
+   "kind": "CŨ + POSTER",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Fiorenza+Marchegiani",
+    "2) https://www.google.com/search?tbm=isch&q=Ricomincio+da+tre+locandina+1981"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~5s. —"
+  },
+  {
+   "row": 44,
+   "it": "Poi tanta televisione: Vivere, Incantesimo, Distretto di polizia. Negli ultimi anni si era allontanata dalla vita pubblica. Se n'è andata nell'agosto di quest'anno, a settantatré anni.",
+   "vi": "Sau đó là rất nhiều phim truyền hình: Vivere, Incantesimo, Distretto di polizia. Những năm cuối bà rời xa đời sống công chúng. Bà ra đi vào tháng 8 năm nay, ở tuổi 73.",
+   "need": "1) Marchegiani chân dung, đen trắng\n2) Marchegiani trong phim truyền hình (Vivere)\n3) Marchegiani ảnh khác, đen trắng",
+   "screen_text": "† AGOSTO 2026",
+   "kind": "CŨ",
+   "count": 3,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Fiorenza+Marchegiani+attrice",
+    "2) https://www.google.com/search?tbm=isch&q=Fiorenza+Marchegiani+Vivere",
+    "3) https://www.google.com/search?tbm=isch&q=Fiorenza+Marchegiani+foto"
+   ],
+   "notes": "3 ảnh, mỗi ảnh ~5s. ⚠️ Nghe lại ~6:49: CC ghi «è morta allora». Nếu audio có câu này thì CẮT."
+  },
+  {
+   "row": 45,
+   "it": "Prima di continuare. Tra poco vi porto da un attore che probabilmente avete sentito parlare migliaia di volte, senza vederlo in faccia.",
+   "vi": "Trước khi đi tiếp. Lát nữa tôi sẽ đưa các bạn đến một diễn viên mà có lẽ các bạn đã nghe giọng hàng nghìn lần, mà không thấy mặt.",
+   "need": "1) Bóng người + micro phòng thu (STOCK)\n2) STOCK bóng người ngược sáng",
+   "screen_text": "",
+   "kind": "STOCK",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=microfono+studio+doppiaggio",
+    "2) https://www.google.com/search?tbm=isch&q=silhouette+uomo+controluce"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~4s. CHƯA lộ mặt Luca Ward."
+  },
+  {
+   "row": 46,
+   "it": "E poi da un ragazzo di Rivombrosa che oggi fa il gin in Umbria.",
+   "vi": "Và rồi đến một chàng trai của Rivombrosa mà hôm nay làm rượu gin ở Umbria.",
+   "need": "1) chai gin\n2) đồi Umbria",
+   "screen_text": "",
+   "kind": "STOCK",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=bottiglia+gin+artigianale",
+    "2) https://www.google.com/search?tbm=isch&q=colline+Umbria"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~3s. CHƯA lộ mặt Coppola."
+  },
+  {
+   "row": 47,
+   "it": "Se queste storie vi tengono compagnia, iscrivetevi al canale: qui raccontiamo, una per volta, le fiction che abbiamo guardato in famiglia.",
+   "vi": "Nếu những câu chuyện này làm bạn vui, hãy đăng ký kênh: ở đây chúng tôi kể, lần lượt từng bộ, những phim truyền hình ta từng xem cùng gia đình.",
+   "need": "1) Ảnh nhóm cast\n2) Ảnh nhóm cast mùa 2",
+   "screen_text": "ISCRIVITI",
+   "kind": "DÙNG LẠI",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Elisa+di+Rivombrosa+cast",
+    "2) https://www.google.com/search?tbm=isch&q=Elisa+di+Rivombrosa+seconda+serie+cast"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~3s. Dùng lại ảnh đã tải ở cảnh có lời: «E se questo viaggio vi fa piacere, un…». Nút đăng ký nhỏ, không che mặt."
+  },
+  {
+   "row": 48,
+   "it": "Il duca Ottavio Ranieri era il cattivo che organizza la congiura contro il re e l'agguato in cui muore Fabrizio.",
+   "vi": "Công tước Ottavio Ranieri là kẻ phản diện tổ chức âm mưu chống nhà vua và cuộc phục kích giết Fabrizio.",
+   "need": "1) Ward vai Duca Ranieri\n2) Ranieri cận mặt trong phim",
+   "screen_text": "LUCA WARD\nduca Ottavio Ranieri",
+   "kind": "CŨ",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Luca+Ward+Duca+Ranieri+Rivombrosa",
+    "2) https://www.google.com/search?tbm=isch&q=duca+Ranieri+Luca+Ward+primo+piano"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~5s. ⚠️ Nghe lại ~7:13: có thể có «grazie» thừa."
+  },
+  {
+   "row": 49,
+   "it": "Al provino, Luca Ward lesse le battute prima in italiano e poi in romanesco: voleva dimostrare che il suo duca poteva restare elegante anche parlando in dialetto.",
+   "vi": "Khi thử vai, Luca Ward đọc lời thoại trước bằng tiếng Ý rồi bằng giọng địa phương Roma: ông muốn chứng minh công tước của mình vẫn sang trọng ngay cả khi nói phương ngữ. Vai diễn thuộc về ông.",
+   "need": "1) Ward khoảng năm 2003\n2) Ranieri cùng Lucrezia trong phim\n3) Ward ở sự kiện khoảng 2004",
+   "screen_text": "",
+   "kind": "CŨ",
+   "count": 3,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Luca+Ward+2003",
+    "2) https://www.google.com/search?tbm=isch&q=Ranieri+Lucrezia+Rivombrosa",
+    "3) https://www.google.com/search?tbm=isch&q=Luca+Ward+2004+evento"
+   ],
+   "notes": "3 ảnh, mỗi ảnh ~5s. —"
+  },
+  {
+   "row": 50,
+   "it": "Il ruolo fu suo. Ma la voce di Luca Ward la conoscete anche se non avete mai visto Rivombrosa. È nato a Roma nel millenovecentosessanta, in una famiglia in cui doppiavano quasi tutti: la nonna, il padre, oggi anche la figlia e i nipoti.",
+   "vi": "Nhưng giọng của Luca Ward thì các bạn biết dù chưa từng xem Rivombrosa. Ông sinh ở Roma năm 1960, trong một gia đình gần như ai cũng làm lồng tiếng: bà, bố, nay cả con gái và các cháu.",
+   "need": "1) Ward trong phòng thu lồng tiếng\n2) STOCK micro phòng thu\n3) Ward chân dung",
+   "screen_text": "",
+   "kind": "MỚI / STOCK",
+   "count": 3,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Luca+Ward+doppiaggio+studio",
+    "2) https://www.google.com/search?tbm=isch&q=microfono+studio+registrazione",
+    "3) https://www.google.com/search?tbm=isch&q=Luca+Ward+ritratto"
+   ],
+   "notes": "3 ảnh, mỗi ảnh ~5s. —"
+  },
+  {
+   "row": 51,
+   "it": "È la voce italiana di Russell Crowe nel Gladiatore. Quella frase, «Al mio segnale, scatenate l'inferno», ha raccontato di averla registrata una ventina di volte prima che fosse giusta.",
+   "vi": "Ông là giọng Ý của Russell Crowe trong Võ sĩ giác đấu. Câu nói «Theo hiệu lệnh của ta, hãy mở cửa địa ngục», ông kể đã thu khoảng hai mươi lần mới đạt.",
+   "need": "—",
+   "screen_text": "«Al mio segnale, scatenate l'inferno»",
+   "kind": "CHỮ",
+   "count": 0,
+   "links": [],
+   "notes": "KHÔNG dùng hình phim Gladiator (bản quyền)."
+  },
+  {
+   "row": 52,
+   "it": "È stato anche il primo James Bond di Pierce Brosnan, in GoldenEye, e Hugh Grant in Notting Hill. In tutto, più di novecento film doppiati.",
+   "vi": "Ông cũng là giọng James Bond đầu tiên của Pierce Brosnan, trong GoldenEye, và Hugh Grant trong Notting Hill. Tổng cộng hơn 900 phim lồng tiếng.",
+   "need": "1) cuộn phim cũ\n2) micro phòng thu",
+   "screen_text": "",
+   "kind": "STOCK",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=bobina+pellicola+cinema",
+    "2) https://www.google.com/search?tbm=isch&q=microfono+vintage"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~5s. Không dùng poster Hollywood."
+  },
+  {
+   "row": 53,
+   "it": "Oggi ha sessantasei anni, e non si è fermato: teatro, radio, musical. Nel duemilaventicinque girava l'Italia con uno spettacolo tutto suo. Il cattivo di Rivombrosa, in fondo, è rimasto dove è sempre stato più forte: nella voce.",
+   "vi": "Hôm nay ông 66 tuổi và chưa dừng lại: sân khấu, radio, nhạc kịch. Năm 2025 ông đi khắp nước Ý với một chương trình riêng. Kẻ phản diện của Rivombrosa, rốt cuộc, vẫn ở nơi ông luôn mạnh nhất: trong giọng nói.",
+   "need": "1) Ward ảnh gần đây trên sân khấu\n2) Ward trên sân khấu\n3) Ward phỏng vấn\n4) Ward chân dung gần đây",
+   "screen_text": "OGGI • 66 ANNI",
+   "kind": "MỚI",
+   "count": 4,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Luca+Ward+teatro+2025",
+    "2) https://www.google.com/search?tbm=isch&q=Luca+Ward+spettacolo+teatro",
+    "3) https://www.google.com/search?tbm=isch&q=Luca+Ward+intervista",
+    "4) https://www.google.com/search?tbm=isch&q=Luca+Ward+2025"
+   ],
+   "notes": "4 ảnh, mỗi ảnh ~5s. ⚠️ Nghe lại ~8:31: CC ghi «nella voce di tutti»; kịch bản là «nella voce». Không sai sự thật, có thể giữ."
+  },
+  {
+   "row": 54,
+   "it": "E ora la storia che mi ha sorpreso di più. Angelo Buondio era lo stalliere di Rivombrosa, innamorato di Elisa, al fianco di Fabrizio contro i congiurati.",
+   "vi": "Và giờ là câu chuyện làm tôi bất ngờ nhất. Angelo Buondio là người chăn ngựa của Rivombrosa, yêu Elisa, sát cánh cùng Fabrizio chống lại phe âm mưu.",
+   "need": "1) Coppola vai Angelo Buondio\n2) Angelo cùng Elisa trong phim",
+   "screen_text": "PIERLUIGI COPPOLA\nAngelo Buondio",
+   "kind": "CŨ",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Pierluigi+Coppola+Angelo+Buondio",
+    "2) https://www.google.com/search?tbm=isch&q=Angelo+Elisa+Rivombrosa"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~5s. —"
+  },
+  {
+   "row": 55,
+   "it": "Pierluigi Coppola ebbe la parte circa quindici giorni prima dell'inizio delle riprese, dopo che un altro attore si era ritirato. Il provino lo fece insieme ad Alessandro Preziosi.",
+   "vi": "Pierluigi Coppola nhận vai khoảng mười lăm ngày trước khi bấm máy, sau khi một diễn viên khác rút lui. Anh thử vai cùng Alessandro Preziosi.",
+   "need": "1) Angelo và Fabrizio trong phim\n2) Angelo cận mặt trong phim",
+   "screen_text": "",
+   "kind": "CŨ",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Angelo+Fabrizio+Elisa+di+Rivombrosa",
+    "2) https://www.google.com/search?tbm=isch&q=Pierluigi+Coppola+Angelo+primo+piano"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~6s. —"
+  },
+  {
+   "row": 56,
+   "it": "«Il successo di Elisa di Rivombrosa arrivò come una bomba su tutti noi», ha raccontato. E ha ammesso che tutta quella popolarità lo destabilizzò molto.",
+   "vi": "«Thành công của Elisa di Rivombrosa ập đến như một quả bom với tất cả chúng tôi», anh kể. Và anh thừa nhận sự nổi tiếng đó khiến anh chao đảo rất nhiều.",
+   "need": "1) Coppola ở sự kiện khoảng 2004\n2) Coppola thời Rivombrosa, ảnh khác",
+   "screen_text": "",
+   "kind": "CŨ",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Pierluigi+Coppola+2004",
+    "2) https://www.google.com/search?tbm=isch&q=Pierluigi+Coppola+2005"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~6s. —"
+  },
+  {
+   "row": 57,
+   "it": "Poi la scelta che gli cambiò la vita. Gli offrirono Un posto al sole, e lui disse di no, per fare il protagonista in un film.",
+   "vi": "Rồi đến lựa chọn thay đổi cuộc đời anh. Người ta mời anh đóng Un posto al sole, và anh từ chối, để đóng vai chính một bộ phim.",
+   "need": "1) STOCK kịch bản phim đặt trên bàn\n2) STOCK điện thoại cũ",
+   "screen_text": "",
+   "kind": "STOCK",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=copione+sceneggiatura+tavolo",
+    "2) https://www.google.com/search?tbm=isch&q=telefono+vintage"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~4s. Không dùng logo Rai."
+  },
+  {
+   "row": 58,
+   "it": "Ma quel film, sono parole sue, era un film truffa. I soldi della produzione sparirono, e la pellicola non arrivò mai nelle sale.",
+   "vi": "Nhưng bộ phim đó, theo lời anh, là phim lừa đảo. Tiền sản xuất biến mất, và bộ phim không bao giờ ra rạp.",
+   "need": "1) STOCK rạp phim trống\n2) STOCK cuộn phim bị bỏ",
+   "screen_text": "«Era un film truffa»",
+   "kind": "STOCK",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=sala+cinema+vuota",
+    "2) https://www.google.com/search?tbm=isch&q=pellicola+cinema+abbandonata"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~6s. —"
+  },
+  {
+   "row": 59,
+   "it": "Pierluigi lasciò lo spettacolo. Andò all'estero e, come dice lui, ripartì da zero: barman, in Nuova Zelanda.",
+   "vi": "Pierluigi rời giới giải trí. Anh ra nước ngoài và, như anh nói, làm lại từ con số không: làm bartender ở New Zealand.",
+   "need": "1) New Zealand\n2) quầy bar",
+   "screen_text": "",
+   "kind": "STOCK",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Nuova+Zelanda+paesaggio",
+    "2) https://www.google.com/search?tbm=isch&q=barman+bancone"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~5s. —"
+  },
+  {
+   "row": 60,
+   "it": "Sono stati anni difficili, di cui ha parlato apertamente, e non serve che li racconti io. Circa dodici anni fa è tornato in Italia.",
+   "vi": "Đó là những năm khó khăn mà anh đã kể công khai, và tôi không cần kể lại. Khoảng mười hai năm trước anh trở về Ý.",
+   "need": "1) STOCK con đường, ánh sáng dịu\n2) STOCK máy bay hạ cánh",
+   "screen_text": "",
+   "kind": "STOCK",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=strada+tramonto+Italia",
+    "2) https://www.google.com/search?tbm=isch&q=aereo+atterraggio"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~6s. Không đi vào chi tiết những năm khó khăn."
+  },
+  {
+   "row": 61,
+   "it": "Oggi vive in Umbria. Fa il consulente nel settore delle bevande per un'azienda di distribuzione, produce un suo gin, e dipinge con uno pseudonimo, Anderson.",
+   "vi": "Hôm nay anh sống ở Umbria. Anh làm tư vấn ngành đồ uống cho một công ty phân phối, tự làm rượu gin, và vẽ tranh với bút danh Anderson. Anh còn viết một vở độc thoại sân khấu.",
+   "need": "1) Coppola ảnh mới\n2) đồi Umbria\n3) STOCK ly gin",
+   "screen_text": "OGGI",
+   "kind": "MỚI + STOCK",
+   "count": 3,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Pierluigi+Coppola+oggi",
+    "2) https://www.google.com/search?tbm=isch&q=Umbria+colline",
+    "3) https://www.google.com/search?tbm=isch&q=gin+tonic+bicchiere"
+   ],
+   "notes": "3 ảnh, mỗi ảnh ~4s. Ảnh tranh Anderson chỉ dùng nếu anh ấy đăng công khai."
+  },
+  {
+   "row": 62,
+   "it": "Ha scritto anche un monologo teatrale. In casa non ha la televisione e con il cast ha perso i contatti. Eppure, nel duemilaventicinque, ha di nuovo un'agenzia.",
+   "vi": "Ở nhà anh không có tivi và đã mất liên lạc với dàn diễn viên. Vậy mà năm 2025 anh lại có người đại diện. «Để xem chuyện gì xảy ra», anh nói.",
+   "need": "1) Coppola ảnh mới cận mặt\n2) Coppola ảnh mới khác",
+   "screen_text": "",
+   "kind": "MỚI",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Pierluigi+Coppola+2025",
+    "2) https://www.google.com/search?tbm=isch&q=Pierluigi+Coppola+Umbria"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~6s. —"
+  },
+  {
+   "row": 63,
+   "it": "«Vediamo che succede», dice. E di Angelo parla ancora con affetto: lo ama, dice, perché è entrato nel cuore delle persone.",
+   "vi": "Và anh vẫn nói về Angelo với tình cảm: anh yêu nhân vật này, anh nói, vì nó đã đi vào trái tim mọi người.",
+   "need": "1) Coppola vai Angelo Buondio\n2) Angelo cùng Elisa trong phim",
+   "screen_text": "",
+   "kind": "DÙNG LẠI",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Pierluigi+Coppola+Angelo+Buondio",
+    "2) https://www.google.com/search?tbm=isch&q=Angelo+Elisa+Rivombrosa"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~4s. Dùng lại ảnh đã tải ở cảnh có lời: «E ora la storia che mi ha sorpreso…». ⚠️ Nghe lại ~10:21: có thể có «dice» thừa."
+  },
+  {
+   "row": 64,
+   "it": "E arriviamo a lei. Elisa Scalzi, la serva che diventa contessa.",
+   "vi": "Và ta đến với cô ấy. Elisa Scalzi, cô hầu gái trở thành nữ bá tước.",
+   "need": "Elisa trong phim, ảnh đẹp nhất",
+   "screen_text": "VITTORIA PUCCINI\nElisa Scalzi",
+   "kind": "CŨ",
+   "count": 1,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Vittoria+Puccini+Elisa+Scalzi"
+   ],
+   "notes": "—"
+  },
+  {
+   "row": 65,
+   "it": "All'inizio la regista, Cinzia TH Torrini, aveva scartato Vittoria Puccini: le sembrava ancora troppo acerba. La richiamò sei mesi dopo, e la trovò cambiata.",
+   "vi": "Ban đầu nữ đạo diễn Cinzia TH Torrini đã loại Vittoria Puccini: bà thấy cô còn quá non. Sáu tháng sau bà gọi lại, và thấy cô đã thay đổi.",
+   "need": "1) Puccini khoảng năm 2002\n2) Elisa mùa 1, ảnh nhân vật",
+   "screen_text": "",
+   "kind": "CŨ",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Vittoria+Puccini+2002",
+    "2) https://www.google.com/search?tbm=isch&q=Vittoria+Puccini+Elisa+prima+serie"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~6s. —"
+  },
+  {
+   "row": 66,
+   "it": "Sul set, durante la scena in cui Elisa perde il bambino, Vittoria pianse così tanto che le riprese dovettero fermarsi.",
+   "vi": "Trên phim trường, ở cảnh Elisa mất đứa con, Vittoria khóc nhiều đến mức phải dừng quay.",
+   "need": "1) Elisa buồn trong phim\n2) Elisa khóc, cận mặt",
+   "screen_text": "",
+   "kind": "CŨ",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Elisa+di+Rivombrosa+Elisa+piange",
+    "2) https://www.google.com/search?tbm=isch&q=Elisa+Scalzi+piange"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~5s. —"
+  },
+  {
+   "row": 67,
+   "it": "Prima di Rivombrosa aveva collezionato rifiuti e provini andati male. «Non ho mai pensato di mollare», ha detto, «non mi sono mai scoraggiata».",
+   "vi": "Trước Rivombrosa cô đã bị từ chối và trượt nhiều buổi thử vai. «Tôi chưa bao giờ nghĩ đến bỏ cuộc», cô nói, «tôi chưa bao giờ nản lòng».",
+   "need": "1) Puccini ảnh mới\n2) Puccini thời trẻ, trước 2003",
+   "screen_text": "",
+   "kind": "MỚI",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Vittoria+Puccini+intervista",
+    "2) https://www.google.com/search?tbm=isch&q=Vittoria+Puccini+2000"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~5s. —"
+  },
+  {
+   "row": 68,
+   "it": "E infatti, dopo Elisa, non si è più fermata. Cinema con Gabriele Muccino in Baciami ancora, televisione con Anna Karenina, ruolo dopo ruolo fino a diventare uno dei volti di riferimento della fiction italiana.",
+   "vi": "Và quả thật, sau Elisa cô không dừng lại nữa. Điện ảnh với Gabriele Muccino trong Baciami ancora, truyền hình với Anna Karenina, vai này nối vai khác đến khi trở thành một trong những gương mặt hàng đầu của phim truyền hình Ý.",
+   "need": "1) Poster Baciami ancora\n2) Poster Anna Karenina\n3) Puccini vai Anna Karenina (cảnh phim)",
+   "screen_text": "",
+   "kind": "POSTER",
+   "count": 3,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Baciami+ancora+locandina",
+    "2) https://www.google.com/search?tbm=isch&q=Anna+Karenina+Vittoria+Puccini+Rai",
+    "3) https://www.google.com/search?tbm=isch&q=Vittoria+Puccini+Anna+Karenina+scena"
+   ],
+   "notes": "3 ảnh, mỗi ảnh ~5s. —"
+  },
+  {
+   "row": 69,
+   "it": "Nel duemilaventicinque l'abbiamo vista in Belcanto, su Rai uno: una madre che nella Napoli del milleottocentoquarantasette porta le figlie a Milano per inseguire l'opera.",
+   "vi": "Năm 2025 ta thấy cô trong Belcanto, trên Rai 1: một người mẹ ở Napoli năm 1847 đưa các con gái lên Milano theo đuổi opera.",
+   "need": "1) Poster Belcanto\n2) Puccini trong Belcanto (cảnh phim)",
+   "screen_text": "",
+   "kind": "POSTER",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Belcanto+Rai+1+Vittoria+Puccini",
+    "2) https://www.google.com/search?tbm=isch&q=Vittoria+Puccini+Belcanto+scena"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~6s. Không dùng logo Rai trong khung chữ."
+  },
+  {
+   "row": 70,
+   "it": "Nello stesso anno era al cinema in FolleMente, e per la prima volta ha accettato di fare la cattiva, in Incanto. Lei, che per tutti era la dolce Elisa, ha detto una frase che le somiglia: «Per me non tutto è sacrificabile».",
+   "vi": "Cùng năm cô đóng phim điện ảnh FolleMente, và lần đầu tiên nhận vai phản diện, trong Incanto. Cô, người mà ai cũng nhớ là Elisa dịu dàng, đã nói một câu rất giống mình: «Với tôi, không phải thứ gì cũng có thể hy sinh».",
+   "need": "1) Poster FolleMente\n2) Poster Incanto\n3) Puccini trong Incanto, vai phản diện (cảnh phim)",
+   "screen_text": "",
+   "kind": "POSTER",
+   "count": 3,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=FolleMente+film+locandina",
+    "2) https://www.google.com/search?tbm=isch&q=Incanto+Vittoria+Puccini",
+    "3) https://www.google.com/search?tbm=isch&q=Vittoria+Puccini+Incanto"
+   ],
+   "notes": "3 ảnh, mỗi ảnh ~5s. —"
+  },
+  {
+   "row": 71,
+   "it": "A Rivombrosa, però, non è tornata. Né nel seguito del duemilasette, né nei progetti di ritorno di cui si è parlato in seguito.",
+   "vi": "Nhưng cô không trở lại Rivombrosa. Không trong phần tiếp năm 2007, cũng không trong những dự án làm lại được nhắc đến sau này.",
+   "need": "1) Puccini chân dung gần đây\n2) Puccini ở sự kiện gần đây",
+   "screen_text": "",
+   "kind": "MỚI",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Vittoria+Puccini+2025",
+    "2) https://www.google.com/search?tbm=isch&q=Vittoria+Puccini+red+carpet+2025"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~5s. ⚠️ KHÔNG ảnh con gái, KHÔNG ảnh chụp chung đời thường với Preziosi."
+  },
+  {
+   "row": 72,
+   "it": "Ed eccoci all'ultimo.",
+   "vi": "Và ta đến người cuối cùng. Bá tước Fabrizio Ristori.",
+   "need": "Fabrizio trong phim",
+   "screen_text": "ALESSANDRO PREZIOSI\nconte Fabrizio Ristori",
+   "kind": "CŨ",
+   "count": 1,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Alessandro+Preziosi+Fabrizio+Ristori"
+   ],
+   "notes": "—"
+  },
+  {
+   "row": 73,
+   "it": "Il conte Fabrizio Ristori. Il ruolo, all'inizio, era stato pensato per Alessio Boni, che però scelse La meglio gioventù.",
+   "vi": "Ban đầu vai này dành cho Alessio Boni, nhưng anh chọn La meglio gioventù. Thế là Alessandro Preziosi đến.",
+   "need": "1) Preziosi khoảng năm 2003\n2) Fabrizio cận mặt trong phim",
+   "screen_text": "",
+   "kind": "CŨ",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Alessandro+Preziosi+2003",
+    "2) https://www.google.com/search?tbm=isch&q=Fabrizio+Ristori+primo+piano"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~5s. Không dùng ảnh Alessio Boni."
+  },
+  {
+   "row": 74,
+   "it": "Così arrivò Alessandro Preziosi. Al provino disse di saper andare a cavallo. Non era vero. In una scena in discesa il cavallo si impennò e partì al galoppo, e lui rimase in sella per un lungo tratto prima di riuscire a fermarlo. Era, ha confessato, la quarta volta in vita sua che montava un cavallo.",
+   "vi": "Khi thử vai anh nói mình biết cưỡi ngựa. Không phải vậy. Trong một cảnh xuống dốc, con ngựa chồm lên và phi nước đại, anh bám trên yên một quãng dài mới ghìm được nó. Đó, anh thú nhận, là lần thứ tư trong đời anh cưỡi ngựa.",
+   "need": "1) Fabrizio trên lưng ngựa\n2) Fabrizio phi ngựa trong phim\n3) STOCK ngựa phi nước đại\n4) Preziosi trong trang phục cạnh ngựa",
+   "screen_text": "",
+   "kind": "CŨ",
+   "count": 4,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Fabrizio+Ristori+cavallo+Rivombrosa",
+    "2) https://www.google.com/search?tbm=isch&q=Fabrizio+Ristori+a+cavallo",
+    "3) https://www.google.com/search?tbm=isch&q=cavallo+al+galoppo",
+    "4) https://www.google.com/search?tbm=isch&q=Alessandro+Preziosi+cavallo+Rivombrosa"
+   ],
+   "notes": "4 ảnh, mỗi ảnh ~5s. —"
+  },
+  {
+   "row": 75,
+   "it": "Fabrizio muore in un agguato, la mattina di Natale.",
+   "vi": "Fabrizio chết trong một cuộc phục kích, vào sáng ngày Giáng sinh.",
+   "need": "Fabrizio đen trắng + STOCK tuyết",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "count": 1,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Fabrizio+Ristori"
+   ],
+   "notes": "KHÔNG hình bạo lực."
+  },
+  {
+   "row": 76,
+   "it": "Ma fuori dal set, tra Elisa e Fabrizio, la storia era diventata vera. Alessandro e Vittoria si innamorarono durante le riprese, e dalla loro relazione è nata una figlia.",
+   "vi": "Nhưng ngoài phim trường, giữa Elisa và Fabrizio, câu chuyện đã thành thật. Alessandro và Vittoria yêu nhau trong lúc quay phim, và họ có một cô con gái. Rồi họ chia tay,",
+   "need": "1) Elisa và Fabrizio trong phim (ảnh nhân vật)\n2) Đám cưới Elisa và Fabrizio trong phim\n3) Elisa và Fabrizio nhìn nhau",
+   "screen_text": "",
+   "kind": "CŨ",
+   "count": 3,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Elisa+Fabrizio+Rivombrosa+bacio",
+    "2) https://www.google.com/search?tbm=isch&q=matrimonio+Elisa+Fabrizio+Rivombrosa",
+    "3) https://www.google.com/search?tbm=isch&q=Elisa+Fabrizio+Rivombrosa+sguardo"
+   ],
+   "notes": "3 ảnh, mỗi ảnh ~5s. ⚠️ NHẠY CẢM: chỉ ảnh trong phim. KHÔNG ảnh đời thường của cặp đôi, KHÔNG ảnh con gái."
+  },
+  {
+   "row": 77,
+   "it": "Poi si sono separati, e lui, anni dopo, ha definito quella separazione la più dolorosa della sua vita.",
+   "vi": "và nhiều năm sau anh gọi cuộc chia tay đó là đau đớn nhất đời mình.",
+   "need": "1) Preziosi chân dung\n2) Preziosi chân dung đen trắng",
+   "screen_text": "",
+   "kind": "MỚI",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Alessandro+Preziosi+ritratto",
+    "2) https://www.google.com/search?tbm=isch&q=Alessandro+Preziosi+bianco+e+nero"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~3s. —"
+  },
+  {
+   "row": 78,
+   "it": "Nel maggio del duemilaventicinque, a Belve, la frase che vi ho citato all'inizio: «Non rifarei Elisa di Rivombrosa, mi ha penalizzato nel poter lavorare con registi che stimo».",
+   "vi": "Tháng 5 năm 2025, tại Belve, câu nói tôi đã nhắc ở đầu video: «Tôi sẽ không đóng lại Elisa di Rivombrosa, nó khiến tôi khó được làm việc với những đạo diễn tôi ngưỡng mộ».",
+   "need": "1) Preziosi 2025 (ảnh báo chí)\n2) Preziosi phỏng vấn (ảnh báo chí)",
+   "screen_text": "«Non rifarei Elisa di Rivombrosa»",
+   "kind": "MỚI",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Alessandro+Preziosi+2025",
+    "2) https://www.google.com/search?tbm=isch&q=Alessandro+Preziosi+intervista+2025"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~6s. KHÔNG dùng clip Belve (Rai)."
+  },
+  {
+   "row": 79,
+   "it": "Preziosi, nato a Napoli nel millenovecentosettantatré, ha scelto soprattutto il teatro. Oggi ha cinquantatré anni, e nel duemilaventisei è Sant'Agostino: in una miniserie Rai e sul palco, con Le Confessioni.",
+   "vi": "Preziosi, sinh ở Napoli năm 1973, chủ yếu chọn sân khấu. Hôm nay anh 53 tuổi, và năm 2026 anh là Thánh Augustine: trong một miniseries của Rai và trên sân khấu, với Những lời thú tội.",
+   "need": "1) Preziosi vai Thánh Augustine\n2) Preziosi trên sân khấu Le Confessioni\n3) Preziosi ở sự kiện 2026",
+   "screen_text": "OGGI • 53 ANNI",
+   "kind": "MỚI",
+   "count": 3,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Alessandro+Preziosi+Sant%27Agostino",
+    "2) https://www.google.com/search?tbm=isch&q=Alessandro+Preziosi+Le+Confessioni+Sant%27Agostino+teatro",
+    "3) https://www.google.com/search?tbm=isch&q=Alessandro+Preziosi+2026"
+   ],
+   "notes": "3 ảnh, mỗi ảnh ~5s. —"
+  },
+  {
+   "row": 80,
+   "it": "Per l'estate era atteso anche nei panni di San Francesco, in piazza a San Miniato.",
+   "vi": "Mùa hè, anh còn được chờ đợi trong vai Thánh Francis, tại quảng trường ở San Miniato.",
+   "need": "1) STOCK quảng trường San Miniato\n2) STOCK San Miniato, Toscana",
+   "screen_text": "",
+   "kind": "STOCK",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=San+Miniato+piazza+Duomo",
+    "2) https://www.google.com/search?tbm=isch&q=San+Miniato+Toscana"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~3s. —"
+  },
+  {
+   "row": 81,
+   "it": "E allora, perché Elisa e Fabrizio non sono mai tornati a Rivombrosa?",
+   "vi": "Vậy thì, vì sao Elisa và Fabrizio không bao giờ trở lại Rivombrosa?",
+   "need": "Elisa và Fabrizio trong phim, chuyển dần đen trắng",
+   "screen_text": "",
+   "kind": "DÙNG LẠI",
+   "count": 1,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Elisa+e+Fabrizio+Rivombrosa"
+   ],
+   "notes": "Dùng lại ảnh đã tải ở cảnh có lời: «E né lui né la sua Elisa sono…». Dấu ? vàng."
+  },
+  {
+   "row": 82,
+   "it": "La risposta, forse, l'ha data lui stesso, nella stessa intervista a Belve. Subito dopo quella frase, ha corretto il tiro: «In realtà lo rifarei, perché poi è nata una figlia meravigliosa».",
+   "vi": "Câu trả lời, có lẽ, chính anh đã nói trong cùng cuộc phỏng vấn ở Belve. Ngay sau câu đó, anh sửa lời: «Thật ra tôi sẽ đóng lại, vì sau đó có một cô con gái tuyệt vời».",
+   "need": "1) Preziosi chân dung ấm\n2) Preziosi cười\n3) Fabrizio trong phim, ánh sáng ấm",
+   "screen_text": "«In realtà lo rifarei, perché poi è nata una figlia meravigliosa»",
+   "kind": "MỚI",
+   "count": 3,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Alessandro+Preziosi+sorriso",
+    "2) https://www.google.com/search?tbm=isch&q=Alessandro+Preziosi+sorriso",
+    "3) https://www.google.com/search?tbm=isch&q=Fabrizio+Ristori"
+   ],
+   "notes": "3 ảnh, mỗi ảnh ~5s. Câu trích chữ trắng nghiêng. Nhạc nhẹ lên."
+  },
+  {
+   "row": 83,
+   "it": "Rivombrosa gli ha tolto qualcosa nel lavoro, e gli ha dato la cosa più importante nella vita. Forse è per questo che non serve tornarci: quella storia, per loro, è già finita nel modo giusto.",
+   "vi": "Rivombrosa lấy đi của anh một thứ trong công việc, và cho anh điều quan trọng nhất trong đời. Có lẽ vì vậy mà không cần quay lại: với họ, câu chuyện đó đã kết thúc đúng cách.",
+   "need": "1) Elisa và Fabrizio, cảnh cuối đẹp\n2) Elisa và Fabrizio ôm nhau\n3) Elisa cận mặt, cảnh cuối",
+   "screen_text": "",
+   "kind": "CŨ",
+   "count": 3,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Elisa+di+Rivombrosa+finale",
+    "2) https://www.google.com/search?tbm=isch&q=Elisa+Fabrizio+abbraccio+Rivombrosa",
+    "3) https://www.google.com/search?tbm=isch&q=Elisa+Scalzi+finale"
+   ],
+   "notes": "3 ảnh, mỗi ảnh ~5s. Fade rất chậm."
+  },
+  {
+   "row": 84,
+   "it": "Rivombrosa, intanto, non è mai sparita. All'epoca la gente comprava abiti ispirati a quelli di Elisa, bambole, album di figurine, e in Piemonte nacquero perfino itinerari nei luoghi delle riprese.",
+   "vi": "Rivombrosa, trong khi đó, chưa bao giờ biến mất. Hồi đó người ta mua váy áo theo kiểu của Elisa, búp bê, album hình dán, và ở Piemonte còn có cả các tour tham quan nơi quay phim.",
+   "need": "1) Lâu đài ở Piemonte nơi quay phim (kiểm tra tên trước khi dùng)\n2) Trang phục Elisa trưng bày\n3) STOCK lâu đài, đồi Piemonte",
+   "screen_text": "",
+   "kind": "STOCK",
+   "count": 3,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Castello+di+Agli%C3%A8+Elisa+di+Rivombrosa",
+    "2) https://www.google.com/search?tbm=isch&q=abiti+Elisa+di+Rivombrosa+mostra",
+    "3) https://www.google.com/search?tbm=isch&q=Piemonte+castello+colline"
+   ],
+   "notes": "3 ảnh, mỗi ảnh ~5s. ⚠️ Nghe lại ~13:59: CC ghi «la moda» trước câu. Nếu là tiếng thừa thì cắt."
+  },
+  {
+   "row": 85,
+   "it": "Dal duemilaventitré si parla di un ritorno con un cast tutto nuovo, senza di loro.",
+   "vi": "Từ năm 2023 người ta nói về việc làm lại với dàn diễn viên hoàn toàn mới, không có họ.",
+   "need": "1) STOCK bảng clapper / phim trường trống\n2) STOCK máy quay phim cũ",
+   "screen_text": "",
+   "kind": "STOCK",
+   "count": 2,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=ciak+cinema+set+vuoto",
+    "2) https://www.google.com/search?tbm=isch&q=cinepresa+vintage"
+   ],
+   "notes": "2 ảnh, mỗi ảnh ~5s. —"
+  },
+  {
+   "row": 86,
+   "it": "Io, ad oggi, non ho trovato conferme ufficiali. E adesso tocca a voi. All'inizio vi ho chiesto: Elisa o Lucrezia? Dopo aver visto che cosa è successo a Vittoria e a Jane, la vostra risposta è cambiata?",
+   "vi": "Tôi, đến nay, chưa thấy xác nhận chính thức nào. Và giờ đến lượt các bạn. Đầu video tôi đã hỏi: Elisa hay Lucrezia? Sau khi biết chuyện gì đã xảy ra với Vittoria và Jane, câu trả lời của bạn có thay đổi không?",
+   "need": "1) Elisa\n2) Lucrezia\n3) Elisa và Lucrezia cùng khung hình trong phim",
+   "screen_text": "ELISA O LUCREZIA?",
+   "kind": "DÙNG LẠI",
+   "count": 3,
+   "links": [
+    "1) https://www.google.com/search?tbm=isch&q=Vittoria+Puccini+Elisa+Scalzi",
+    "2) https://www.google.com/search?tbm=isch&q=Jane+Alexander+Lucrezia+Van+Necker",
+    "3) https://www.google.com/search?tbm=isch&q=Elisa+Lucrezia+Rivombrosa+scena"
+   ],
+   "notes": "3 ảnh, mỗi ảnh ~5s. Dùng lại ảnh đã tải ở cảnh có lời: «Prima però una domanda, da scrivere nei commenti:…». Nhắc lại câu hỏi đầu video. ⚠️ Nghe lại ~14:24: có thể có «grazie ciao» thừa."
+  },
+  {
+   "row": 87,
+   "it": "Scrivetelo nei commenti. E ditemi quale fiction volete ritrovare nel prossimo video. Ci vediamo lì.",
+   "vi": "Hãy viết vào bình luận. Và cho tôi biết bạn muốn gặp lại bộ phim nào trong video tiếp theo. Hẹn gặp ở đó.",
+   "need": "—",
+   "screen_text": "SCRIVETELO NEI COMMENTI",
+   "kind": "CHỮ",
+   "count": 0,
+   "links": [],
+   "notes": "Giữ 20 giây cho end screen."
+  }
+ ],
+ "guide": [
+  "TẬP: ELISA DI RIVOMBROSA – BẢNG PHÂN CẢNH (kênh Dopo i Titoli di Coda)",
+  "Thời lượng audio: 14:46. Tổng 87 cảnh, mỗi dòng 1 cảnh theo đúng thứ tự lời đọc. Cột tiếng Ý là đúng kịch bản (không theo phụ đề tự động).",
+  "CHỮ HIỆN TRÊN MÀN HÌNH: chỉ những ô có chữ (in màu nâu đậm) mới đưa lên video. Ô có dấu '—' = không có chữ.",
+  "Bước 1: đọc tab '1. Nhân vật' để nhận mặt từng diễn viên trước khi tải ảnh.",
+  "Bước 2: tab '2. Cảnh dựng'. Màu nền xen kẽ = mỗi chương diễn viên.",
+  "⚠️ NGHE LẠI AUDIO TRƯỚC KHI DỰNG – phụ đề tự động có những chữ không có trong kịch bản:",
+  "• 0:40 «grazie ciao»  • 0:57 «ciao»  • 2:08 «grazie»  • 3:25 «sì»  • 5:01–5:06 «ciao ciao»  • 5:10 «tre»",
+  "• 5:55 «si è sposato»  ← nếu có thật thì PHẢI CẮT (sai sự thật về Leroy)",
+  "• 6:22 «grazie»  • 6:49 «è morta allora»  ← nếu có thật thì CẮT",
+  "• 7:13 «grazie»  • 8:31 «di tutti»  • 10:21 «dice»  • 13:59 «la moda»  • 14:24 «grazie ciao»",
+  "Hầu hết rơi đúng chỗ ngắt nghỉ. Nếu là tiếng thừa của ElevenLabs thì cắt ngay trong CapCut, hoặc tạo lại riêng đoạn đó. Nếu chỉ là lỗi nhận dạng phụ đề (thực ra im lặng) thì bỏ qua.",
+  "Phụ đề này có lỗi chính tả (tên riêng, số). Nếu bật phụ đề cho video thì phải dùng bản phụ đề đã sửa.",
+  "Quy tắc chung: ảnh 4–6 giây zoom nhẹ; clip ≤5 giây TẮT TIẾNG; chữ vàng #C9A14A hoặc trắng.",
+  "CỘT 'LOẠI ẢNH': CŨ = ảnh thời phim (2003–2007) hoặc trước đó; MỚI = ảnh 2022–2026; POSTER = poster phim/series; STOCK = ảnh minh hoạ Pexels không có người nổi tiếng; CHỮ = chỉ chữ; DÙNG LẠI = lấy ảnh đã tải ở cảnh trước.",
+  "Người đã mất: ảnh cuối lúc còn khoẻ, chuyển đen trắng. Không ảnh lúc ốm, không ảnh đám tang.",
+  "Kiểu chữ: tên diễn viên VÀNG to + vai TRẮNG nhỏ góc dưới trái; câu trích TRẮNG nghiêng; năm/nơi sinh TRẮNG trên nền đen.",
+  "BẢN QUYỀN: không dùng nhạc gốc của phim; không dùng hình Gladiator, James Bond, Notting Hill, Phenomena; không dùng logo Rai, Mediaset, GF; clip gốc Mediaset ≤5 giây, tắt tiếng.",
+  "NHẠY CẢM: Puccini và Preziosi chỉ dùng ảnh trong phim hoặc ảnh sự kiện riêng từng người. Không ảnh con gái, không ảnh đời thường của cặp đôi."
+ ]
+}

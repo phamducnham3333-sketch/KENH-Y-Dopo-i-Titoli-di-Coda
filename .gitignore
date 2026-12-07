@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+out/
+episodes/*/assets/
+episodes/*/audio_local/
+episodes/*/review/
+*.mp4
+*.mov
+*.wav
+*.mp3
+!brand/sfx/*.mp3
+*.zip
+*.xlsx
+.env

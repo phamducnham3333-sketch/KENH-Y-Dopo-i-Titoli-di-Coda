@@ -1,0 +1,162 @@
+"""Luật kênh đã chốt với chủ kênh: mỗi test là một luật. Sửa luật thì sửa test và AGENTS.md cùng lúc."""
+import json
+import os
+import subprocess
+import sys
+
+import numpy as np
+import pytest
+from PIL import Image, ImageDraw
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "scripts"))
+
+from engine import brand, canvas, sfx  # noqa: E402
+from engine.ctx import Ctx  # noqa: E402
+from engine.layouts import build  # noqa: E402
+import preflight  # noqa: E402
+
+B = json.load(open(os.path.join(ROOT, "brand", "brand.json"), encoding="utf-8"))
+
+
+# ---------------------------------------------------------------- nhận diện
+def test_no_screen_frame():
+    assert B["screen_frame"] is False
+    v = np.asarray(canvas.velvet().convert("RGB")).astype(int)
+    gold = np.array([0xC9, 0xA1, 0x4A])
+    assert np.abs(v[:12, :, :] - gold).sum(-1).min() > 60, "viền màn hình không được có khung vàng"
+
+
+def test_min_text_size():
+    with pytest.raises(ValueError):
+        brand.font("text", B["text_min_px"] - 1)
+    brand.font("text", B["text_min_px"])
+
+
+def test_lining_numerals_default():
+    assert "lnum" in B["font_features"]
+    d = ImageDraw.Draw(Image.new("RGB", (10, 10)))
+    f = brand.font("display", 120)
+    w_default = d.textlength("1903", font=f)
+    w_lnum = d.textlength("1903", font=f, features=["lnum"])
+    assert w_default == w_lnum
+
+
+def test_brand_colors():
+    c = B["colors"]
+    assert c["gold"].upper() == "#D6AF5A" and c["ivory"].upper() == "#ECDEBA"
+
+
+# ---------------------------------------------------------------- chuyển động
+@pytest.fixture()
+def assets(tmp_path):
+    rng = np.random.default_rng(1)
+    for name, size in {"small.jpg": (600, 800), "wide.jpg": (1920, 1080), "poster.jpg": (700, 1000)}.items():
+        Image.fromarray(rng.integers(0, 255, (size[1], size[0], 3), dtype=np.uint8)).save(tmp_path / name)
+    return tmp_path
+
+
+def _frames(ctx, sc, ts):
+    fn = build(ctx, sc)
+    out = []
+    for t in ts:
+        ctx.now = sc["start"] + t
+        out.append(np.asarray(fn(t, sc["end"] - sc["start"]).convert("RGB")).astype(int))
+    return out
+
+
+def test_image_on_velvet_is_still(assets):
+    sc = {"layout": "shots", "start": 0, "end": 6, "shots": [{"image": "small.jpg"}]}
+    a, b = _frames(Ctx(str(assets)), sc, [0.5, 5.5])
+    assert np.abs(a - b).max() == 0, "ảnh trên nền nhung phải đứng im"
+
+
+def test_fullframe_moves_only_if_long(assets):
+    long_ = {"layout": "shots", "start": 0, "end": 6, "shots": [{"image": "wide.jpg"}]}
+    a, b = _frames(Ctx(str(assets)), long_, [0.5, 5.5])
+    assert np.abs(a - b).max() > 0, "ảnh tràn màn hình ≥3s phải chuyển động"
+    short = {"layout": "shots", "start": 0, "end": 2.5, "shots": [{"image": "wide.jpg"}]}
+    a, b = _frames(Ctx(str(assets)), short, [0.2, 2.3])
+    assert np.abs(a - b).max() == 0, "ảnh hiện dưới 3s đứng im"
+
+
+def test_motion_cycle_and_ab():
+    ctx = Ctx(".")
+    assert [ctx.next_move() for _ in range(6)] == B["motion"]["cycle"]
+    assert [ctx.next_side() for _ in range(4)] == ["A", "B", "A", "B"]
+
+
+# ---------------------------------------------------------------- âm thanh
+def test_sfx_overlap_rejected():
+    with pytest.raises(sfx.OverlapError):
+        sfx.check_overlap([{"t": 1.0, "kind": "line", "dur": 1.0}, {"t": 1.3, "kind": "whoosh", "dur": None}])
+    sfx.check_overlap([{"t": 1.0, "kind": "line", "dur": 0.5}, {"t": 3.0, "kind": "whoosh", "dur": None}])
+
+
+def test_no_ding_and_key_unused():
+    keys = set(B["sfx"].keys())
+    assert "ding" not in keys and "key" not in keys
+
+
+# ---------------------------------------------------------------- preflight
+def _episode(tmp_path, scenes, cast=None):
+    src = {"cast": cast or [{"name": "Viva Uno", "role": "conte", "alive": True},
+                            {"name": "Morto Due", "role": "padre", "alive": False}],
+           "rows": [{"row": 1, "screen_text": "VIVA UNO\nconte"}]}
+    (tmp_path / "source.json").write_text(json.dumps(src), encoding="utf-8")
+    sb = {"episode": "x", "source": "source.json", "audio": "a.mp3", "music": "m.mp3", "assets_dir": ".",
+          "end": scenes[-1]["end"], "scenes": scenes}
+    p = tmp_path / "storyboard.json"
+    p.write_text(json.dumps(sb), encoding="utf-8")
+    return preflight.check(str(p), check_files=False)
+
+
+def test_preflight_bw_living_rejected(tmp_path):
+    errs, _ = _episode(tmp_path, [{"layout": "shots", "start": 0, "end": 4,
+                                   "shots": [{"image": "a.jpg", "people": ["Viva Uno"], "bw": True}]}])
+    assert any("đen trắng" in e for e in errs)
+    errs, _ = _episode(tmp_path, [{"layout": "shots", "start": 0, "end": 4,
+                                   "shots": [{"image": "a.jpg", "people": ["Morto Due"], "bw": True}]}])
+    assert not errs
+
+
+def test_preflight_name_card_solo(tmp_path):
+    sc = {"row": 1, "layout": "name_card", "start": 0, "end": 5, "image": "a.jpg", "people": ["Viva Uno", "Morto Due"],
+          "name": "VIVA UNO", "role": "conte", "text": "VIVA UNO\nconte"}
+    errs, _ = _episode(tmp_path, [sc])
+    assert any("đúng 1 người" in e for e in errs) and any("solo" in e for e in errs)
+    sc.update(people=["Viva Uno"], solo=True)
+    errs, _ = _episode(tmp_path, [sc])
+    assert not errs
+
+
+def test_preflight_ai_image_rejected(tmp_path):
+    for name in ("Chân dung được khôi phục.png", "Phục hồi khung hình.png", "foto-restored.jpg", "x_upscaled.jpg"):
+        errs, _ = _episode(tmp_path, [{"layout": "shots", "start": 0, "end": 4,
+                                       "shots": [{"image": name, "people": ["Viva Uno"]}]}])
+        assert any("AI" in e for e in errs), name
+
+
+def test_preflight_text_must_match_sheet(tmp_path):
+    sc = {"row": 1, "layout": "name_card", "start": 0, "end": 5, "image": "a.jpg", "people": ["Viva Uno"], "solo": True,
+          "name": "VIVA UNO", "role": "conte", "text": "VIVA UNO\nconte di Rivombrosa"}
+    errs, _ = _episode(tmp_path, [sc])
+    assert any("khác bảng phân cảnh" in e for e in errs)
+
+
+def test_preflight_memoriam_text_living(tmp_path):
+    errs, _ = _episode(tmp_path, [{"layout": "shots", "start": 0, "end": 4, "text": "In memoria",
+                                   "shots": [{"image": "a.jpg", "people": ["Viva Uno"]}]}])
+    assert any("tưởng niệm" in e for e in errs)
+
+
+def test_preflight_first_face(tmp_path):
+    errs, _ = _episode(tmp_path, [{"layout": "shots", "start": 0, "end": 4, "shots": [{"image": "a.jpg", "people": []}]}])
+    assert any("3 giây đầu" in e for e in errs)
+
+
+def test_elisa_storyboard_passes():
+    p = os.path.join(ROOT, "episodes", "elisa-di-rivombrosa", "storyboard.json")
+    errs, _ = preflight.check(p, check_files=False)
+    assert errs == []
