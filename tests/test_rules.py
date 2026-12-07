@@ -191,3 +191,19 @@ def test_preflight_placeholder_rejected(tmp_path):
     errs, _ = _episode(tmp_path, [{"layout": "caption", "style": "band", "start": 0, "end": 4, "text": "[TẬP SAU]",
                                    "rows": [1, 1], "row": 1, "shots": [{"image": "a.jpg", "people": ["Viva Uno"]}]}])
     assert any("giữ chỗ" in e for e in errs)
+
+
+def test_caption_label_stays_in_its_row(tmp_path):
+    """Nhãn chữ chỉ hiện trong dòng của nó; sang ảnh dòng sau thì hết nhãn (chủ kênh 07/12)."""
+    for k, col in enumerate([(200, 60, 60), (60, 200, 60), (60, 60, 200)]):
+        Image.new("RGB", (1920, 1080), col).save(tmp_path / f"c{k}.jpg")
+    ctx = Ctx(str(tmp_path))
+    sc = {"layout": "caption", "style": "tag", "text": "GENNAIO 1987", "row": 1, "start": 0, "end": 12,
+          "shots": [{"image": f"c{k}.jpg", "share": 4, "row": 1 + k, "move": "zoom_in"} for k in range(3)]}
+    f = build(ctx, sc)
+    ref = build(ctx, dict(sc, layout="shots"))  # cùng ảnh, không nhãn
+    y = 1080 - 160
+    with_label = np.asarray(f(3.0, 12))[y, 960]
+    assert not np.allclose(with_label, np.asarray(ref(3.0, 12))[y, 960], atol=3)
+    for t in (6.0, 10.0):
+        assert np.allclose(np.asarray(f(t, 12))[y, 960], np.asarray(ref(t, 12))[y, 960], atol=3)

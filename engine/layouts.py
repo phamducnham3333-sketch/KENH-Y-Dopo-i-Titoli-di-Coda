@@ -294,17 +294,19 @@ def build_name_card(ctx, sc):
 
 # ---------------------------------------------------------------- chữ đè lên ảnh (tập 3)
 def _tag(ctx, t, text, fnt, at):
-    """Nhãn góc trên trái: hộp bordeaux, chữ ngà đánh máy, vạch vàng dưới."""
+    """Nhãn thông tin ở vùng phụ đề (giữa, sát đáy): hộp bordeaux mở từ giữa ra, chữ ngà đánh máy, vạch vàng dưới.
+    Chủ kênh 07/12: đặt ở chỗ phụ đề cho khỏi che mặt người."""
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(lay)
     tw = text_width(d, text, fnt, 6)
     p = ease((t - at) / 0.35)
     if p <= 0:
         return lay
-    x0, y0 = M, 70
-    d.rectangle([x0, y0, x0 + (tw + 64) * p, y0 + 88], fill=C["bordeaux"] + (235,))
-    d.rectangle([x0, y0 + 88, x0 + (tw + 64) * p, y0 + 93], fill=C["gold_box"] + (255,))
-    typewriter(ctx, d, (x0 + 32, y0 + 62), text, fnt, C["ivory"], t - at - 0.3,
+    bw = (tw + 64) * p
+    y0 = H - 205
+    d.rectangle([W / 2 - bw / 2, y0, W / 2 + bw / 2, y0 + 88], fill=C["bordeaux"] + (235,))
+    d.rectangle([W / 2 - bw / 2, y0 + 88, W / 2 + bw / 2, y0 + 93], fill=C["gold_box"] + (255,))
+    typewriter(ctx, d, (W / 2 - tw / 2, y0 + 62), text, fnt, C["ivory"], t - at - 0.3,
                cps=B["typewriter_cps"]["portrait"], tracking=6)
     return lay
 
@@ -354,15 +356,26 @@ def build_caption(ctx, sc):
     else:
         fnt = font("text", SIZES["label"])
 
+    shares = [x.get("share", 1) for x in sc["shots"]] if "shots" in sc else [1]
+    k = max(0, min(len(shares) - 1, sc.get("text_row", sc.get("row", 0)) - sc.get("row", 0)))
+    t_from, t_to = sum(shares[:k]) / sum(shares), sum(shares[:k + 1]) / sum(shares)  # chữ chỉ nằm trong dòng của nó
+
     def f(t, dur):
         img = inner(t, dur)
+        t0, t1 = t_from * dur, t_to * dur
+        if not (t0 <= t < t1 + 0.4):
+            return img.convert("RGB")
+        out = (1 - ease((t - (t1 - 0.35)) / 0.35)) if t1 < dur - 0.01 else 1.0
+        t = t - t0
         if style == "question":
-            img = Image.blend(img.convert("RGB"), Image.new("RGB", (W, H), C["ink"]), 0.55)
+            img = Image.blend(img.convert("RGB"), Image.new("RGB", (W, H), C["ink"]), 0.55 * max(0.0, min(1.0, out)))
             lay = _question(ctx, t, text, fnt, at)
         elif style == "tag":
             lay = _tag(ctx, t, text, fnt, at)
         else:
             lay = _band(ctx, t, text, fnt, at)
+        if out < 1:
+            lay = fade_layer(lay, max(0.0, out))
         return _over(img, lay).convert("RGB")
     return f
 
