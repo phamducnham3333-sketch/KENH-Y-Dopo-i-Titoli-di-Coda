@@ -1,4 +1,4 @@
-# KÊNH Ý – Dopo i Titoli di Coda (kenh-y-dopo-titoli-studio)
+# KÊNH Ý – Dopo i Titoli di Coda (repo KENH-Y-Dopo-i-Titoli-di-Coda)
 
 Xưởng dựng video cho kênh YouTube tiếng Ý **«Dopo i Titoli di Coda»** (diễn viên phim truyền hình Ý cũ giờ ra sao).
 Python + Pillow + NumPy + FFmpeg. Không dùng Three.js.
