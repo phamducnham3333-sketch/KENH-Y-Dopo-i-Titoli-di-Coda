@@ -100,6 +100,12 @@ Tên dài trên thẻ tên tự thu nhỏ cho vừa (không dưới 64 px). Ch�
 - Tập đầy đủ (`"full_episode": true`): end screen 20 s ở cuối (bố cục chưa thiết kế: phải gửi chủ kênh duyệt trước).
 - Thumbnail theo `brand/README.md` mục Thumbnail (Anton, ảnh trước/sau, câu móc trong hộp vàng).
 
+## 8b. Chọn ảnh theo năm
+
+Bảng ghi ảnh diễn viên «năm 1987» mà diễn viên ít ảnh năm đó: lấy ảnh bất kỳ trong cùng thập niên (1980–1989), ưu tiên ảnh to, nét, có thể tràn màn hình.
+Chỉ bắt buộc đúng năm khi lời đọc nói về một sự kiện của chính năm đó (nhận giải, đám cưới, vai đầu tiên…).
+Luôn ưu tiên ảnh khổ lớn (≥ 1600 px) để tràn màn hình; ảnh nhỏ trên nền nhung chỉ khi không còn ảnh nào khác.
+
 ## 9. Mỗi tập một thiết kế riêng (chống «reused content»)
 
 Nhận diện kênh (màu, font, các bố cục đã duyệt) giữ nguyên. Những thứ đổi theo từng tập nằm trong `design.json`:
@@ -139,3 +145,6 @@ Trong một tập: hai ảnh liền nhau không cùng chuyển động; ảnh d�
 | 07/12/2026 | Thẻ tên: trượt và mờ dần, cả khối một lần | name_card trượt 40 px + mờ 0.5 s, một whoosh |
 | 07/12/2026 | Tham khảo quy chuẩn kênh Pháp nhưng kênh Ý phải sáng tạo riêng | chỉ lấy bài học chung: design.json mỗi tập + check_design, chống lặp chuyển động, kiểm tên/số theo lời đọc, chữ giữ chỗ, bản nháp có số dòng, bảng soát ảnh, báo cáo; không lấy màu, font, bố cục của kênh Pháp |
 | 07/12/2026 | «Sao không tự tìm ảnh mà bắt tao tìm?» | tự tìm và tải ảnh cho từng dòng (báo Ý có chú thích, poster, stock giấy phép mở), chỉ hỏi chủ kênh khi thật sự không có ảnh |
+| 07/12/2026 | Ảnh theo năm: ít ảnh thì lấy trong cùng thập niên, chỉ sự kiện cụ thể mới cần đúng năm | mục 8b |
+| 07/12/2026 | Nhãn chữ che mặt người, kéo dài sang dòng khác | nhãn ở vùng phụ đề (giữa, sát đáy), chỉ hiện trong dòng có chữ; test `test_caption_label_stays_in_its_row` |
+| 07/12/2026 | Ảnh nhỏ trên nền nhung quá nhiều | ưu tiên ảnh phim khổ lớn; ảnh dọc/vuông đủ nét dùng `fill` cắt khung 16:9 quanh mặt |
