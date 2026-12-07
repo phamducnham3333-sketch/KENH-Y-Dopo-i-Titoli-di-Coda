@@ -29,6 +29,9 @@ Kênh YouTube tiếng Ý: diễn viên các phim truyền hình Ý cũ giờ ra 
 11. `python scripts/report.py episodes/<tập>/storyboard.json out/<ten-file>.mp4 > episodes/<tập>/report.md`.
 12. `python -m pytest -q tests` trước mỗi commit.
 
+**Mỗi tập dựng làm 2 lần** (chủ kênh 07/12): dựng nửa đầu (`--end` = mốc cắt cảnh gần giữa tập), gửi duyệt, sửa xong mới dựng nửa sau (`--start`).
+Thử nghiệm kiểu mới thì dựng 2 phút đầu trước. Đổi bố cục/nhãn thì gửi ảnh tĩnh duyệt trước khi dựng lại.
+
 ## 2. Nhận diện (chi tiết: `brand/README.md`, số liệu: `brand/brand.json`)
 
 - 1920×1080, 30 fps, h264 crf 18, aac 192k. Đỉnh âm ≤ -1 dB (engine có limiter).
@@ -105,6 +108,7 @@ Tên dài trên thẻ tên tự thu nhỏ cho vừa (không dưới 64 px). Ch�
 Bảng ghi ảnh diễn viên «năm 1987» mà diễn viên ít ảnh năm đó: lấy ảnh bất kỳ trong cùng thập niên (1980–1989), ưu tiên ảnh to, nét, có thể tràn màn hình.
 Chỉ bắt buộc đúng năm khi lời đọc nói về một sự kiện của chính năm đó (nhận giải, đám cưới, vai đầu tiên…).
 Luôn ưu tiên ảnh khổ lớn (≥ 1600 px) để tràn màn hình; ảnh nhỏ trên nền nhung chỉ khi không còn ảnh nào khác.
+`fill` chỉ dùng cho ảnh thật sự nét: ảnh mờ/phóng to mà cắt khung thì vỡ hạt, để trên nền nhung còn hơn (xem ảnh tĩnh trước).
 
 ## 9. Mỗi tập một thiết kế riêng (chống «reused content»)
 
@@ -148,3 +152,4 @@ Trong một tập: hai ảnh liền nhau không cùng chuyển động; ảnh d�
 | 07/12/2026 | Ảnh theo năm: ít ảnh thì lấy trong cùng thập niên, chỉ sự kiện cụ thể mới cần đúng năm | mục 8b |
 | 07/12/2026 | Nhãn chữ che mặt người, kéo dài sang dòng khác | nhãn ở vùng phụ đề (giữa, sát đáy), chỉ hiện trong dòng có chữ; test `test_caption_label_stays_in_its_row` |
 | 07/12/2026 | Ảnh nhỏ trên nền nhung quá nhiều | ưu tiên ảnh phim khổ lớn; ảnh dọc/vuông đủ nét dùng `fill` cắt khung 16:9 quanh mặt |
+| 07/12/2026 | Mỗi tập chia 2 lần dựng | nửa đầu → duyệt → nửa sau |

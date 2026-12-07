@@ -649,12 +649,7 @@
       "Fabrizio Bracconeri",
       "Nicoletta Elmi"
      ],
-     "crop": [
-      0,
-      0,
-      0.6,
-      1
-     ],
+     "focus": 0.4,
      "share": 5.8,
      "row": 47
     }
@@ -842,12 +837,6 @@
       "Fabio Ferrari",
       "Fabrizio Bracconeri",
       "Nicoletta Elmi"
-     ],
-     "crop": [
-      0,
-      0,
-      0.6,
-      1
      ],
      "share": 5.8,
      "row": 59
@@ -1273,12 +1262,6 @@
      "image": "tg24_09.jpg",
      "people": [
       "Fabrizio Bracconeri"
-     ],
-     "crop": [
-      0.2,
-      0,
-      1,
-      1
      ],
      "share": 5.4,
      "row": 91
