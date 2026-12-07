@@ -31,11 +31,16 @@ def _over(base, layer):
 # ---------------------------------------------------------------- ảnh đơn
 def shot_fn(ctx, spec):
     im = cv.crop_rel(ctx.image(spec["image"]), spec.get("crop"))
+    if spec.get("fill") and not cv.fits_cover(im.size):  # ảnh dọc/vuông đủ nét: cắt khung 16:9 quanh mặt để tràn màn hình
+        w, h = im.size
+        ch = min(h, round(w * 9 / 16))
+        y0 = round(max(0, min(h - ch, spec.get("focus", 0.35) * h - ch / 2)))
+        im = im.crop((0, y0, w, y0 + ch))
     small = cv.is_small(im.size)
     cover_ok = cv.fits_cover(im.size)
     kind = spec.get("move") or (ctx.next_move(spec["image"]) if cover_ok else None)
     amp = MOTION["amp_small"] if small else MOTION["amp_large"]
-    base = (cv.cover(im, spec.get("focus", 0.5)) if cover_ok else
+    base = (cv.cover(im, 0.5 if spec.get("fill") else spec.get("focus", 0.5)) if cover_ok else
             cv.on_velvet(im, tuple(spec.get("center", (W / 2, H / 2))), tuple(spec.get("box", (W - 300, H - 180)))))
     bw = spec.get("bw")  # chỉ cho người đã mất; preflight kiểm tra
 

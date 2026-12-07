@@ -29,19 +29,21 @@ S = lambda name: I(name)  # noqa: E731  ảnh stock, không người
 PLAN = [
     (1, 3, "caption", dict(style="tag", shots=[I("tg24_lead.jpg", FF, BR, NE, SG), S("stock_classroom_desks_2.jpg"),
                                                  S("stock_school_bell_2.jpg")])),
-    (4, 5, "shots", [I("tg24_01.jpg", FF), I("ilgiornale_10.png", note="cảnh phim")]),
+    # chủ kênh 07/12: thẻ tên Ferrari ngay khi lời đọc nhắc tên (dòng 4), chữ lấy từ thẻ của bảng ở dòng 122
+    (4, 4, "name_card", dict(image="tg24_01.jpg", people=[FF], solo=True, text_row=122)),
+    (5, 5, "shots", [I("ilgiornale_10.png", FF, note="Chicco trong phim")]),
     (6, 7, "shots", [S("stock_bar_counter_3.jpg"), I("sussidiario_ferrari_2026.jpg", FF)]),
     (8, 9, "caption", dict(style="question", shots=[I("ilgiornale_07.png"), S("stock_corridor_3.jpg")])),
     (10, 13, "grid", dict(title="A CHI ASSOMIGLIAVATE?", tiles=[
         I("tg24_01.jpg", FF, label="Chicco"), I("tg24_08.jpg", BR, label="Bruno Sacchi"),
         I("tg24_20.jpg", NE, label="Benedetta"), I("tg24_12.jpg", SG, label="Sharon")])),
-    (14, 16, "caption", dict(style="band", shots=[I("risi_rollingstone.jpg", others=["Claudio Risi"]),
+    (14, 16, "caption", dict(style="tag", shots=[I("risi_rollingstone.jpg", others=["Claudio Risi"]),
                                                   I("ilgiornale_02.png"), I("blitz_terzac_ansa.jpg")])),
     (17, 20, "shots", [I("ilgiornale_03.png"), S("stock_exam_paper_1.jpg"), I("ilgiornale_09.png"), I("ilgiornale_08.png")]),
-    # thẻ tên đặt ở dòng lời đọc nhắc tên/vai (dòng 22 «Sharon Zampetti»), chữ lấy từ dòng 21 của bảng
-    (21, 21, "shots", [I("ilgiornale_02.png", crop=[0.3, 0, 1, 1])]),
-    (22, 22, "name_card", dict(image="tg24_12.jpg", people=[SG], solo=True, crop=[0.05, 0, 0.95, 1], text_row=21)),
-    (23, 23, "shots", [I("tg24_12.jpg", SG, crop=[0.15, 0.05, 0.85, 0.75])]),
+    # chủ kênh 07/12: thẻ tên Sharon đúng dòng 21 như bảng
+    (21, 21, "name_card", dict(image="tg24_12.jpg", people=[SG], solo=True, crop=[0.05, 0, 0.95, 1])),
+    (22, 22, "shots", [I("ilgiornale_06.png", SG, note="Sharon trong phim")]),
+    (23, 23, "shots", [I("tg24_12.jpg", SG, fill=True, focus=0.33)]),
     (24, 27, "shots", [I("dilei_cast.jpg", SG, FF, BR, NE), S("stock_milan_galleria_0.jpg"), S("stock_cinema_audience_2.jpg"),
                        S("stock_theatre_closed_3.jpg")]),
     (28, 32, "shots", [I("libero_3c.jpg", SG, FF, BR, NE, crop=[0.1, 0, 0.9, 1]), S("stock_theatre_closed_2.jpg"),
@@ -62,7 +64,7 @@ PLAN = [
     (51, 53, "shots", [I("mubi_elmi.jpg", NE), I("libero_elmi.jpg", NE, crop=[0, 0, 0.5, 1], logo=True,
                                                           note="ảnh ghép xưa/nay của libero: chỉ lấy nửa trái"),
                        S("stock_posters_wall_0.jpg")]),
-    (54, 56, "caption", dict(style="band", shots=[I("pc_morte-a-venezia_sac.jpg"), I("mubi_elmi.jpg", NE, crop=[0, 0, 1, 0.8]),
+    (54, 56, "caption", dict(style="tag", shots=[I("pc_morte-a-venezia_sac.jpg"), I("mubi_elmi.jpg", NE, crop=[0, 0, 1, 0.8]),
                                                   I("pc_profondo-rosso_locandina.jpg")],
                              note="Poster Reazione a catena có dao: bỏ, thay ảnh Elmi bé (luật không bạo lực).")),
     (57, 58, "shots", [I("poster_amarsi-un-po.jpg"), I("tg24_20.jpg", NE, crop=[0.2, 0, 1, 1])]),
@@ -85,19 +87,21 @@ PLAN = [
     (80, 80, "shots", [I("ilgiornale_01.png", crop=[0, 0, 1, 0.72], note="cắt bỏ chữ credit phía dưới")]),
     (81, 82, "shots", [I("tg24_09.jpg", BR), I("blitz_terzac_ansa.jpg")]),
     (83, 85, "shots", [S("stock_garage_0.jpg"), S("stock_vintage_car_1.jpg"), I("ilpost_verdone.jpg", others=["Carlo Verdone"])]),
-    (86, 88, "caption", dict(style="band", shots=[I("pc_acqua-e-sapone_sac.jpg"), I("poster_acqua-e-sapone.jpg", others=["Carlo Verdone"]),
+    (86, 88, "caption", dict(style="tag", shots=[I("pc_acqua-e-sapone_sac.jpg"), I("poster_acqua-e-sapone.jpg", others=["Carlo Verdone"]),
                                                   S("stock_cinema_audience_3.jpg")])),
-    (89, 91, "caption", dict(style="band", shots=[I("tg24_10.jpg", BR, others=["Rita Dalla Chiesa"]),
-                                                  I("sussidiario_bracconeri_2019.jpg", BR), I("tg24_09.jpg", BR, crop=[0.2, 0, 1, 1])])),
+    (89, 91, "caption", dict(style="tag", shots=[I("tg24_10.jpg", BR, others=["Rita Dalla Chiesa"]),
+                                                  I("sussidiario_bracconeri_2019.jpg", BR), I("tg24_09.jpg", BR, crop=[0.2, 0, 1, 1])],
+                             text="FORUM • 2004–2013",
+                             owner_text="chủ kênh 07/12: bỏ 1992–1995 vì lời đọc chỉ nói «inizio degli anni Novanta»")),
     (92, 94, "shots", [S("stock_trapani_0.jpg"), S("stock_sicily_country_2.jpg"), S("stock_trapani_1.jpg")]),
-    (95, 97, "caption", dict(style="band", shots=[I("lespresso_bracconeri_spazio.webp", BR), I("libero_bracconeri_2026b.jpg", BR),
+    (95, 97, "caption", dict(style="tag", shots=[I("lespresso_bracconeri_spazio.webp", BR), I("libero_bracconeri_2026b.jpg", BR),
                                                   S("stock_italy_map_1.jpg")])),
     (98, 98, "name_card", dict(image="libero_bracconeri_2026a.jpg", people=[BR], solo=True, crop=[0.2, 0, 0.8, 1])),
     (99, 99, "shots", [I("sussidiario_bracconeri_2023.jpg", BR)]),
     (100, 101, "shots", [I("tg24_05.jpg", RC), S("stock_handkerchief_1.jpg")]),
     (102, 102, "name_card", dict(image="tg24_04.jpg", people=[RC], solo=True)),
     (103, 104, "shots", [I("tg24_06.jpg", RC), I("tg24_05.jpg", RC, crop=[0.3, 0, 1, 1])]),
-    (105, 108, "caption", dict(style="band", shots=[I("tg24_05.jpg", RC, crop=[0.1, 0, 0.9, 1]), S("stock_posters_wall_0.jpg"),
+    (105, 108, "caption", dict(style="tag", shots=[I("tg24_05.jpg", RC, crop=[0.1, 0, 0.9, 1]), S("stock_posters_wall_0.jpg"),
                                                     I("tg24_07.jpg", RC), S("stock_cinema_audience_2.jpg")],
                                note="Thiếu poster L'ultima neve di primavera: dùng ảnh Cestiè nhỏ + tường poster.")),
     (109, 109, "shots", [S("stock_handkerchief_2.jpg")]),
@@ -125,10 +129,10 @@ PLAN = [
                          I("libero_bracconeri_2026a.jpg", BR), I("tg24_02.jpg", FF)]),
     (150, 150, "shots", [S("stock_school_bell_1.jpg")]),
     (151, 152, "shots", [I("libero_moccia_2026.jpg", FM, crop=[0.3, 0, 0.75, 1]), I("risi_rollingstone.jpg", others=["Claudio Risi"])]),
-    (153, 156, "caption", dict(style="band", shots=[I("libero_moccia_2026.jpg", FM, crop=[0.25, 0, 0.8, 1]), S("stock_magnifier_3.jpg"),
+    (153, 156, "caption", dict(style="tag", shots=[I("libero_moccia_2026.jpg", FM, crop=[0.25, 0, 0.8, 1]), S("stock_magnifier_3.jpg"),
                                                     S("stock_ponte_milvio_0.jpg"), S("stock_love_locks_0.jpg")])),
     (157, 158, "shots", [I("dilei_cast.jpg", SG, FF, BR, NE), S("stock_empty_class_light_2.jpg")]),
-    (159, 162, "caption", dict(style="band", shots=[I("libero_moccia_2026.jpg", FM, crop=[0.3, 0, 0.75, 1]), S("stock_stage_lights_3.jpg"),
+    (159, 162, "caption", dict(style="tag", shots=[I("libero_moccia_2026.jpg", FM, crop=[0.3, 0, 0.75, 1]), S("stock_stage_lights_3.jpg"),
                                                     S("stock_theatre_empty_3.jpg"), S("stock_question_blackboard_0.jpg")])),
     (163, 166, "grid", dict(title="CHICCO? SACCHI? BENEDETTA? SHARON?", tiles=[
         I("tg24_01.jpg", FF), I("tg24_08.jpg", BR), I("tg24_20.jpg", NE), I("tg24_12.jpg", SG)])),
@@ -175,7 +179,7 @@ def main():
             for i, sh in enumerate(sc["shots"]):
                 sh["share"] = rows[a + i]["hold"] if a + i <= b and len(sc["shots"]) == b - a + 1 else 1
                 sh["row"] = a + i
-        if text:
+        if text and "owner_text" not in sc:
             sc["text"] = text
         if lay == "name_card":
             sc["name"], sc["role"] = text.split("\n", 1)

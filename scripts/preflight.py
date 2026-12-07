@@ -112,7 +112,7 @@ def check(sb_path, check_files=True):
         st = (row or {}).get("screen_text", "").strip()
         shown = sc.get("text", "")
         if row is not None:
-            if st and norm_text(shown) != norm_text(st):
+            if st and norm_text(shown) != norm_text(st) and not sc.get("owner_text"):
                 E(f"{tag}: chữ trên màn hình «{shown}» khác bảng phân cảnh «{st}»")
             if not st and shown:
                 Wn(f"{tag}: có chữ «{shown}» nhưng bảng phân cảnh để trống")

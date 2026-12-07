@@ -51,24 +51,37 @@
    "row": 4,
    "rows": [
     4,
-    5
+    4
    ],
    "start": 13.3,
+   "end": 19.12,
+   "layout": "name_card",
+   "image": "tg24_01.jpg",
+   "people": [
+    "Fabio Ferrari"
+   ],
+   "solo": true,
+   "text_row": 122,
+   "text": "FABIO FERRARI\nChicco",
+   "name": "FABIO FERRARI",
+   "role": "Chicco"
+  },
+  {
+   "row": 5,
+   "rows": [
+    5,
+    5
+   ],
+   "start": 19.12,
    "end": 23.89,
    "layout": "shots",
    "shots": [
     {
-     "image": "tg24_01.jpg",
+     "image": "ilgiornale_10.png",
      "people": [
       "Fabio Ferrari"
      ],
-     "share": 5.5,
-     "row": 4
-    },
-    {
-     "image": "ilgiornale_10.png",
-     "people": [],
-     "note": "cảnh phim",
+     "note": "Chicco trong phim",
      "share": 5.5,
      "row": 5
     }
@@ -177,7 +190,7 @@
    "start": 59.42,
    "end": 75.04,
    "layout": "caption",
-   "style": "band",
+   "style": "tag",
    "shots": [
     {
      "image": "risi_rollingstone.jpg",
@@ -247,31 +260,6 @@
    ],
    "start": 96.61,
    "end": 101.27,
-   "layout": "shots",
-   "shots": [
-    {
-     "image": "ilgiornale_02.png",
-     "people": [],
-     "crop": [
-      0.3,
-      0,
-      1,
-      1
-     ],
-     "share": 6.0,
-     "row": 21
-    }
-   ],
-   "text": "SHARON GUSBERTI\nSharon Zampetti"
-  },
-  {
-   "row": 22,
-   "rows": [
-    22,
-    22
-   ],
-   "start": 101.27,
-   "end": 108.31,
    "layout": "name_card",
    "image": "tg24_12.jpg",
    "people": [
@@ -284,10 +272,30 @@
     0.95,
     1
    ],
-   "text_row": 21,
    "text": "SHARON GUSBERTI\nSharon Zampetti",
    "name": "SHARON GUSBERTI",
    "role": "Sharon Zampetti"
+  },
+  {
+   "row": 22,
+   "rows": [
+    22,
+    22
+   ],
+   "start": 101.27,
+   "end": 108.31,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "ilgiornale_06.png",
+     "people": [
+      "Sharon Gusberti"
+     ],
+     "note": "Sharon trong phim",
+     "share": 6.0,
+     "row": 22
+    }
+   ]
   },
   {
    "row": 23,
@@ -304,12 +312,8 @@
      "people": [
       "Sharon Gusberti"
      ],
-     "crop": [
-      0.15,
-      0.05,
-      0.85,
-      0.75
-     ],
+     "fill": true,
+     "focus": 0.33,
      "share": 6.0,
      "row": 23
     }
@@ -757,7 +761,7 @@
    "start": 265.12,
    "end": 280.68,
    "layout": "caption",
-   "style": "band",
+   "style": "tag",
    "shots": [
     {
      "image": "pc_morte-a-venezia_sac.jpg",
@@ -1209,7 +1213,7 @@
    "start": 420.15,
    "end": 437.9,
    "layout": "caption",
-   "style": "band",
+   "style": "tag",
    "shots": [
     {
      "image": "pc_acqua-e-sapone_sac.jpg",
@@ -1244,7 +1248,7 @@
    "start": 437.9,
    "end": 453.54,
    "layout": "caption",
-   "style": "band",
+   "style": "tag",
    "shots": [
     {
      "image": "tg24_10.jpg",
@@ -1280,7 +1284,8 @@
      "row": 91
     }
    ],
-   "text": "FORUM • 1992–1995 • 2004–2013"
+   "text": "FORUM • 2004–2013",
+   "owner_text": "chủ kênh 07/12: bỏ 1992–1995 vì lời đọc chỉ nói «inizio degli anni Novanta»"
   },
   {
    "row": 92,
@@ -1321,7 +1326,7 @@
    "start": 466.33,
    "end": 484.1,
    "layout": "caption",
-   "style": "band",
+   "style": "tag",
    "shots": [
     {
      "image": "lespresso_bracconeri_spazio.webp",
@@ -1479,7 +1484,7 @@
    "start": 514.55,
    "end": 537.29,
    "layout": "caption",
-   "style": "band",
+   "style": "tag",
    "shots": [
     {
      "image": "tg24_05.jpg",
@@ -2153,7 +2158,7 @@
    "start": 754.34,
    "end": 775.39,
    "layout": "caption",
-   "style": "band",
+   "style": "tag",
    "shots": [
     {
      "image": "libero_moccia_2026.jpg",
@@ -2228,7 +2233,7 @@
    "start": 783.4,
    "end": 803.52,
    "layout": "caption",
-   "style": "band",
+   "style": "tag",
    "shots": [
     {
      "image": "libero_moccia_2026.jpg",
