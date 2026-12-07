@@ -164,7 +164,7 @@ def check(sb_path, check_files=True):
                 elif cast and "không ảnh vợ" in fold(cast[p].get("notes", "")) and r.get("family"):
                     E(f"{tag}: «{p}»: không dùng ảnh vợ/con")
             # đen trắng / tưởng niệm chỉ cho người đã mất
-            if r.get("bw") or sc.get("memoriam"):
+            if r.get("bw") or sc.get("memoriam") or lay == "memoriam":
                 living = [p for p in ppl if cast.get(p, {}).get("alive", True)]
                 if not ppl or living:
                     E(f"{tag}: đen trắng/tưởng niệm cho người còn sống {living or '(không ghi người)'}: cấm")
