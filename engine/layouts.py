@@ -34,7 +34,8 @@ def shot_fn(ctx, spec):
     cover_ok = cv.fits_cover(im.size)
     kind = spec.get("move") or ctx.next_move()
     amp = MOTION["amp_small"] if small else MOTION["amp_large"]
-    base = cv.cover(im, spec.get("focus", 0.5)) if cover_ok else cv.on_velvet(im)
+    base = (cv.cover(im, spec.get("focus", 0.5)) if cover_ok else
+            cv.on_velvet(im, tuple(spec.get("center", (W / 2, H / 2))), tuple(spec.get("box", (W - 300, H - 180)))))
     bw = spec.get("bw")  # chỉ cho người đã mất; preflight kiểm tra
 
     def f(t, dur):
@@ -255,7 +256,12 @@ def build_name_card(ctx, sc):
     tx, align = (fx + size[0] + 120, "l") if side == "A" else (fx - 120, "r")
     yc = H // 2
     name, role = sc["name"], sc["role"]
-    fn, fr = font("display", SIZES["name"]), font("text", SIZES["role"])
+    room = (W - 100 - tx) if align == "l" else (tx - 100)
+    px = SIZES["name"]
+    probe = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    while px > 64 and probe.textlength(name, font=font("display", px)) > room:
+        px -= 2  # tên dài thì thu nhỏ cho vừa, không bao giờ tràn màn hình
+    fn, fr = font("display", px), font("text", SIZES["role"])
     anchor = "ls" if align == "l" else "rs"
     blk = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(blk)
@@ -279,6 +285,196 @@ def build_name_card(ctx, sc):
     return f
 
 
+# ---------------------------------------------------------------- chữ đè lên ảnh (tập 3)
+def _tag(ctx, t, text, fnt, at):
+    """Nhãn góc trên trái: hộp bordeaux, chữ ngà đánh máy, vạch vàng dưới."""
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    tw = text_width(d, text, fnt, 6)
+    p = ease((t - at) / 0.35)
+    if p <= 0:
+        return lay
+    x0, y0 = M, 70
+    d.rectangle([x0, y0, x0 + (tw + 64) * p, y0 + 88], fill=C["bordeaux"] + (235,))
+    d.rectangle([x0, y0 + 88, x0 + (tw + 64) * p, y0 + 93], fill=C["gold_box"] + (255,))
+    typewriter(ctx, d, (x0 + 32, y0 + 62), text, fnt, C["ivory"], t - at - 0.3,
+               cps=B["typewriter_cps"]["portrait"], tracking=6)
+    return lay
+
+
+def _band(ctx, t, text, fnt, at):
+    """Dải bordeaux dưới màn hình, chữ ngà (số vàng) đánh máy giữa dải."""
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    p = ease((t - at) / 0.35)
+    if p <= 0:
+        return lay
+    y0, y1 = H - 210, H - 110
+    d.rectangle([0, y0, W, y1], fill=C["bordeaux"] + (int(235 * p),))
+    d.rectangle([W / 2 - 80 * p, y0 - 5, W / 2 + 80 * p, y0], fill=C["gold_box"] + (255,))
+    tw = text_width(d, text, fnt, 6)
+    typewriter(ctx, d, (W / 2 - tw / 2, y1 - 32), text, fnt, C["ivory"], t - at - 0.3,
+               cps=B["typewriter_cps"]["portrait"], tracking=6)
+    return lay
+
+
+def _question(ctx, t, text, fnt, at):
+    """Câu hỏi lớn giữa màn hình, dấu ? vàng, trồi lên kèm một whoosh."""
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    tw = text_width(d, text, fnt, 3)
+    if t - at > 0:
+        ctx.sfx(("q", text), "whoosh", t - at)
+    p = ease((t - at) / 0.5)
+    if p > 0:
+        g = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        dg = ImageDraw.Draw(g)
+        tracked(dg, (W / 2, H / 2 + 20 + (1 - p) * 30), text, fnt, C["ivory"], 3, align="c", colors=q_gold)
+        dg.rectangle([W / 2 - 110 * p, H / 2 + 70, W / 2 + 110 * p, H / 2 + 75], fill=C["gold_box"])
+        lay.alpha_composite(fade_layer(g, p))
+    return lay
+
+
+def build_caption(ctx, sc):
+    """Ảnh (theo luật shots) + chữ: style tag (góc trên trái), band (dải dưới), question (câu hỏi lớn)."""
+    style, text, at = sc.get("style", "band"), sc["text"], sc.get("at", 0.4)
+    if style == "band":  # ảnh trên nền nhung nằm gọn phía trên dải chữ, không bị dải che
+        room = {"center": (W / 2, (H - 230) / 2 + 10), "box": (W - 300, H - 330)}
+        sc = dict(sc, shots=[dict(room, **s) for s in sc["shots"]]) if "shots" in sc else dict(room, **sc)
+    inner = build_shots(ctx, sc) if "shots" in sc else shot_fn(ctx, sc)
+    if style == "question":
+        fnt = font("display", SIZES["title"] + 32)
+    else:
+        fnt = font("text", SIZES["label"])
+
+    def f(t, dur):
+        img = inner(t, dur)
+        if style == "question":
+            img = Image.blend(img.convert("RGB"), Image.new("RGB", (W, H), C["ink"]), 0.55)
+            lay = _question(ctx, t, text, fnt, at)
+        elif style == "tag":
+            lay = _tag(ctx, t, text, fnt, at)
+        else:
+            lay = _band(ctx, t, text, fnt, at)
+        return _over(img, lay).convert("RGB")
+    return f
+
+
+# ---------------------------------------------------------------- lưới ô ảnh
+def build_grid(ctx, sc):
+    """Tiêu đề + 2–4 ô ảnh viền ngà, hiện lần lượt (mỗi ô một whoosh, cách nhau ≥ 1 s), rồi giữ cả lưới. Ảnh đứng im."""
+    items = sc["tiles"]
+    n = len(items)
+    gap = 60
+    cw = min(380, (W - 2 * M - gap * (n - 1)) // n)
+    ch = int(cw * 1.2)
+    tiles = [cv.ivory_border(cv.tile(cv.crop_rel(ctx.image(s["image"]), s.get("crop")), (cw, ch))).convert("RGBA")
+             for s in items]
+    tf, lf = font("display", SIZES["title"]), font("text", SIZES["grid_label"])
+    step, first = sc.get("step", 1.5), sc.get("first", 0.9)
+    x0 = (W - n * cw - (n - 1) * gap) / 2
+    block = 120 + ch + 120  # tiêu đề + ô + nhãn
+    y0 = (H - block) // 2 + 120
+    ty = y0 - 80
+
+    def f(t, dur):
+        img = cv.velvet().convert("RGBA")
+        if sc.get("title"):
+            if t > 0.15:
+                ctx.sfx(("gtitle", sc["title"]), "whoosh", t - 0.15)
+            lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            tracked(ImageDraw.Draw(lay), (W / 2, ty), sc["title"], tf, C["ivory"], 3, align="c", colors=q_gold)
+            img.alpha_composite(fade_layer(lay, ease((t - 0.15) / 0.5)))
+        for k, (tl, s) in enumerate(zip(tiles, items)):
+            tt = t - first - k * step
+            if tt > 0:
+                ctx.sfx(("tile", k, s["image"]), "whoosh", tt)
+            p = ease(tt / 0.5)
+            if p <= 0:
+                continue
+            x = int(x0 + k * (cw + gap)) - 10
+            img.alpha_composite(fade_layer(tl, p), (x, y0 + int((1 - p) * 40)))
+            if s.get("label"):
+                lab = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+                ImageDraw.Draw(lab).text((x + 10 + cw / 2, y0 + ch + 100), s["label"], font=lf, fill=C["ivory"], anchor="ms")
+                img.alpha_composite(fade_layer(lab, p))
+        return img.convert("RGB")
+    return f
+
+
+# ---------------------------------------------------------------- tưởng niệm (chỉ người đã mất)
+def build_memoriam(ctx, sc):
+    """Ảnh chuyển dần sang đen trắng, nhãn IN MEMORIA góc phải trên, tên vàng + dòng phụ ngà góc dưới trái.
+    Preflight chặn nếu người trong ảnh còn sống. Nhạc nền tự hạ xuống 0.07 trong cảnh này."""
+    inner = shot_fn(ctx, dict(sc, bw=True))
+    name, sub = sc.get("name"), sc.get("sub")
+    lf, fn, fs = font("text", SIZES["label"]), font("display", SIZES["name"]), font("text", SIZES["role"])
+
+    def f(t, dur):
+        img = _over(inner(t, dur), cv.gradient(0.0, 0.75))
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        d = ImageDraw.Draw(lay)
+        if sc.get("label", "IN MEMORIA"):
+            lab = sc.get("label", "IN MEMORIA")
+            tw = text_width(d, lab, lf, 10)
+            typewriter(ctx, d, (W - M - tw, 130), lab, lf, C["ivory"], t - 0.6,
+                       cps=B["typewriter_cps"]["portrait"], tracking=10)
+            pl = ease((t - 0.6 - len(lab) / B["typewriter_cps"]["portrait"]) / 0.4)
+            d.rectangle([W - M - 120 * pl, 150, W - M, 154], fill=C["gold_box"])
+        if name:
+            blk = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            db = ImageDraw.Draw(blk)
+            db.text((M + 40, H - 190), name, font=fn, fill=C["gold"], anchor="ls")
+            db.rectangle([M, H - 290, M + 8, H - 100], fill=C["gold_box"])
+            if sub:
+                db.text((M + 40, H - 115), sub, font=fs, fill=C["ivory"], anchor="ls")
+            lab = sc.get("label", "IN MEMORIA")
+            cps = B["typewriter_cps"]["portrait"]
+            # tên trượt vào sau khi tiếng gõ IN MEMORIA dứt hẳn
+            at = sc.get("name_at", (0.6 + len(lab) / cps + 0.12 + B["sfx"]["gap_after_line_sec"]) if lab else 0.6)
+            if t - at > 0:
+                ctx.sfx(("mem", name), "whoosh", t - at)
+            p = ease((t - at) / 0.5)
+            moved = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            moved.paste(blk.crop((int((1 - p) * 40), 0, W, H)), (0, 0))
+            lay.alpha_composite(fade_layer(moved, p))
+        return _over(img, lay).convert("RGB")
+    return f
+
+
+# ---------------------------------------------------------------- màn hình kết thúc 20 s
+def build_end_screen(ctx, sc):
+    """Tên kênh + ISCRIVITI, hai ô trống cho phần tử end screen của YouTube (video tiếp theo, video đề xuất),
+    một vòng tròn cho nút đăng ký. Ảnh nền (nếu có) mờ và tối. Không chữ tiếng Việt trên video."""
+    from PIL import ImageFilter
+    if sc.get("image"):
+        bg = cv.cover(cv.crop_rel(ctx.image(sc["image"]), sc.get("crop"))).filter(ImageFilter.GaussianBlur(18))
+        bg = Image.blend(bg, cv.velvet().convert("RGB"), 0.72)
+    else:
+        bg = cv.velvet().convert("RGB")
+    tf = font("display", SIZES["title"] + 8)
+    sf = font("text", SIZES["label"])
+    title, sub = sc.get("title", "Dopo i Titoli di Coda"), sc.get("text", "ISCRIVITI • DOPO I TITOLI DI CODA")
+    # khung YouTube: video 16:9; đặt theo lưới end screen chuẩn
+    bw_, bh_ = 640, 360
+    boxes = [(W / 2 - bw_ - 40, 400), (W / 2 + 40, 400)]
+
+    def f(t, dur):
+        img = bg.convert("RGBA")
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        d = ImageDraw.Draw(lay)
+        if t > 0.2:
+            ctx.sfx(("end", title), "whoosh", t - 0.2)
+        p = ease((t - 0.2) / 0.6)
+        d.text((W / 2, 200 + (1 - p) * 20), title, font=tf, fill=C["gold"], anchor="ms")
+        tracked(d, (W / 2, 290), sub, sf, C["ivory"], 8, align="c")
+        for x, y in boxes:
+            d.rectangle([x, y, x + bw_, y + bh_], fill=C["ink"] + (150,), outline=C["gold_box"] + (200,), width=3)
+        d.ellipse([W / 2 - 75, 850, W / 2 + 75, 1000], outline=C["gold_box"] + (220,), width=3)
+        return _over(img, fade_layer(lay, p)).convert("RGB")
+    return f
+
+
 BUILDERS = {
     "shots": build_shots,
     "portrait_text": build_portrait_text,
@@ -288,6 +484,10 @@ BUILDERS = {
     "versus": build_versus,
     "like": build_like,
     "name_card": build_name_card,
+    "caption": build_caption,
+    "grid": build_grid,
+    "memoriam": build_memoriam,
+    "end_screen": build_end_screen,
 }
 
 

@@ -10,6 +10,10 @@ REQUIRED = {
     "versus": ["left", "right", "labels", "title", "after"],
     "like": ["shots"],
     "name_card": ["image", "name", "role", "people"],
+    "caption": ["text"],
+    "grid": ["tiles"],
+    "memoriam": ["image", "people"],
+    "end_screen": [],
 }
 
 
@@ -37,6 +41,6 @@ def image_refs(sc):
     for key in ("old", "new", "left", "right", "after"):
         if key in sc:
             out.append(sc[key])
-    for s in sc.get("shots", []):
+    for s in sc.get("shots", []) + sc.get("tiles", []):
         out.append(s)
     return out

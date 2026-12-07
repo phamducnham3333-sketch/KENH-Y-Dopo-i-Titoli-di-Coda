@@ -57,8 +57,12 @@ Kênh YouTube tiếng Ý: diễn viên các phim truyền hình Ý cũ giờ ra 
 | `versus` | A hay B? | tiêu đề có «?» vàng, 2 ô ảnh viền ngà, không có chữ «o» giữa hai ảnh, sau đó ảnh lớn |
 | `like` | kêu gọi thích | chuỗi ảnh + nhãn «MI PIACE» |
 | `name_card` | lần đầu giới thiệu một diễn viên | **chỉ ảnh của đúng người đó** (`solo: true`), viền ngà, A/B luân phiên; cả khối trượt từ trái 40 px + mờ dần 0.5 s, một tiếng whoosh |
+| `caption` (chờ duyệt) | chữ đè ảnh: `style` tag (nhãn góc trên trái), band (dải dưới; ảnh trên nền nằm gọn phía trên dải), question (câu hỏi lớn, «?» vàng) | tag/band đánh máy + `sfx_typewriter_line`; question trồi lên + whoosh |
+| `grid` (chờ duyệt) | 2–4 ô ảnh viền ngà + tiêu đề | ô hiện lần lượt cách 1.5 s, mỗi ô một whoosh, ảnh đứng im |
+| `memoriam` (chờ duyệt) | chỉ người đã mất | ảnh chuyển dần đen trắng, IN MEMORIA đánh máy góc phải, tên + năm trượt vào sau khi tiếng gõ dứt; nhạc hạ 0.07 |
+| `end_screen` (chờ duyệt) | 20 s cuối tập | tên kênh + ISCRIVITI, hai ô cho phần tử end screen YouTube, vòng tròn nút đăng ký, nền ảnh mờ |
 
-Chữ trên màn hình phải khớp đúng cột chữ của bảng phân cảnh (preflight kiểm). `portrait_text` có thể tách dòng bằng `line1`/`line2`.
+Tên dài trên thẻ tên tự thu nhỏ cho vừa (không dưới 64 px). Chữ trên màn hình phải khớp đúng cột chữ của bảng phân cảnh (preflight kiểm). `portrait_text` có thể tách dòng bằng `line1`/`line2`.
 
 ## 5. Âm thanh hiệu ứng (brand/sfx/)
 

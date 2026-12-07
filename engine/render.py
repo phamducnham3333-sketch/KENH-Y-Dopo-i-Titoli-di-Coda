@@ -56,7 +56,7 @@ def music_track(path, dur, sb, out_wav):
     if sb.get("full_episode"):
         vol[t > dur - B["end_screen_sec"]] = m["intro_outro"]
     for s in sb["scenes"]:
-        if s.get("memoriam"):
+        if s.get("memoriam") or s.get("layout") == "memoriam":
             vol[(t >= s["start"]) & (t < s["end"])] = m["memoriam"]
     vol = np.convolve(vol, np.ones(sr // 2) / (sr // 2), "same")  # chuyển mức êm
     out *= vol[:, None]
