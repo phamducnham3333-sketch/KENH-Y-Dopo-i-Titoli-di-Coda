@@ -431,9 +431,20 @@ def build_grid(ctx, sc):
 def build_memoriam(ctx, sc):
     """Ảnh chuyển dần sang đen trắng, nhãn IN MEMORIA góc phải trên, tên vàng + dòng phụ ngà góc dưới trái.
     Preflight chặn nếu người trong ảnh còn sống. Nhạc nền tự hạ xuống 0.07 trong cảnh này."""
-    inner = shot_fn(ctx, dict(sc, bw=True))
+    im0 = cv.crop_rel(ctx.image(sc["image"]), sc.get("crop"))
+    framed = not (cv.fits_cover(im0.size) or sc.get("fill"))
+    spec = dict(sc, bw=True)
+    if framed:  # chủ kênh 07/12: ảnh đóng khung nằm bên phải, chữ nằm cạnh ảnh, không bao giờ đè lên ảnh
+        spec.update(center=(W * 0.70, H / 2), box=(760, 880))
+    inner = shot_fn(ctx, spec)
     name, sub = sc.get("name"), sc.get("sub")
-    lf, fn, fs = font("text", SIZES["label"]), font("display", SIZES["name"]), font("text", SIZES["role"])
+    lf, fs = font("text", SIZES["label"]), font("text", SIZES["role"])
+    max_w = (W * 0.70 - 380 - 60) - (M + 40) if framed else W - 2 * M
+    size = SIZES["name"]
+    probe = ImageDraw.Draw(Image.new("RGBA", (8, 8)))
+    while size > 64 and name and probe.textlength(name, font=font("display", size)) > max_w:
+        size -= 4
+    fn = font("display", size)
 
     def f(t, dur):
         img = _over(inner(t, dur), cv.gradient(0.0, 0.75))
@@ -442,17 +453,22 @@ def build_memoriam(ctx, sc):
         if sc.get("label", "IN MEMORIA"):
             lab = sc.get("label", "IN MEMORIA")
             tw = text_width(d, lab, lf, 10)
-            typewriter(ctx, d, (W - M - tw, 130), lab, lf, C["ivory"], t - 0.6,
+            lx, ly = (M + 40, H / 2 - 150) if framed else (W - M - tw, 130)
+            typewriter(ctx, d, (lx, ly), lab, lf, C["ivory"], t - 0.6,
                        cps=B["typewriter_cps"]["portrait"], tracking=10)
             pl = ease((t - 0.6 - len(lab) / B["typewriter_cps"]["portrait"]) / 0.4)
-            d.rectangle([W - M - 120 * pl, 150, W - M, 154], fill=C["gold_box"])
+            if framed:
+                d.rectangle([lx, ly + 20, lx + 120 * pl, ly + 24], fill=C["gold_box"])
+            else:
+                d.rectangle([W - M - 120 * pl, 150, W - M, 154], fill=C["gold_box"])
         if name:
             blk = Image.new("RGBA", (W, H), (0, 0, 0, 0))
             db = ImageDraw.Draw(blk)
-            db.text((M + 40, H - 190), name, font=fn, fill=C["gold"], anchor="ls")
-            db.rectangle([M, H - 290, M + 8, H - 100], fill=C["gold_box"])
+            yb = H / 2 + 70 if framed else H - 190  # đường chân chữ tên
+            db.text((M + 40, yb), name, font=fn, fill=C["gold"], anchor="ls")
+            db.rectangle([M, yb - 100, M + 8, yb + 90], fill=C["gold_box"])
             if sub:
-                db.text((M + 40, H - 115), sub, font=fs, fill=C["ivory"], anchor="ls")
+                db.text((M + 40, yb + 75), sub, font=fs, fill=C["ivory"], anchor="ls")
             lab = sc.get("label", "IN MEMORIA")
             cps = B["typewriter_cps"]["portrait"]
             # tên trượt vào sau khi tiếng gõ IN MEMORIA dứt hẳn

@@ -67,7 +67,7 @@ Thử nghiệm kiểu mới thì dựng 2 phút đầu trước. Đổi bố c�
 | `name_card` | lần đầu giới thiệu một diễn viên | **chỉ ảnh của đúng người đó** (`solo: true`), viền ngà, A/B luân phiên; cả khối trượt từ trái 40 px + mờ dần 0.5 s, một tiếng whoosh |
 | `caption` (chờ duyệt) | chữ đè ảnh: `style` tag (nhãn góc trên trái), band (dải dưới; ảnh trên nền nằm gọn phía trên dải), question (câu hỏi lớn, «?» vàng) | tag/band đánh máy + `sfx_typewriter_line`; question trồi lên + whoosh |
 | `grid` (chờ duyệt) | 2–4 ô ảnh viền ngà + tiêu đề | ô hiện lần lượt cách 1.5 s, mỗi ô một whoosh, ảnh đứng im |
-| `memoriam` (chờ duyệt) | chỉ người đã mất | ảnh chuyển dần đen trắng, IN MEMORIA đánh máy góc phải, tên + năm trượt vào sau khi tiếng gõ dứt; nhạc hạ 0.07 |
+| `memoriam` (chờ duyệt) | chỉ người đã mất | ảnh chuyển dần đen trắng; ảnh đóng khung thì nằm bên phải, IN MEMORIA + tên + năm nằm bên trái cạnh ảnh (không bao giờ đè lên ảnh); ảnh tràn thì IN MEMORIA đánh máy góc phải, tên + năm trượt vào sau khi tiếng gõ dứt; nhạc hạ 0.07 |
 | `end_screen` (chờ duyệt) | 20 s cuối tập | tên kênh + ISCRIVITI, hai ô cho phần tử end screen YouTube, vòng tròn nút đăng ký, nền ảnh mờ |
 
 Tên dài trên thẻ tên tự thu nhỏ cho vừa (không dưới 64 px). Chữ trên màn hình phải khớp đúng cột chữ của bảng phân cảnh (preflight kiểm). `portrait_text` có thể tách dòng bằng `line1`/`line2`.
@@ -153,3 +153,4 @@ Trong một tập: hai ảnh liền nhau không cùng chuyển động; ảnh d�
 | 07/12/2026 | Nhãn chữ che mặt người, kéo dài sang dòng khác | nhãn ở vùng phụ đề (giữa, sát đáy), chỉ hiện trong dòng có chữ; test `test_caption_label_stays_in_its_row` |
 | 07/12/2026 | Ảnh nhỏ trên nền nhung quá nhiều | ưu tiên ảnh phim khổ lớn; ảnh dọc/vuông đủ nét dùng `fill` cắt khung 16:9 quanh mặt |
 | 07/12/2026 | Mỗi tập chia 2 lần dựng | nửa đầu → duyệt → nửa sau |
+| 07/12/2026 | Chữ tưởng niệm đè lên ảnh; ảnh lặp nhiều; quá nhiều stock; đoạn nói tuổi dùng lại ảnh lúc đầu | memoriam: chữ cạnh ảnh; mỗi người dùng ảnh khác nhau cho thẻ tên / tưởng niệm; dòng bảng ghi «CŨ + STOCK» ưu tiên ảnh phim; đoạn nói tuổi/về sau dùng ảnh về sau nếu tìm được |

@@ -131,8 +131,11 @@
      "row": 8
     },
     {
-     "image": "stock_corridor_3.jpg",
+     "image": "ilgiornale_11.png",
      "people": [],
+     "fill": true,
+     "focus": 0.45,
+     "note": "cảnh phim thay stock hành lang",
      "share": 5.9,
      "row": 9
     }
@@ -341,19 +344,22 @@
      "row": 24
     },
     {
-     "image": "stock_milan_galleria_0.jpg",
+     "image": "stock_cinema_audience_2.jpg",
      "people": [],
      "share": 4.9,
      "row": 25
     },
     {
-     "image": "stock_cinema_audience_2.jpg",
-     "people": [],
+     "image": "tg24_13.jpg",
+     "people": [
+      "Sharon Gusberti"
+     ],
+     "note": "Sharon trong Via Montenapoleone",
      "share": 4.9,
      "row": 26
     },
     {
-     "image": "stock_theatre_closed_3.jpg",
+     "image": "stock_milan_galleria_0.jpg",
      "people": [],
      "share": 4.9,
      "row": 27
@@ -371,19 +377,12 @@
    "layout": "shots",
    "shots": [
     {
-     "image": "libero_3c.jpg",
+     "image": "ilgiornale_05.png",
      "people": [
       "Sharon Gusberti",
-      "Fabio Ferrari",
-      "Fabrizio Bracconeri",
-      "Nicoletta Elmi"
+      "Fabio Ferrari"
      ],
-     "crop": [
-      0.1,
-      0,
-      0.9,
-      1
-     ],
+     "note": "Sharon và Chicco trong phim",
      "share": 4.9,
      "row": 28
     },
@@ -430,12 +429,17 @@
    "layout": "shots",
    "shots": [
     {
-     "image": "ilgiornale_07.png",
-     "people": [],
+     "image": "dilei_cast.jpg",
+     "people": [
+      "Sharon Gusberti",
+      "Fabio Ferrari",
+      "Fabrizio Bracconeri",
+      "Nicoletta Elmi"
+     ],
      "crop": [
+      0.35,
       0,
-      0,
-      0.7,
+      1,
       1
      ],
      "share": 4.2,
@@ -805,16 +809,18 @@
      "row": 57
     },
     {
-     "image": "tg24_20.jpg",
+     "image": "ilgiornale_16.jpg",
      "people": [
       "Nicoletta Elmi"
      ],
      "crop": [
-      0.2,
-      0,
-      1,
-      1
+      0.06,
+      0.12,
+      0.76,
+      0.92
      ],
+     "logo": true,
+     "note": "Elmi trưởng thành, cắt bỏ logo",
      "share": 3.6,
      "row": 58
     }
@@ -996,14 +1002,14 @@
    "start": 352.7,
    "end": 361.9,
    "layout": "memoriam",
-   "image": "filmtv_allocca_p1.jpg",
+   "image": "filmtv_allocca_p2.jpg",
    "people": [
     "Antonio Allocca"
    ],
    "crop": [
-    0.1,
-    0,
-    0.9,
+    0.3,
+    0.15,
+    1,
     1
    ],
    "name": "ANTONIO ALLOCCA",
