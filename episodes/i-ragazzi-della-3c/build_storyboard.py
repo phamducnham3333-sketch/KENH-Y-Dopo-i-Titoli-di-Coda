@@ -132,7 +132,7 @@ PLAN = [
                          I("libero_bracconeri_2026a.jpg", BR), I("tg24_02.jpg", FF)]),
     (150, 150, "shots", [S("stock_school_bell_1.jpg")]),
     (151, 152, "shots", [I("moccia_ilgiornale.jpg", FM), I("risi_rollingstone.jpg", others=["Claudio Risi"])]),
-    (153, 156, "caption", dict(style="tag", shots=[I("libero_moccia_2026.jpg", FM, crop=[0.25, 0, 0.8, 1]),
+    (153, 156, "caption", dict(style="tag", shots=[I("libero_moccia_2026.jpg", FM, crop=[0.4, 0, 0.64, 1], logo=True, note="ảnh ghép của libero: chỉ lấy Moccia"),
                                                     I("tremetri_cover.jpg", note="bìa bản gốc Il Ventaglio"),
                                                     S("stock_ponte_milvio_0.jpg"), S("stock_love_locks_0.jpg")])),
     (157, 158, "shots", [I("ilgiornale_02.png"), S("stock_empty_class_light_2.jpg")]),

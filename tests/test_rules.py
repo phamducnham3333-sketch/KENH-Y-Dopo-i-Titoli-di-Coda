@@ -207,3 +207,18 @@ def test_caption_label_stays_in_its_row(tmp_path):
     assert not np.allclose(with_label, np.asarray(ref(3.0, 12))[y, 960], atol=3)
     for t in (6.0, 10.0):
         assert np.allclose(np.asarray(f(t, 12))[y, 960], np.asarray(ref(t, 12))[y, 960], atol=3)
+
+
+def test_tag_label_never_covers_framed_poster(tmp_path):
+    """Poster/ảnh đóng khung luôn nằm trên nhãn; hộp nhãn dài theo chữ đang gõ (chủ kênh 07/12)."""
+    Image.new("RGB", (600, 900), (255, 255, 255)).save(tmp_path / "poster.jpg")
+    ctx = Ctx(str(tmp_path))
+    sc = {"layout": "caption", "style": "tag", "text": "ACQUA E SAPONE • 1983", "row": 1, "start": 0, "end": 6,
+          "shots": [{"image": "poster.jpg", "share": 1, "row": 1}]}
+    f = build(ctx, sc)
+    late = np.asarray(f(5.5, 6)).astype(int)
+    # vùng ngay trên hộp nhãn phải là nền nhung, không phải poster trắng/viền ngà
+    assert late[1080 - 215, 960].sum() < 400
+    # lúc mới gõ vài chữ, hộp chưa dài tới mép phải của câu đầy đủ
+    early = np.asarray(f(0.9, 6)).astype(int)
+    assert early[1080 - 160, 1150].sum() < 400 or abs(early[1080 - 160, 1150] - late[1080 - 160, 1150]).sum() > 30

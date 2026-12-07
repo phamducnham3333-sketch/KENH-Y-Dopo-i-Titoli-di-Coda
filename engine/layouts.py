@@ -302,12 +302,17 @@ def _tag(ctx, t, text, fnt, at):
     p = ease((t - at) / 0.35)
     if p <= 0:
         return lay
-    bw = (tw + 64) * p
+    # hộp mở ra từ mép trái chữ và dài theo phần chữ đã gõ (chủ kênh 07/12: không vẽ hộp rỗng dài trước chữ)
+    cps = B["typewriter_cps"]["portrait"]
+    n = max(0, min(len(text), int((t - at - 0.3) * cps)))
+    typed = text_width(d, text[:n], fnt, 6) if n else 0
+    x0 = W / 2 - tw / 2 - 32
+    bw = max(64 * p, typed + 64)
     y0 = H - 205
-    d.rectangle([W / 2 - bw / 2, y0, W / 2 + bw / 2, y0 + 88], fill=C["bordeaux"] + (235,))
-    d.rectangle([W / 2 - bw / 2, y0 + 88, W / 2 + bw / 2, y0 + 93], fill=C["gold_box"] + (255,))
+    d.rectangle([x0, y0, x0 + bw, y0 + 88], fill=C["bordeaux"] + (235,))
+    d.rectangle([x0, y0 + 88, x0 + bw, y0 + 93], fill=C["gold_box"] + (255,))
     typewriter(ctx, d, (W / 2 - tw / 2, y0 + 62), text, fnt, C["ivory"], t - at - 0.3,
-               cps=B["typewriter_cps"]["portrait"], tracking=6)
+               cps=cps, tracking=6)
     return lay
 
 
@@ -347,6 +352,13 @@ def _question(ctx, t, text, fnt, at):
 def build_caption(ctx, sc):
     """Ảnh (theo luật shots) + chữ: style tag (góc trên trái), band (dải dưới), question (câu hỏi lớn)."""
     style, text, at = sc.get("style", "band"), sc["text"], sc.get("at", 0.4)
+    if style == "tag":  # ảnh/poster đóng khung nằm gọn phía trên nhãn, nhãn không bao giờ đè lên khung (chủ kênh 07/12)
+        room = {"center": (W / 2, (H - 235) / 2 + 10), "box": (W - 300, H - 280)}
+        def _room(s_):
+            im_ = cv.crop_rel(ctx.image(s_["image"]), s_.get("crop"))
+            framed = not (cv.fits_cover(im_.size) or s_.get("fill"))
+            return dict(room, **s_) if framed else s_
+        sc = dict(sc, shots=[_room(s_) for s_ in sc["shots"]]) if "shots" in sc else _room(sc)
     if style == "band":  # ảnh trên nền nhung nằm gọn phía trên dải chữ, không bị dải che
         room = {"center": (W / 2, (H - 230) / 2 + 10), "box": (W - 300, H - 330)}
         sc = dict(sc, shots=[dict(room, **s) for s in sc["shots"]]) if "shots" in sc else dict(room, **sc)

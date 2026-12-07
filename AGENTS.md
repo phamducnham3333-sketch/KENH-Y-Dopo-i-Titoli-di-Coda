@@ -154,3 +154,4 @@ Trong một tập: hai ảnh liền nhau không cùng chuyển động; ảnh d�
 | 07/12/2026 | Ảnh nhỏ trên nền nhung quá nhiều | ưu tiên ảnh phim khổ lớn; ảnh dọc/vuông đủ nét dùng `fill` cắt khung 16:9 quanh mặt |
 | 07/12/2026 | Mỗi tập chia 2 lần dựng | nửa đầu → duyệt → nửa sau |
 | 07/12/2026 | Chữ tưởng niệm đè lên ảnh; ảnh lặp nhiều; quá nhiều stock; đoạn nói tuổi dùng lại ảnh lúc đầu | memoriam: chữ cạnh ảnh; mỗi người dùng ảnh khác nhau cho thẻ tên / tưởng niệm; dòng bảng ghi «CŨ + STOCK» ưu tiên ảnh phim; đoạn nói tuổi/về sau dùng ảnh về sau nếu tìm được |
+| 07/12/2026 | Nhãn đè lên chân poster; hộp nhãn vẽ đủ dài trước khi chữ gõ xong | ảnh/poster đóng khung dời lên trên nhãn, không chồng; hộp dài theo phần chữ đã gõ; test `test_tag_label_never_covers_framed_poster` |
