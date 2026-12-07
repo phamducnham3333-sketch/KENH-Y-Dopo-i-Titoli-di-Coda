@@ -1449,16 +1449,11 @@
      "row": 103
     },
     {
-     "image": "tg24_05.jpg",
+     "image": "tg24_07.jpg",
      "people": [
       "Renato Cestiè"
      ],
-     "crop": [
-      0.3,
-      0,
-      1,
-      1
-     ],
+     "note": "Cestiè ngôi sao nhí",
      "share": 4.9,
      "row": 104
     }
@@ -1481,9 +1476,9 @@
       "Renato Cestiè"
      ],
      "crop": [
-      0.1,
+      0.3,
       0,
-      0.9,
+      1,
       1
      ],
      "share": 5.6,
@@ -1500,6 +1495,12 @@
      "people": [
       "Renato Cestiè"
      ],
+     "crop": [
+      0,
+      0.1,
+      1,
+      0.75
+     ],
      "share": 5.6,
      "row": 107
     },
@@ -1510,7 +1511,7 @@
      "row": 108
     }
    ],
-   "note": "Thiếu poster L'ultima neve di primavera: dùng ảnh Cestiè nhỏ + tường poster.",
+   "note": "Thiếu poster L'ultima neve di primavera: dùng ảnh Cestiè hồi nhỏ + tường poster.",
    "text": "L'ULTIMA NEVE DI PRIMAVERA • 1973"
   },
   {
@@ -1542,30 +1543,25 @@
    "layout": "shots",
    "shots": [
     {
-     "image": "tg24_07.jpg",
+     "image": "tg24_04.jpg",
      "people": [
       "Renato Cestiè"
      ],
      "crop": [
       0,
       0,
-      0.8,
-      1
+      1,
+      0.7
      ],
      "share": 5.0,
      "row": 110
     },
     {
-     "image": "tg24_06.jpg",
+     "image": "cestie_fp2.jpg",
      "people": [
       "Renato Cestiè"
      ],
-     "crop": [
-      0.1,
-      0,
-      0.9,
-      1
-     ],
+     "note": "Cestiè thập niên 90 (fanpage)",
      "share": 5.0,
      "row": 111
     },
@@ -1594,27 +1590,19 @@
    "layout": "shots",
    "shots": [
     {
-     "image": "tg24_04.jpg",
-     "people": [
-      "Renato Cestiè"
-     ],
-     "crop": [
-      0,
-      0,
-      1,
-      0.7
-     ],
+     "image": "stock_stage_lights_1.jpg",
+     "people": [],
      "share": 4.2,
      "row": 114
     },
     {
-     "image": "stock_man_window_0.jpg",
+     "image": "stock_theatre_empty_2.jpg",
      "people": [],
      "share": 4.2,
      "row": 115
     },
     {
-     "image": "stock_gym_weights_3.jpg",
+     "image": "stock_man_window_0.jpg",
      "people": [],
      "share": 4.2,
      "row": 116
@@ -1630,12 +1618,12 @@
    "start": 574.47,
    "end": 579.73,
    "layout": "name_card",
-   "image": "tg24_07.jpg",
+   "image": "cestie_fp1.jpg",
    "people": [
     "Renato Cestiè"
    ],
    "solo": true,
-   "note": "CHƯA có ảnh Cestiè gần đây: tạm ảnh cũ, cần chủ kênh gửi ảnh mới",
+   "note": "ảnh Cestiè người lớn mới nhất tìm được (fanpage 2012); chưa có ảnh 2020+",
    "text": "RENATO CESTIÈ\nOGGI • 63 ANNI",
    "name": "RENATO CESTIÈ",
    "role": "OGGI • 63 ANNI"
@@ -1657,7 +1645,7 @@
      "row": 118
     },
     {
-     "image": "stock_gym_weights_0.jpg",
+     "image": "stock_gym_weights_3.jpg",
      "people": [],
      "share": 5.3,
      "row": 119
@@ -1675,26 +1663,9 @@
    "layout": "shots",
    "shots": [
     {
-     "image": "tg24_01.jpg",
+     "image": "ilgiornale_10.png",
      "people": [
       "Fabio Ferrari"
-     ],
-     "crop": [
-      0,
-      0.1,
-      1,
-      0.8
-     ],
-     "share": 3.4,
-     "row": 120
-    },
-    {
-     "image": "tg24_lead.jpg",
-     "people": [
-      "Fabio Ferrari",
-      "Fabrizio Bracconeri",
-      "Nicoletta Elmi",
-      "Sharon Gusberti"
      ],
      "crop": [
       0.1,
@@ -1702,6 +1673,14 @@
       0.9,
       1
      ],
+     "note": "Chicco trong phim",
+     "share": 3.4,
+     "row": 120
+    },
+    {
+     "image": "ilgiornale_09.png",
+     "people": [],
+     "note": "cả lớp trong phim",
      "share": 3.4,
      "row": 121
     }
@@ -1824,18 +1803,22 @@
    "layout": "shots",
    "shots": [
     {
-     "image": "tg24_02.jpg",
-     "people": [
-      "Fabio Ferrari"
-     ],
-     "share": 5.0,
-     "row": 129
-    },
-    {
      "image": "tg24_03.jpg",
      "people": [
       "Fabio Ferrari"
      ],
+     "fill": true,
+     "focus": 0.3,
+     "share": 5.0,
+     "row": 129
+    },
+    {
+     "image": "tg24_09.jpg",
+     "people": [
+      "Fabrizio Bracconeri",
+      "Fabio Ferrari"
+     ],
+     "note": "Ferrari trong College (1990)",
      "share": 5.0,
      "row": 130
     }
@@ -1952,10 +1935,8 @@
      "row": 138
     },
     {
-     "image": "sussidiario_ferrari_2026.jpg",
-     "people": [
-      "Fabio Ferrari"
-     ],
+     "image": "stock_stage_lights_0.jpg",
+     "people": [],
      "share": 5.1,
      "row": 139
     },
@@ -2007,7 +1988,7 @@
      "row": 142
     },
     {
-     "image": "stock_bar_warm_1.jpg",
+     "image": "stock_bar_counter_3.jpg",
      "people": [],
      "share": 5.7,
      "row": 143
@@ -2037,7 +2018,7 @@
    "layout": "shots",
    "shots": [
     {
-     "image": "tg24_12.jpg",
+     "image": "tg24_13.jpg",
      "people": [
       "Sharon Gusberti"
      ],
@@ -2060,7 +2041,7 @@
      "row": 146
     },
     {
-     "image": "tg24_04.jpg",
+     "image": "cestie_fp1.jpg",
      "people": [
       "Renato Cestiè"
      ],
@@ -2114,15 +2095,9 @@
    "layout": "shots",
    "shots": [
     {
-     "image": "libero_moccia_2026.jpg",
+     "image": "moccia_ilgiornale.jpg",
      "people": [
       "Federico Moccia"
-     ],
-     "crop": [
-      0.3,
-      0,
-      0.75,
-      1
      ],
      "share": 5.2,
      "row": 151
@@ -2164,8 +2139,9 @@
      "row": 153
     },
     {
-     "image": "stock_magnifier_3.jpg",
+     "image": "tremetri_cover.jpg",
      "people": [],
+     "note": "bìa bản gốc Il Ventaglio",
      "share": 5.0,
      "row": 154
     },
@@ -2195,13 +2171,8 @@
    "layout": "shots",
    "shots": [
     {
-     "image": "dilei_cast.jpg",
-     "people": [
-      "Sharon Gusberti",
-      "Fabio Ferrari",
-      "Fabrizio Bracconeri",
-      "Nicoletta Elmi"
-     ],
+     "image": "ilgiornale_02.png",
+     "people": [],
      "share": 4.3,
      "row": 157
     },
@@ -2225,15 +2196,9 @@
    "style": "tag",
    "shots": [
     {
-     "image": "libero_moccia_2026.jpg",
+     "image": "sussidiario_bracconeri_2019.jpg",
      "people": [
-      "Federico Moccia"
-     ],
-     "crop": [
-      0.3,
-      0,
-      0.75,
-      1
+      "Fabrizio Bracconeri"
      ],
      "share": 5.0,
      "row": 159
