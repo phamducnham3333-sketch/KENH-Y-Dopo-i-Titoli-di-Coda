@@ -12,17 +12,22 @@ Kênh YouTube tiếng Ý: diễn viên các phim truyền hình Ý cũ giờ ra 
 
 ## 1. Quy trình một tập
 
-1. Chủ kênh gửi bảng phân cảnh `.xlsx` (tab Nhân vật / Cảnh dựng / Hướng dẫn), `ảnh.zip`, giọng đọc `.mp3`.
-2. `python scripts/import_xlsx.py <bảng.xlsx> episodes/<tập>/source.json`
-3. Giải nén ảnh vào `episodes/<tập>/assets/`, audio vào `episodes/<tập>/audio_local/` (hai thư mục này không commit).
-4. `python scripts/contact_sheet.py episodes/<tập>/assets episodes/<tập>/review`: xem bảng ảnh, chọn ảnh từng dòng.
-5. `python scripts/cut_points.py episodes/<tập>/audio_local/voice.mp3`: mốc cắt cảnh đặt trong khoảng lặng, không cắt giữa câu.
-6. Viết `episodes/<tập>/storyboard.json` (mẫu: `episodes/elisa-di-rivombrosa/storyboard.json`).
-7. `python scripts/preflight.py episodes/<tập>/storyboard.json`: phải 0 lỗi. Cảnh báo thì đọc và ghi lý do vào `note` của cảnh.
-8. Gửi ảnh tĩnh để duyệt: `python -m engine.render <storyboard> --out out/x.mp4 --stills out/stills` (hoặc `--start/--end` cho một đoạn).
-9. Dựng: `python -m engine.render episodes/<tập>/storyboard.json --out out/<ten-file>.mp4`
+1. Chủ kênh gửi bảng phân cảnh `.xlsx` (tab Nhân vật / Cảnh dựng / Hướng dẫn) và giọng đọc `.mp3`. Ảnh: tự tìm và tải
+   (bài báo Ý có chú thích tên người, poster mymovies, ảnh stock giấy phép mở qua Openverse); chủ kênh gửi zip thì dùng zip.
+   Ghi nguồn từng ảnh vào `episodes/<tập>/credits.json`; ảnh CC BY phải ghi tác giả trong mô tả (`credits_mo_ta.txt`).
+2. `python scripts/import_xlsx.py <bảng.xlsx> episodes/<tập>/source.json` (đọc cả dạng cũ và dạng «mỗi dòng 1 ảnh»).
+3. Ảnh vào `episodes/<tập>/assets/`, audio vào `episodes/<tập>/audio_local/` (không commit).
+4. `python scripts/cut_points.py episodes/<tập>/audio_local/voice.mp3`: mốc cắt cảnh đặt trong khoảng lặng, không cắt giữa câu.
+5. Viết `episodes/<tập>/design.json` (thiết kế riêng của tập, mục 9) và `storyboard.json`
+   (mẫu: `episodes/i-ragazzi-della-3c/build_storyboard.py` sinh storyboard từ bảng + danh sách ảnh từng dòng).
+6. `python scripts/preflight.py episodes/<tập>/storyboard.json`: phải 0 lỗi; cảnh báo đọc hết và ghi lý do vào `note`.
+7. `python scripts/review_sheet.py episodes/<tập>/storyboard.json out/<tập>_review`: bảng soát ảnh (số dòng, người theo
+   chú thích nguồn, chữ). Gửi chủ kênh xem để bắt nhầm người trùng tên.
+8. Bản nháp: `python -m engine.render <storyboard> --out out/<tập>-nhap.mp4 --draft` (720p, góc dưới phải ghi số dòng).
+9. Bản cuối: `python -m engine.render episodes/<tập>/storyboard.json --out out/<ten-file>.mp4`
 10. `python scripts/qa_check.py out/<ten-file>.mp4 --storyboard episodes/<tập>/storyboard.json`: phải 0 lỗi.
-11. `python -m pytest -q tests` trước mỗi commit.
+11. `python scripts/report.py episodes/<tập>/storyboard.json out/<ten-file>.mp4 > episodes/<tập>/report.md`.
+12. `python -m pytest -q tests` trước mỗi commit.
 
 ## 2. Nhận diện (chi tiết: `brand/README.md`, số liệu: `brand/brand.json`)
 
@@ -95,6 +100,28 @@ Tên dài trên thẻ tên tự thu nhỏ cho vừa (không dưới 64 px). Ch�
 - Tập đầy đủ (`"full_episode": true`): end screen 20 s ở cuối (bố cục chưa thiết kế: phải gửi chủ kênh duyệt trước).
 - Thumbnail theo `brand/README.md` mục Thumbnail (Anton, ảnh trước/sau, câu móc trong hộp vàng).
 
+## 9. Mỗi tập một thiết kế riêng (chống «reused content»)
+
+Nhận diện kênh (màu, font, các bố cục đã duyệt) giữ nguyên. Những thứ đổi theo từng tập nằm trong `design.json`:
+`motion_seed` (không trùng), `motion_order` (hoán vị 6 kiểu đã duyệt), `crossfade_sec` (0.25–0.6), `velvet_grain`,
+`first_side` (thẻ tên bắt đầu A hay B), `caption_default`, `motif` (hoạ tiết bám chủ đề tập: chỉ là ĐỀ XUẤT, dựng khi chủ kênh duyệt).
+`scripts/check_design.py` (preflight tự chạy) bắt buộc khác ≥ 3 trường so với từng tập trong 3 tập gần nhất.
+
+Trong một tập: hai ảnh liền nhau không cùng chuyển động; ảnh dùng lại phải đổi khung cắt hoặc kiểu chuyển động (engine tự làm).
+
+## 10. Lỗi phải tự kiểm (preflight/QA, rút kinh nghiệm chung)
+
+| Lỗi | Cách chặn |
+|---|---|
+| Chữ không khớp bảng phân cảnh | so từng ký tự với cột chữ của dòng (`text_row` nếu thẻ tên dời sang dòng khác) |
+| Tên người hiện trước khi lời đọc nhắc tới | thẻ tên đặt ở dòng lời đọc nhắc họ hoặc tên vai; preflight cảnh báo nếu chưa nhắc |
+| Số trên màn hình khác lời đọc | mọi số phải có trong lời đọc ±2 dòng (cả dạng chữ tiếng Ý: «sessantadue») |
+| Chữ giữ chỗ còn sót («[...]», TODO) | preflight chặn |
+| Một ảnh giữ quá 10 s | preflight cảnh báo, tách thêm ảnh |
+| Nhầm người trùng tên, xưa/nay là hai người | không kiểm bằng code: xem `review_sheet`, chủ kênh duyệt |
+| Nhạc/tiếng gốc lọt vào clip | clip luôn tắt tiếng, ≤ 5 s; QA chỉ cho 1 luồng tiếng (giọng + nhạc nền + sfx) |
+| Không bao giờ cắt audio theo phụ đề CapCut | mốc cắt chỉ lấy theo khoảng lặng thật của audio |
+
 ## Nhật ký luật (góp ý của chủ kênh → luật)
 
 | Ngày | Góp ý | Luật |
@@ -110,3 +137,5 @@ Tên dài trên thẻ tên tự thu nhỏ cho vừa (không dưới 64 px). Ch�
 | 07/12/2026 | Âm thanh không được ra cùng lúc | kiểm tra chồng âm trong engine, chặn khi dựng |
 | 07/12/2026 | Số chạy chỉ dùng `sfx_counter_tick`, chữ dưới không âm thanh | counter: tick, nhãn im lặng |
 | 07/12/2026 | Thẻ tên: trượt và mờ dần, cả khối một lần | name_card trượt 40 px + mờ 0.5 s, một whoosh |
+| 07/12/2026 | Tham khảo quy chuẩn kênh Pháp nhưng kênh Ý phải sáng tạo riêng | chỉ lấy bài học chung: design.json mỗi tập + check_design, chống lặp chuyển động, kiểm tên/số theo lời đọc, chữ giữ chỗ, bản nháp có số dòng, bảng soát ảnh, báo cáo; không lấy màu, font, bố cục của kênh Pháp |
+| 07/12/2026 | «Sao không tự tìm ảnh mà bắt tao tìm?» | tự tìm và tải ảnh cho từng dòng (báo Ý có chú thích, poster, stock giấy phép mở), chỉ hỏi chủ kênh khi thật sự không có ảnh |

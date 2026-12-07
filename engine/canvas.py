@@ -14,6 +14,9 @@ from .brand import B, C, H, MOTION, W
 _bg = {}
 
 
+_design = {}  # design.json của tập (render.py nạp trước khi dựng)
+
+
 def velvet():
     """Nền nhung bordeaux: giữa bg_center, rìa bordeaux_dark, hạt rất nhẹ. Không khung vàng quanh màn hình."""
     if "v" not in _bg:
@@ -23,7 +26,8 @@ def velvet():
         r = np.clip(r, 0, 1) ** p["velvet_power"]
         c0, c1 = np.array(C["bg_center"], np.float32), np.array(C["bordeaux_dark"], np.float32)
         arr = c0 * (1 - r[..., None]) + c1 * r[..., None]
-        arr += np.random.default_rng(7).normal(0, p["grain"], (H, W))[..., None]
+        grain = _design.get("velvet_grain", p["grain"])
+        arr += np.random.default_rng(_design.get("motion_seed", 7)).normal(0, grain, (H, W))[..., None]
         img = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8))
         if B.get("screen_frame"):  # luôn False: chủ kênh bỏ khung vàng quanh màn hình (07/12/2026)
             d = ImageDraw.Draw(img)

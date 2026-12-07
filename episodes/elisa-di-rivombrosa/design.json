@@ -1,0 +1,11 @@
+{
+ "episode": "elisa-di-rivombrosa",
+ "theme": "Piemonte thế kỷ 18: lâu đài, trang phục cổ",
+ "motion_seed": 7,
+ "motion_order": ["zoom_in", "pan_left", "zoom_out", "pan_right", "pan_up", "pan_down"],
+ "crossfade_sec": 0.3,
+ "velvet_grain": 2.2,
+ "first_side": "A",
+ "caption_default": "tag",
+ "motif": "(không có)"
+}

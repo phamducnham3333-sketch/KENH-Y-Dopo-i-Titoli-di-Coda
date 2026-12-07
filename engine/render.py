@@ -66,10 +66,35 @@ def music_track(path, dur, sb, out_wav):
         w.writeframes((np.clip(out, -1, 1) * 32767).astype(np.int16).tobytes())
 
 
-def render(sb_path, out, start=0.0, end=None, stills=None, crf=18):
+def load_design(sb, base):
+    from . import canvas, layouts
+    d = {}
+    if sb.get("design") and os.path.exists(os.path.join(base, sb["design"])):
+        d = json.load(open(os.path.join(base, sb["design"]), encoding="utf-8"))
+    canvas._design.clear(); canvas._design.update(d); canvas._bg.clear()
+    layouts._DESIGN.clear(); layouts._DESIGN.update(d)
+    return d
+
+
+def draft_overlay(img, t, scenes_sb):
+    """Bản nháp: ghi số dòng bảng phân cảnh + thời gian ở góc dưới phải (chỉ để soát, không có ở bản cuối)."""
+    from PIL import ImageDraw, ImageFont
+    sc = next((s for s in scenes_sb if s["start"] <= t < s["end"]), scenes_sb[-1])
+    r = sc.get("rows", [sc.get("row"), sc.get("row")])
+    txt = f"dòng {r[0]}" + (f"–{r[1]}" if r[1] != r[0] else "") + f"  {int(t // 60)}:{t % 60:04.1f}  {sc['layout']}"
+    f = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 34)
+    d = ImageDraw.Draw(img)
+    w = d.textlength(txt, font=f)
+    d.rectangle([W - w - 40, H - 70, W - 10, H - 16], fill=(0, 0, 0))
+    d.text((W - w - 25, H - 62), txt, font=f, fill=(255, 230, 0))
+    return img
+
+
+def render(sb_path, out, start=0.0, end=None, stills=None, crf=18, draft=False):
     sb = load(sb_path)
     base = os.path.dirname(os.path.abspath(sb_path))
-    ctx = Ctx(os.path.join(base, sb.get("assets_dir", "assets")))
+    design = load_design(sb, base)
+    ctx = Ctx(os.path.join(base, sb.get("assets_dir", "assets")), design)
     frame, scenes = make_frame_fn(sb, ctx)
     end = min(end or sb["end"], sb["end"])
     if stills:
@@ -79,12 +104,16 @@ def render(sb_path, out, start=0.0, end=None, stills=None, crf=18):
         ctx.events.clear(); ctx._seen.clear()
     os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
     tmp = out + ".video.mp4"
+    vf = ["-vf", "scale=1280:720"] if draft else []
     pr = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
-                           "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", str(crf),
-                           "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
+                           "-r", str(FPS), "-i", "-", *vf, "-c:v", "libx264", "-preset", "veryfast" if draft else "medium",
+                           "-crf", str(23 if draft else crf), "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
     for i in range(int(round(start * FPS)), int(round(end * FPS))):
         ctx.now = i / FPS - start
-        pr.stdin.write(frame(i / FPS).tobytes())
+        img = frame(i / FPS)
+        if draft:
+            img = draft_overlay(img, i / FPS, sb["scenes"])
+        pr.stdin.write(img.tobytes())
     pr.stdin.close()
     if pr.wait():
         raise SystemExit("ffmpeg lỗi khi ghi hình")
@@ -122,8 +151,9 @@ def main(argv=None):
     ap.add_argument("--start", type=float, default=0.0)
     ap.add_argument("--end", type=float)
     ap.add_argument("--stills")
+    ap.add_argument("--draft", action="store_true", help="bản nháp 720p có số dòng bảng phân cảnh ở góc dưới phải")
     a = ap.parse_args(argv)
-    print(render(a.storyboard, a.out, a.start, a.end, a.stills))
+    print(render(a.storyboard, a.out, a.start, a.end, a.stills, draft=a.draft))
 
 
 if __name__ == "__main__":

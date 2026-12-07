@@ -1,0 +1,11 @@
+{
+ "episode": "i-ragazzi-della-3c",
+ "theme": "trường trung học Roma thập niên 80: lớp học, bảng đen, chuông trường",
+ "motion_seed": 1987,
+ "motion_order": ["pan_right", "zoom_in", "pan_up", "zoom_out", "pan_left", "pan_down"],
+ "crossfade_sec": 0.4,
+ "velvet_grain": 2.6,
+ "first_side": "B",
+ "caption_default": "band",
+ "motif": "ĐỀ XUẤT (chưa dựng, chờ duyệt): nét phấn trắng mảnh dưới nhãn chương, gợi bảng đen lớp 3ª C"
+}

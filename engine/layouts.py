@@ -19,6 +19,7 @@ from .brand import B, C, H, MOTION, SIZES, W, ease, fade_layer, font, q_gold, te
 from .text import rise, typewriter
 
 M = 96
+_DESIGN = {}  # design.json của tập đang dựng (render.py nạp)
 
 
 def _over(base, layer):
@@ -32,7 +33,7 @@ def shot_fn(ctx, spec):
     im = cv.crop_rel(ctx.image(spec["image"]), spec.get("crop"))
     small = cv.is_small(im.size)
     cover_ok = cv.fits_cover(im.size)
-    kind = spec.get("move") or ctx.next_move()
+    kind = spec.get("move") or (ctx.next_move(spec["image"]) if cover_ok else None)
     amp = MOTION["amp_small"] if small else MOTION["amp_large"]
     base = (cv.cover(im, spec.get("focus", 0.5)) if cover_ok else
             cv.on_velvet(im, tuple(spec.get("center", (W / 2, H / 2))), tuple(spec.get("box", (W - 300, H - 180)))))
@@ -53,6 +54,7 @@ def shot_fn(ctx, spec):
 
 def seq(parts, fade=None):
     fade = MOTION["crossfade_sec"] if fade is None else fade
+    fade = _DESIGN.get("crossfade_sec", fade)
     tot = sum(s for _, s in parts)
 
     def f(t, dur):
@@ -370,7 +372,12 @@ def build_grid(ctx, sc):
     ch = int(cw * 1.2)
     tiles = [cv.ivory_border(cv.tile(cv.crop_rel(ctx.image(s["image"]), s.get("crop")), (cw, ch))).convert("RGBA")
              for s in items]
-    tf, lf = font("display", SIZES["title"]), font("text", SIZES["grid_label"])
+    lf = font("text", SIZES["grid_label"])
+    px = SIZES["title"]
+    probe = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    while px > 56 and text_width(probe, sc.get("title", ""), font("display", px), 3) > W - 2 * M:
+        px -= 2  # tiêu đề dài thì thu nhỏ cho vừa
+    tf = font("display", px)
     step, first = sc.get("step", 1.5), sc.get("first", 0.9)
     x0 = (W - n * cw - (n - 1) * gap) / 2
     block = 120 + ch + 120  # tiêu đề + ô + nhãn

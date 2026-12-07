@@ -12,7 +12,9 @@ import sys
 import unicodedata
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from engine import storyboard  # noqa: E402
+from it_numbers import words as it_words  # noqa: E402
 
 # Ảnh AI / khôi phục / nâng cấp: cấm dùng (luật kênh mục 5)
 BANNED_NAME = re.compile(r"(khoi phuc|phuc hoi|restor|upscal|enhanc|remini|colori[sz]|midjourney|dall-?e|"
@@ -69,7 +71,8 @@ def check(sb_path, check_files=True):
             E(f"thiếu audio giọng đọc: {sb['audio']}")
         else:
             d = audio_dur(ap)
-            if d and end > d + 0.05:
+            tail = sb["scenes"][-1]["layout"] == "end_screen"  # end screen được kéo dài quá câu cuối
+            if d and end > d + 0.05 and not (tail and end - d <= 20):
                 E(f"storyboard kết thúc {end}s nhưng audio chỉ dài {d:.2f}s")
         if sb.get("music") and not os.path.exists(os.path.join(base, sb["music"])):
             Wn(f"chưa có file nhạc nền {sb['music']} (Precious Memories – Shane Ivers, CC BY 4.0): video sẽ không có nhạc")
@@ -105,7 +108,7 @@ def check(sb_path, check_files=True):
         dur = sc["end"] - sc["start"]
 
         # chữ trên màn hình khớp bảng phân cảnh
-        row = rows.get(sc.get("row"))
+        row = rows.get(sc.get("text_row", sc.get("row")))
         st = (row or {}).get("screen_text", "").strip()
         shown = sc.get("text", "")
         if row is not None:
@@ -116,7 +119,8 @@ def check(sb_path, check_files=True):
             if lay in ("portrait_text", "counter", "quote", "versus", "name_card") and not st:
                 Wn(f"{tag}: bố cục có chữ nhưng bảng phân cảnh không ghi chữ")
         if any(w in fold(shown) for w in BW_LAYOUT_WORDS):
-            sc_ppl = {p for r in storyboard.image_refs(sc) for p in r.get("people", [])} | set(sc.get("people", []))
+            sc_ppl = ({p for r in storyboard.image_refs(sc) for p in r.get("people", [])} | set(sc.get("people", []))
+                      | set(sc.get("for", [])))
             if not sc_ppl or any(cast.get(p, {}).get("alive", True) for p in sc_ppl):
                 E(f"{tag}: chữ tưởng niệm «{shown}» khi người trong cảnh còn sống: cấm")
 
@@ -135,7 +139,7 @@ def check(sb_path, check_files=True):
             if not sc.get("solo"):
                 E(f"{tag}: ảnh thẻ tên phải là ảnh 1 người (đặt \"solo\": true sau khi đã kiểm tra hoặc cắt ảnh)")
             c = cast.get(ppl[0]) if ppl else None
-            if c and fold(sc.get("role", "")) not in fold(c.get("role", "")) and fold(c.get("role", "")) not in fold(sc.get("role", "")):
+            if c and not sc.get("role", "").startswith("OGGI") and fold(sc.get("role", "")) not in fold(c.get("role", "")) and fold(c.get("role", "")) not in fold(sc.get("role", "")):
                 Wn(f"{tag}: vai «{sc.get('role')}» khác bảng nhân vật «{c.get('role')}»")
 
         # đoạn clip gốc ≤ 5s
@@ -165,8 +169,10 @@ def check(sb_path, check_files=True):
                     E(f"{tag}: «{p}»: không dùng ảnh vợ/con")
             # đen trắng / tưởng niệm chỉ cho người đã mất
             if r.get("bw") or sc.get("memoriam") or lay == "memoriam":
-                living = [p for p in ppl if cast.get(p, {}).get("alive", True)]
-                if not ppl or living:
+                # ảnh không có người (nến, lớp trống) thì "for" ghi cảnh tưởng niệm ai
+                ppl_m = ppl or sc.get("for", [])
+                living = [p for p in ppl_m if cast.get(p, {}).get("alive", True)]
+                if not ppl_m or living:
                     E(f"{tag}: đen trắng/tưởng niệm cho người còn sống {living or '(không ghi người)'}: cấm")
             if check_files:
                 fp = os.path.join(assets, img)
@@ -179,6 +185,53 @@ def check(sb_path, check_files=True):
                             im.size
                     except Exception as e:  # noqa: BLE001
                         E(f"{tag}: không mở được ảnh {img}: {e}")
+
+    # --- bài học chung (rút từ kinh nghiệm kênh khác, áp theo cách của kênh Ý)
+    def narration(r0, r1):
+        return fold(" ".join(rows[r].get("it", "") for r in range(r0, r1 + 1) if r in rows))
+    for i, sc in enumerate(sb["scenes"], 1):
+        tag = f"cảnh {i} (dòng {sc.get('row', '?')}, {sc['layout']})"
+        shown = sc.get("text", "") or ""
+        if re.search(r"[\[\]]|TODO|XXX|\.\.\.$", shown + sc.get("name", "")):
+            E(f"{tag}: chữ còn chỗ giữ chỗ/ngoặc vuông «{shown}»")
+        r0, r1 = sc.get("rows", [sc.get("row"), sc.get("row")])
+        if r0 is None or not rows:
+            continue
+        # tên người chỉ hiện khi lời đọc đã nhắc (dòng này hoặc dòng trước)
+        if sc["layout"] in ("name_card", "memoriam") and sc.get("name") and not sc.get("role", "").startswith("OGGI"):
+            surname = fold(sc["name"].split()[-1])
+            role = fold((sc.get("role") or "").split(" ")[-1]) if sc["layout"] == "name_card" else ""
+            nar = narration(r0 - 1, r1)
+            if surname not in nar and not (role and role in nar) and i > 1:
+                Wn(f"{tag}: tên «{sc['name']}» hiện nhưng lời đọc dòng {r0 - 1}–{r1} chưa nhắc «{surname}» hay vai «{role}»")
+        # số trên màn hình phải có trong lời đọc (±2 dòng)
+        tr = sc.get("text_row", r0)
+        for num in re.findall(r"\d+", shown):
+            nar = narration(tr - 2, r1 + 2)
+            w = fold(it_words(int(num))) if int(num) < 10000 else num
+            said = num in nar.replace(".", "") or w in nar.replace(" ", "") or w.replace("oo", "o") in nar.replace(" ", "")
+            if len(num) >= 2 and not said:
+                Wn(f"{tag}: số «{num}» trên màn hình không thấy trong lời đọc dòng {r0 - 2}–{r1 + 2} (lời đọc có thể viết bằng chữ: kiểm tra tay)")
+        # một ảnh giữ quá lâu
+        imgs = storyboard.image_refs(sc)
+        if sc["layout"] in ("shots", "caption") and imgs:
+            tot = sum(r.get("share", 1) for r in imgs)
+            for r in imgs:
+                d = (sc["end"] - sc["start"]) * r.get("share", 1) / tot
+                if d > 10:
+                    Wn(f"{tag}: ảnh {r.get('image')} giữ {d:.1f}s (> 10 s): nên tách thêm ảnh")
+        if "CHƯA" in sc.get("note", "") or "Thiếu" in sc.get("note", ""):
+            Wn(f"{tag}: {sc['note']}")
+    if sb.get("design"):
+        dp = os.path.join(base, sb["design"])
+        if not os.path.exists(dp):
+            E("thiếu design.json của tập (thiết kế riêng từng tập)")
+        else:
+            import check_design
+            for e in check_design.check(dp):
+                E("design.json: " + e)
+    elif sb.get("full_episode"):
+        E("tập đầy đủ phải có design.json riêng (chống nội dung lặp lại)")
 
     for (i1, s1), (i2, s2) in zip(sides, sides[1:]):
         if s1 == s2:

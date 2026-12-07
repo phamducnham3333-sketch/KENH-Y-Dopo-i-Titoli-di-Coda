@@ -160,3 +160,34 @@ def test_elisa_storyboard_passes():
     p = os.path.join(ROOT, "episodes", "elisa-di-rivombrosa", "storyboard.json")
     errs, _ = preflight.check(p, check_files=False)
     assert errs == []
+
+
+# ---------------------------------------------------------------- chống lặp (bài học chung, áp theo kiểu kênh Ý)
+def test_motion_no_repeat_and_reuse_changes():
+    ctx = Ctx(".", {"motion_order": ["pan_right", "zoom_in", "pan_up", "zoom_out", "pan_left", "pan_down"]})
+    seq = [ctx.next_move("a.jpg" if i % 3 == 0 else f"x{i}.jpg") for i in range(18)]
+    assert all(a != b for a, b in zip(seq, seq[1:])), "hai ảnh liền nhau không cùng chuyển động"
+    moves_a = [m for i, m in enumerate(seq) if i % 3 == 0]
+    assert len(set(moves_a)) == len(moves_a), "ảnh dùng lại phải đổi kiểu chuyển động"
+
+
+def test_motion_order_must_be_approved_moves():
+    with pytest.raises(AssertionError):
+        Ctx(".", {"motion_order": ["zoom_in", "spin", "pan_left", "zoom_out", "pan_right", "pan_up"]})
+
+
+def test_check_design_rejects_clone(tmp_path):
+    import check_design
+    d = {"episode": "a", "motion_seed": 1, "motion_order": B["motion"]["cycle"], "crossfade_sec": 0.3,
+         "velvet_grain": 2.2, "first_side": "A", "caption_default": "tag", "motif": "x"}
+    p = tmp_path / "design.json"
+    p.write_text(json.dumps(d), encoding="utf-8")
+    assert check_design.check(str(p), others=[dict(d, episode="b")])
+    other = dict(d, episode="b", motion_seed=2, crossfade_sec=0.4, first_side="B", motif="y")
+    assert not check_design.check(str(p), others=[other])
+
+
+def test_preflight_placeholder_rejected(tmp_path):
+    errs, _ = _episode(tmp_path, [{"layout": "caption", "style": "band", "start": 0, "end": 4, "text": "[TẬP SAU]",
+                                   "rows": [1, 1], "row": 1, "shots": [{"image": "a.jpg", "people": ["Viva Uno"]}]}])
+    assert any("giữ chỗ" in e for e in errs)

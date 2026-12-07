@@ -1,0 +1,2320 @@
+{
+ "episode": "i-ragazzi-della-3c",
+ "title": "I Ragazzi della 3ª C – che fine hanno fatto gli attori oggi",
+ "source": "source.json",
+ "audio": "audio_local/voice.mp3",
+ "music": "audio_local/precious-memories.mp3",
+ "assets_dir": "assets",
+ "design": "design.json",
+ "full_episode": true,
+ "end": 833.76,
+ "voice_sec": 830.15,
+ "scenes": [
+  {
+   "row": 1,
+   "rows": [
+    1,
+    3
+   ],
+   "start": 0.0,
+   "end": 13.3,
+   "layout": "caption",
+   "style": "tag",
+   "shots": [
+    {
+     "image": "tg24_lead.jpg",
+     "people": [
+      "Fabio Ferrari",
+      "Fabrizio Bracconeri",
+      "Nicoletta Elmi",
+      "Sharon Gusberti"
+     ],
+     "share": 4.5,
+     "row": 1
+    },
+    {
+     "image": "stock_classroom_desks_2.jpg",
+     "people": [],
+     "share": 4.5,
+     "row": 2
+    },
+    {
+     "image": "stock_school_bell_2.jpg",
+     "people": [],
+     "share": 4.5,
+     "row": 3
+    }
+   ],
+   "text": "GENNAIO 1987 • ITALIA 1"
+  },
+  {
+   "row": 4,
+   "rows": [
+    4,
+    5
+   ],
+   "start": 13.3,
+   "end": 23.89,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "tg24_01.jpg",
+     "people": [
+      "Fabio Ferrari"
+     ],
+     "share": 5.5,
+     "row": 4
+    },
+    {
+     "image": "ilgiornale_10.png",
+     "people": [],
+     "note": "cảnh phim",
+     "share": 5.5,
+     "row": 5
+    }
+   ]
+  },
+  {
+   "row": 6,
+   "rows": [
+    6,
+    7
+   ],
+   "start": 23.89,
+   "end": 35.93,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "stock_bar_counter_3.jpg",
+     "people": [],
+     "share": 5.9,
+     "row": 6
+    },
+    {
+     "image": "sussidiario_ferrari_2026.jpg",
+     "people": [
+      "Fabio Ferrari"
+     ],
+     "share": 5.9,
+     "row": 7
+    }
+   ]
+  },
+  {
+   "row": 8,
+   "rows": [
+    8,
+    9
+   ],
+   "start": 35.93,
+   "end": 47.85,
+   "layout": "caption",
+   "style": "question",
+   "shots": [
+    {
+     "image": "ilgiornale_07.png",
+     "people": [],
+     "share": 5.9,
+     "row": 8
+    },
+    {
+     "image": "stock_corridor_3.jpg",
+     "people": [],
+     "share": 5.9,
+     "row": 9
+    }
+   ],
+   "text": "CHE FINE HANNO FATTO?"
+  },
+  {
+   "row": 10,
+   "rows": [
+    10,
+    13
+   ],
+   "start": 47.85,
+   "end": 59.42,
+   "layout": "grid",
+   "title": "A CHI ASSOMIGLIAVATE?",
+   "tiles": [
+    {
+     "image": "tg24_01.jpg",
+     "people": [
+      "Fabio Ferrari"
+     ],
+     "label": "Chicco"
+    },
+    {
+     "image": "tg24_08.jpg",
+     "people": [
+      "Fabrizio Bracconeri"
+     ],
+     "label": "Bruno Sacchi"
+    },
+    {
+     "image": "tg24_20.jpg",
+     "people": [
+      "Nicoletta Elmi"
+     ],
+     "label": "Benedetta"
+    },
+    {
+     "image": "tg24_12.jpg",
+     "people": [
+      "Sharon Gusberti"
+     ],
+     "label": "Sharon"
+    }
+   ],
+   "text": "A CHI ASSOMIGLIAVATE?"
+  },
+  {
+   "row": 14,
+   "rows": [
+    14,
+    16
+   ],
+   "start": 59.42,
+   "end": 75.04,
+   "layout": "caption",
+   "style": "band",
+   "shots": [
+    {
+     "image": "risi_rollingstone.jpg",
+     "people": [],
+     "others": [
+      "Claudio Risi"
+     ],
+     "share": 5.3,
+     "row": 14
+    },
+    {
+     "image": "ilgiornale_02.png",
+     "people": [],
+     "share": 5.3,
+     "row": 15
+    },
+    {
+     "image": "blitz_terzac_ansa.jpg",
+     "people": [],
+     "share": 5.3,
+     "row": 16
+    }
+   ],
+   "text": "3 STAGIONI • 33 PUNTATE • 1987–1989"
+  },
+  {
+   "row": 17,
+   "rows": [
+    17,
+    20
+   ],
+   "start": 75.04,
+   "end": 96.61,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "ilgiornale_03.png",
+     "people": [],
+     "share": 5.1,
+     "row": 17
+    },
+    {
+     "image": "stock_exam_paper_1.jpg",
+     "people": [],
+     "share": 5.1,
+     "row": 18
+    },
+    {
+     "image": "ilgiornale_09.png",
+     "people": [],
+     "share": 5.1,
+     "row": 19
+    },
+    {
+     "image": "ilgiornale_08.png",
+     "people": [],
+     "share": 5.1,
+     "row": 20
+    }
+   ]
+  },
+  {
+   "row": 21,
+   "rows": [
+    21,
+    21
+   ],
+   "start": 96.61,
+   "end": 101.27,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "ilgiornale_02.png",
+     "people": [],
+     "crop": [
+      0.3,
+      0,
+      1,
+      1
+     ],
+     "share": 6.0,
+     "row": 21
+    }
+   ],
+   "text": "SHARON GUSBERTI\nSharon Zampetti"
+  },
+  {
+   "row": 22,
+   "rows": [
+    22,
+    22
+   ],
+   "start": 101.27,
+   "end": 108.31,
+   "layout": "name_card",
+   "image": "tg24_12.jpg",
+   "people": [
+    "Sharon Gusberti"
+   ],
+   "solo": true,
+   "crop": [
+    0.05,
+    0,
+    0.95,
+    1
+   ],
+   "text_row": 21,
+   "text": "SHARON GUSBERTI\nSharon Zampetti",
+   "name": "SHARON GUSBERTI",
+   "role": "Sharon Zampetti"
+  },
+  {
+   "row": 23,
+   "rows": [
+    23,
+    23
+   ],
+   "start": 108.31,
+   "end": 113.4,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "tg24_12.jpg",
+     "people": [
+      "Sharon Gusberti"
+     ],
+     "crop": [
+      0.15,
+      0.05,
+      0.85,
+      0.75
+     ],
+     "share": 6.0,
+     "row": 23
+    }
+   ]
+  },
+  {
+   "row": 24,
+   "rows": [
+    24,
+    27
+   ],
+   "start": 113.4,
+   "end": 134.01,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "dilei_cast.jpg",
+     "people": [
+      "Sharon Gusberti",
+      "Fabio Ferrari",
+      "Fabrizio Bracconeri",
+      "Nicoletta Elmi"
+     ],
+     "share": 4.9,
+     "row": 24
+    },
+    {
+     "image": "stock_milan_galleria_0.jpg",
+     "people": [],
+     "share": 4.9,
+     "row": 25
+    },
+    {
+     "image": "stock_cinema_audience_2.jpg",
+     "people": [],
+     "share": 4.9,
+     "row": 26
+    },
+    {
+     "image": "stock_theatre_closed_3.jpg",
+     "people": [],
+     "share": 4.9,
+     "row": 27
+    }
+   ]
+  },
+  {
+   "row": 28,
+   "rows": [
+    28,
+    32
+   ],
+   "start": 134.01,
+   "end": 158.1,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "libero_3c.jpg",
+     "people": [
+      "Sharon Gusberti",
+      "Fabio Ferrari",
+      "Fabrizio Bracconeri",
+      "Nicoletta Elmi"
+     ],
+     "crop": [
+      0.1,
+      0,
+      0.9,
+      1
+     ],
+     "share": 4.9,
+     "row": 28
+    },
+    {
+     "image": "stock_theatre_closed_2.jpg",
+     "people": [],
+     "share": 4.9,
+     "row": 29
+    },
+    {
+     "image": "stock_curtain_0.jpg",
+     "people": [],
+     "share": 4.9,
+     "row": 30
+    },
+    {
+     "image": "blitz_terzac_ansa.jpg",
+     "people": [],
+     "crop": [
+      0.2,
+      0.1,
+      1,
+      0.9
+     ],
+     "share": 4.9,
+     "row": 31
+    },
+    {
+     "image": "stock_wooden_door_1.jpg",
+     "people": [],
+     "share": 4.9,
+     "row": 32
+    }
+   ]
+  },
+  {
+   "row": 33,
+   "rows": [
+    33,
+    34
+   ],
+   "start": 158.1,
+   "end": 165.94,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "ilgiornale_07.png",
+     "people": [],
+     "crop": [
+      0,
+      0,
+      0.7,
+      1
+     ],
+     "share": 4.2,
+     "row": 33
+    },
+    {
+     "image": "stock_desks_back_2.jpg",
+     "people": [],
+     "share": 4.2,
+     "row": 34
+    }
+   ]
+  },
+  {
+   "row": 35,
+   "rows": [
+    35,
+    35
+   ],
+   "start": 165.94,
+   "end": 172.75,
+   "layout": "name_card",
+   "image": "tg24_17.jpg",
+   "people": [
+    "Giacomo Rosselli"
+   ],
+   "solo": true,
+   "text": "GIACOMO ROSSELLI\nDaniele Rutelli",
+   "name": "GIACOMO ROSSELLI",
+   "role": "Daniele Rutelli"
+  },
+  {
+   "row": 36,
+   "rows": [
+    36,
+    37
+   ],
+   "start": 172.75,
+   "end": 183.64,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "tg24_18.jpg",
+     "people": [
+      "Giacomo Rosselli"
+     ],
+     "share": 5.9,
+     "row": 36
+    },
+    {
+     "image": "stock_stage_lights_3.jpg",
+     "people": [],
+     "share": 5.9,
+     "row": 37
+    }
+   ]
+  },
+  {
+   "row": 38,
+   "rows": [
+    38,
+    38
+   ],
+   "start": 183.64,
+   "end": 189.7,
+   "layout": "name_card",
+   "image": "tg24_15.jpg",
+   "people": [
+    "Francesca Ventura"
+   ],
+   "solo": true,
+   "text": "FRANCESCA VENTURA\nTisini",
+   "name": "FRANCESCA VENTURA",
+   "role": "Tisini"
+  },
+  {
+   "row": 39,
+   "rows": [
+    39,
+    39
+   ],
+   "start": 189.7,
+   "end": 194.79,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "stock_giallo_book_2.jpg",
+     "people": [],
+     "share": 5.5,
+     "row": 39
+    }
+   ]
+  },
+  {
+   "row": 40,
+   "rows": [
+    40,
+    40
+   ],
+   "start": 194.79,
+   "end": 201.2,
+   "layout": "name_card",
+   "image": "tg24_14.jpg",
+   "people": [
+    "Stefania Dadda"
+   ],
+   "solo": true,
+   "text": "STEFANIA DADDA\nElias",
+   "name": "STEFANIA DADDA",
+   "role": "Elias"
+  },
+  {
+   "row": 41,
+   "rows": [
+    41,
+    41
+   ],
+   "start": 201.2,
+   "end": 206.53,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "stock_film_camera_1.jpg",
+     "people": [],
+     "share": 6.0,
+     "row": 41
+    }
+   ]
+  },
+  {
+   "row": 42,
+   "rows": [
+    42,
+    42
+   ],
+   "start": 206.53,
+   "end": 211.42,
+   "layout": "name_card",
+   "image": "tg24_19.jpg",
+   "people": [
+    "Claudia Vegliante"
+   ],
+   "solo": true,
+   "text": "CLAUDIA VEGLIANTE\nRossella Schnell",
+   "name": "CLAUDIA VEGLIANTE",
+   "role": "Rossella Schnell"
+  },
+  {
+   "row": 43,
+   "rows": [
+    43,
+    43
+   ],
+   "start": 211.42,
+   "end": 215.4,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "stock_stage_lights_0.jpg",
+     "people": [],
+     "share": 4.1,
+     "row": 43
+    }
+   ]
+  },
+  {
+   "row": 44,
+   "rows": [
+    44,
+    46
+   ],
+   "start": 215.4,
+   "end": 228.0,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "stock_newspapers_1.jpg",
+     "people": [],
+     "share": 4.2,
+     "row": 44
+    },
+    {
+     "image": "stock_magnifier_0.jpg",
+     "people": [],
+     "share": 4.2,
+     "row": 45
+    },
+    {
+     "image": "stock_keyboard_0.jpg",
+     "people": [],
+     "share": 4.2,
+     "row": 46
+    }
+   ]
+  },
+  {
+   "row": 47,
+   "rows": [
+    47,
+    47
+   ],
+   "start": 228.0,
+   "end": 233.8,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "dilei_cast.jpg",
+     "people": [
+      "Sharon Gusberti",
+      "Fabio Ferrari",
+      "Fabrizio Bracconeri",
+      "Nicoletta Elmi"
+     ],
+     "crop": [
+      0,
+      0,
+      0.6,
+      1
+     ],
+     "share": 5.8,
+     "row": 47
+    }
+   ]
+  },
+  {
+   "row": 48,
+   "rows": [
+    48,
+    48
+   ],
+   "start": 233.8,
+   "end": 238.6,
+   "layout": "name_card",
+   "image": "tg24_20.jpg",
+   "people": [
+    "Nicoletta Elmi"
+   ],
+   "solo": true,
+   "text": "NICOLETTA ELMI\nBenedetta Valentini",
+   "name": "NICOLETTA ELMI",
+   "role": "Benedetta Valentini"
+  },
+  {
+   "row": 49,
+   "rows": [
+    49,
+    50
+   ],
+   "start": 238.6,
+   "end": 248.36,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "tg24_20.jpg",
+     "people": [
+      "Nicoletta Elmi"
+     ],
+     "crop": [
+      0.1,
+      0.1,
+      0.9,
+      0.8
+     ],
+     "share": 4.8,
+     "row": 49
+    },
+    {
+     "image": "stock_worried_girl_0.jpg",
+     "people": [],
+     "share": 4.8,
+     "row": 50
+    }
+   ]
+  },
+  {
+   "row": 51,
+   "rows": [
+    51,
+    53
+   ],
+   "start": 248.36,
+   "end": 265.12,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "mubi_elmi.jpg",
+     "people": [
+      "Nicoletta Elmi"
+     ],
+     "share": 5.8,
+     "row": 51
+    },
+    {
+     "image": "libero_elmi.jpg",
+     "people": [
+      "Nicoletta Elmi"
+     ],
+     "crop": [
+      0,
+      0,
+      0.5,
+      1
+     ],
+     "logo": true,
+     "note": "ảnh ghép xưa/nay của libero: chỉ lấy nửa trái",
+     "share": 5.8,
+     "row": 52
+    },
+    {
+     "image": "stock_posters_wall_0.jpg",
+     "people": [],
+     "share": 5.8,
+     "row": 53
+    }
+   ]
+  },
+  {
+   "row": 54,
+   "rows": [
+    54,
+    56
+   ],
+   "start": 265.12,
+   "end": 280.68,
+   "layout": "caption",
+   "style": "band",
+   "shots": [
+    {
+     "image": "pc_morte-a-venezia_sac.jpg",
+     "people": [],
+     "share": 4.9,
+     "row": 54
+    },
+    {
+     "image": "mubi_elmi.jpg",
+     "people": [
+      "Nicoletta Elmi"
+     ],
+     "crop": [
+      0,
+      0,
+      1,
+      0.8
+     ],
+     "share": 4.9,
+     "row": 55
+    },
+    {
+     "image": "pc_profondo-rosso_locandina.jpg",
+     "people": [],
+     "share": 4.9,
+     "row": 56
+    }
+   ],
+   "note": "Poster Reazione a catena có dao: bỏ, thay ảnh Elmi bé (luật không bạo lực).",
+   "text": "MORTE A VENEZIA • MARIO BAVA • PROFONDO ROSSO"
+  },
+  {
+   "row": 57,
+   "rows": [
+    57,
+    58
+   ],
+   "start": 280.68,
+   "end": 287.5,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "poster_amarsi-un-po.jpg",
+     "people": [],
+     "share": 3.6,
+     "row": 57
+    },
+    {
+     "image": "tg24_20.jpg",
+     "people": [
+      "Nicoletta Elmi"
+     ],
+     "crop": [
+      0.2,
+      0,
+      1,
+      1
+     ],
+     "share": 3.6,
+     "row": 58
+    }
+   ]
+  },
+  {
+   "row": 59,
+   "rows": [
+    59,
+    60
+   ],
+   "start": 287.5,
+   "end": 298.75,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "libero_3c.jpg",
+     "people": [
+      "Sharon Gusberti",
+      "Fabio Ferrari",
+      "Fabrizio Bracconeri",
+      "Nicoletta Elmi"
+     ],
+     "crop": [
+      0,
+      0,
+      0.6,
+      1
+     ],
+     "share": 5.8,
+     "row": 59
+    },
+    {
+     "image": "stock_contract_1.jpg",
+     "people": [],
+     "share": 5.8,
+     "row": 60
+    }
+   ]
+  },
+  {
+   "row": 61,
+   "rows": [
+    61,
+    62
+   ],
+   "start": 298.75,
+   "end": 310.06,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "stock_university_0.jpg",
+     "people": [],
+     "share": 5.7,
+     "row": 61
+    },
+    {
+     "image": "stock_alphabet_wood_0.jpg",
+     "people": [],
+     "share": 5.7,
+     "row": 62
+    }
+   ]
+  },
+  {
+   "row": 63,
+   "rows": [
+    63,
+    63
+   ],
+   "start": 310.06,
+   "end": 316.6,
+   "layout": "name_card",
+   "image": "libero_elmi.jpg",
+   "people": [
+    "Nicoletta Elmi"
+   ],
+   "solo": true,
+   "crop": [
+    0.5,
+    0,
+    1,
+    1
+   ],
+   "logo": true,
+   "note": "ảnh ghép của libero: chỉ lấy nửa phải (Elmi hôm nay)",
+   "text": "NICOLETTA ELMI\nOGGI • 62 ANNI",
+   "name": "NICOLETTA ELMI",
+   "role": "OGGI • 62 ANNI"
+  },
+  {
+   "row": 64,
+   "rows": [
+    64,
+    64
+   ],
+   "start": 316.6,
+   "end": 323.32,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "stock_alphabet_wood_3.jpg",
+     "people": [],
+     "share": 6.1,
+     "row": 64
+    }
+   ]
+  },
+  {
+   "row": 65,
+   "rows": [
+    65,
+    66
+   ],
+   "start": 323.32,
+   "end": 333.5,
+   "layout": "memoriam",
+   "image": "stock_candle_0.jpg",
+   "people": [],
+   "for": [
+    "Antonio Allocca",
+    "Guido Nicheli"
+   ],
+   "label": "IN MEMORIA",
+   "text": "IN MEMORIA"
+  },
+  {
+   "row": 67,
+   "rows": [
+    67,
+    67
+   ],
+   "start": 333.5,
+   "end": 338.3,
+   "layout": "name_card",
+   "image": "filmtv_allocca_p1.jpg",
+   "people": [
+    "Antonio Allocca"
+   ],
+   "solo": true,
+   "text": "ANTONIO ALLOCCA\nil professore di italiano",
+   "name": "ANTONIO ALLOCCA",
+   "role": "il professore di italiano"
+  },
+  {
+   "row": 68,
+   "rows": [
+    68,
+    70
+   ],
+   "start": 338.3,
+   "end": 352.7,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "filmtv_allocca_p2.jpg",
+     "people": [
+      "Antonio Allocca"
+     ],
+     "share": 4.8,
+     "row": 68
+    },
+    {
+     "image": "filmtv_allocca_p3.jpg",
+     "people": [
+      "Antonio Allocca"
+     ],
+     "share": 4.8,
+     "row": 69
+    },
+    {
+     "image": "pc_cosi-parlo-bellavista_sac.jpg",
+     "people": [],
+     "share": 4.8,
+     "row": 70
+    }
+   ]
+  },
+  {
+   "row": 71,
+   "rows": [
+    71,
+    72
+   ],
+   "start": 352.7,
+   "end": 361.9,
+   "layout": "memoriam",
+   "image": "filmtv_allocca_p1.jpg",
+   "people": [
+    "Antonio Allocca"
+   ],
+   "crop": [
+    0.1,
+    0,
+    0.9,
+    1
+   ],
+   "name": "ANTONIO ALLOCCA",
+   "sub": "1937 – 2013 • 76 ANNI",
+   "label": "",
+   "text": "ANTONIO ALLOCCA\n1937 – 2013 • 76 ANNI"
+  },
+  {
+   "row": 73,
+   "rows": [
+    73,
+    73
+   ],
+   "start": 361.9,
+   "end": 366.85,
+   "layout": "name_card",
+   "image": "filmtv_nicheli.jpg",
+   "people": [
+    "Guido Nicheli"
+   ],
+   "solo": true,
+   "text": "GUIDO NICHELI\ncommendator Zampetti",
+   "name": "GUIDO NICHELI",
+   "role": "commendator Zampetti"
+  },
+  {
+   "row": 74,
+   "rows": [
+    74,
+    75
+   ],
+   "start": 366.85,
+   "end": 376.6,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "stock_milan_galleria_0.jpg",
+     "people": [],
+     "share": 4.9,
+     "row": 74
+    },
+    {
+     "image": "stock_theatre_empty_2.jpg",
+     "people": [],
+     "share": 4.9,
+     "row": 75
+    }
+   ]
+  },
+  {
+   "row": 76,
+   "rows": [
+    76,
+    77
+   ],
+   "start": 376.6,
+   "end": 387.15,
+   "layout": "memoriam",
+   "image": "filmtv_nicheli.jpg",
+   "people": [
+    "Guido Nicheli"
+   ],
+   "name": "GUIDO NICHELI",
+   "sub": "1934 – 2007 • 73 ANNI",
+   "label": "",
+   "text": "GUIDO NICHELI\n1934 – 2007 • 73 ANNI"
+  },
+  {
+   "row": 78,
+   "rows": [
+    78,
+    78
+   ],
+   "start": 387.15,
+   "end": 392.2,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "ilgiornale_08.png",
+     "people": [],
+     "share": 4.4,
+     "row": 78
+    }
+   ],
+   "text": "FABRIZIO BRACCONERI\nBruno Sacchi"
+  },
+  {
+   "row": 79,
+   "rows": [
+    79,
+    79
+   ],
+   "start": 392.2,
+   "end": 396.6,
+   "layout": "name_card",
+   "image": "tg24_08.jpg",
+   "people": [
+    "Fabrizio Bracconeri"
+   ],
+   "solo": true,
+   "text_row": 78,
+   "text": "FABRIZIO BRACCONERI\nBruno Sacchi",
+   "name": "FABRIZIO BRACCONERI",
+   "role": "Bruno Sacchi"
+  },
+  {
+   "row": 80,
+   "rows": [
+    80,
+    80
+   ],
+   "start": 396.6,
+   "end": 400.46,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "ilgiornale_01.png",
+     "people": [],
+     "crop": [
+      0,
+      0,
+      1,
+      0.72
+     ],
+     "note": "cắt bỏ chữ credit phía dưới",
+     "share": 4.4,
+     "row": 80
+    }
+   ]
+  },
+  {
+   "row": 81,
+   "rows": [
+    81,
+    82
+   ],
+   "start": 400.46,
+   "end": 406.96,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "tg24_09.jpg",
+     "people": [
+      "Fabrizio Bracconeri"
+     ],
+     "share": 3.3,
+     "row": 81
+    },
+    {
+     "image": "blitz_terzac_ansa.jpg",
+     "people": [],
+     "share": 3.3,
+     "row": 82
+    }
+   ]
+  },
+  {
+   "row": 83,
+   "rows": [
+    83,
+    85
+   ],
+   "start": 406.96,
+   "end": 420.15,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "stock_garage_0.jpg",
+     "people": [],
+     "share": 4.4,
+     "row": 83
+    },
+    {
+     "image": "stock_vintage_car_1.jpg",
+     "people": [],
+     "share": 4.4,
+     "row": 84
+    },
+    {
+     "image": "ilpost_verdone.jpg",
+     "people": [],
+     "others": [
+      "Carlo Verdone"
+     ],
+     "share": 4.4,
+     "row": 85
+    }
+   ]
+  },
+  {
+   "row": 86,
+   "rows": [
+    86,
+    88
+   ],
+   "start": 420.15,
+   "end": 437.9,
+   "layout": "caption",
+   "style": "band",
+   "shots": [
+    {
+     "image": "pc_acqua-e-sapone_sac.jpg",
+     "people": [],
+     "share": 5.7,
+     "row": 86
+    },
+    {
+     "image": "poster_acqua-e-sapone.jpg",
+     "people": [],
+     "others": [
+      "Carlo Verdone"
+     ],
+     "share": 5.7,
+     "row": 87
+    },
+    {
+     "image": "stock_cinema_audience_3.jpg",
+     "people": [],
+     "share": 5.7,
+     "row": 88
+    }
+   ],
+   "text": "ACQUA E SAPONE • 1983"
+  },
+  {
+   "row": 89,
+   "rows": [
+    89,
+    91
+   ],
+   "start": 437.9,
+   "end": 453.54,
+   "layout": "caption",
+   "style": "band",
+   "shots": [
+    {
+     "image": "tg24_10.jpg",
+     "people": [
+      "Fabrizio Bracconeri"
+     ],
+     "others": [
+      "Rita Dalla Chiesa"
+     ],
+     "share": 5.4,
+     "row": 89
+    },
+    {
+     "image": "sussidiario_bracconeri_2019.jpg",
+     "people": [
+      "Fabrizio Bracconeri"
+     ],
+     "share": 5.4,
+     "row": 90
+    },
+    {
+     "image": "tg24_09.jpg",
+     "people": [
+      "Fabrizio Bracconeri"
+     ],
+     "crop": [
+      0.2,
+      0,
+      1,
+      1
+     ],
+     "share": 5.4,
+     "row": 91
+    }
+   ],
+   "text": "FORUM • 1992–1995 • 2004–2013"
+  },
+  {
+   "row": 92,
+   "rows": [
+    92,
+    94
+   ],
+   "start": 453.54,
+   "end": 466.33,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "stock_trapani_0.jpg",
+     "people": [],
+     "share": 4.3,
+     "row": 92
+    },
+    {
+     "image": "stock_sicily_country_2.jpg",
+     "people": [],
+     "share": 4.3,
+     "row": 93
+    },
+    {
+     "image": "stock_trapani_1.jpg",
+     "people": [],
+     "share": 4.3,
+     "row": 94
+    }
+   ]
+  },
+  {
+   "row": 95,
+   "rows": [
+    95,
+    97
+   ],
+   "start": 466.33,
+   "end": 484.1,
+   "layout": "caption",
+   "style": "band",
+   "shots": [
+    {
+     "image": "lespresso_bracconeri_spazio.webp",
+     "people": [
+      "Fabrizio Bracconeri"
+     ],
+     "share": 5.7,
+     "row": 95
+    },
+    {
+     "image": "libero_bracconeri_2026b.jpg",
+     "people": [
+      "Fabrizio Bracconeri"
+     ],
+     "share": 5.7,
+     "row": 96
+    },
+    {
+     "image": "stock_italy_map_1.jpg",
+     "people": [],
+     "share": 5.7,
+     "row": 97
+    }
+   ],
+   "text": "LO SPAZIO DEI TALENTI • RAI 2 • 2026"
+  },
+  {
+   "row": 98,
+   "rows": [
+    98,
+    98
+   ],
+   "start": 484.1,
+   "end": 488.21,
+   "layout": "name_card",
+   "image": "libero_bracconeri_2026a.jpg",
+   "people": [
+    "Fabrizio Bracconeri"
+   ],
+   "solo": true,
+   "crop": [
+    0.2,
+    0,
+    0.8,
+    1
+   ],
+   "text": "FABRIZIO BRACCONERI\nOGGI • 62 ANNI",
+   "name": "FABRIZIO BRACCONERI",
+   "role": "OGGI • 62 ANNI"
+  },
+  {
+   "row": 99,
+   "rows": [
+    99,
+    99
+   ],
+   "start": 488.21,
+   "end": 494.24,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "sussidiario_bracconeri_2023.jpg",
+     "people": [
+      "Fabrizio Bracconeri"
+     ],
+     "share": 4.8,
+     "row": 99
+    }
+   ]
+  },
+  {
+   "row": 100,
+   "rows": [
+    100,
+    101
+   ],
+   "start": 494.24,
+   "end": 500.3,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "tg24_05.jpg",
+     "people": [
+      "Renato Cestiè"
+     ],
+     "share": 3.3,
+     "row": 100
+    },
+    {
+     "image": "stock_handkerchief_1.jpg",
+     "people": [],
+     "share": 3.3,
+     "row": 101
+    }
+   ]
+  },
+  {
+   "row": 102,
+   "rows": [
+    102,
+    102
+   ],
+   "start": 500.3,
+   "end": 505.03,
+   "layout": "name_card",
+   "image": "tg24_04.jpg",
+   "people": [
+    "Renato Cestiè"
+   ],
+   "solo": true,
+   "text": "RENATO CESTIÈ\nMassimo Conti",
+   "name": "RENATO CESTIÈ",
+   "role": "Massimo Conti"
+  },
+  {
+   "row": 103,
+   "rows": [
+    103,
+    104
+   ],
+   "start": 505.03,
+   "end": 514.55,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "tg24_06.jpg",
+     "people": [
+      "Renato Cestiè"
+     ],
+     "share": 4.9,
+     "row": 103
+    },
+    {
+     "image": "tg24_05.jpg",
+     "people": [
+      "Renato Cestiè"
+     ],
+     "crop": [
+      0.3,
+      0,
+      1,
+      1
+     ],
+     "share": 4.9,
+     "row": 104
+    }
+   ]
+  },
+  {
+   "row": 105,
+   "rows": [
+    105,
+    108
+   ],
+   "start": 514.55,
+   "end": 537.29,
+   "layout": "caption",
+   "style": "band",
+   "shots": [
+    {
+     "image": "tg24_05.jpg",
+     "people": [
+      "Renato Cestiè"
+     ],
+     "crop": [
+      0.1,
+      0,
+      0.9,
+      1
+     ],
+     "share": 5.6,
+     "row": 105
+    },
+    {
+     "image": "stock_posters_wall_0.jpg",
+     "people": [],
+     "share": 5.6,
+     "row": 106
+    },
+    {
+     "image": "tg24_07.jpg",
+     "people": [
+      "Renato Cestiè"
+     ],
+     "share": 5.6,
+     "row": 107
+    },
+    {
+     "image": "stock_cinema_audience_2.jpg",
+     "people": [],
+     "share": 5.6,
+     "row": 108
+    }
+   ],
+   "note": "Thiếu poster L'ultima neve di primavera: dùng ảnh Cestiè nhỏ + tường poster.",
+   "text": "L'ULTIMA NEVE DI PRIMAVERA • 1973"
+  },
+  {
+   "row": 109,
+   "rows": [
+    109,
+    109
+   ],
+   "start": 537.29,
+   "end": 542.51,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "stock_handkerchief_2.jpg",
+     "people": [],
+     "share": 4.9,
+     "row": 109
+    }
+   ]
+  },
+  {
+   "row": 110,
+   "rows": [
+    110,
+    113
+   ],
+   "start": 542.51,
+   "end": 562.11,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "tg24_07.jpg",
+     "people": [
+      "Renato Cestiè"
+     ],
+     "crop": [
+      0,
+      0,
+      0.8,
+      1
+     ],
+     "share": 5.0,
+     "row": 110
+    },
+    {
+     "image": "tg24_06.jpg",
+     "people": [
+      "Renato Cestiè"
+     ],
+     "crop": [
+      0.1,
+      0,
+      0.9,
+      1
+     ],
+     "share": 5.0,
+     "row": 111
+    },
+    {
+     "image": "stock_gym_weights_0.jpg",
+     "people": [],
+     "share": 5.0,
+     "row": 112
+    },
+    {
+     "image": "stock_gym_weights_1.jpg",
+     "people": [],
+     "share": 5.0,
+     "row": 113
+    }
+   ]
+  },
+  {
+   "row": 114,
+   "rows": [
+    114,
+    116
+   ],
+   "start": 562.11,
+   "end": 574.47,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "tg24_04.jpg",
+     "people": [
+      "Renato Cestiè"
+     ],
+     "crop": [
+      0,
+      0,
+      1,
+      0.7
+     ],
+     "share": 4.2,
+     "row": 114
+    },
+    {
+     "image": "stock_man_window_0.jpg",
+     "people": [],
+     "share": 4.2,
+     "row": 115
+    },
+    {
+     "image": "stock_gym_weights_3.jpg",
+     "people": [],
+     "share": 4.2,
+     "row": 116
+    }
+   ]
+  },
+  {
+   "row": 117,
+   "rows": [
+    117,
+    117
+   ],
+   "start": 574.47,
+   "end": 579.73,
+   "layout": "name_card",
+   "image": "tg24_07.jpg",
+   "people": [
+    "Renato Cestiè"
+   ],
+   "solo": true,
+   "note": "CHƯA có ảnh Cestiè gần đây: tạm ảnh cũ, cần chủ kênh gửi ảnh mới",
+   "text": "RENATO CESTIÈ\nOGGI • 63 ANNI",
+   "name": "RENATO CESTIÈ",
+   "role": "OGGI • 63 ANNI"
+  },
+  {
+   "row": 118,
+   "rows": [
+    118,
+    119
+   ],
+   "start": 579.73,
+   "end": 590.8,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "stock_gym_weights_2.jpg",
+     "people": [],
+     "share": 5.3,
+     "row": 118
+    },
+    {
+     "image": "stock_gym_weights_0.jpg",
+     "people": [],
+     "share": 5.3,
+     "row": 119
+    }
+   ]
+  },
+  {
+   "row": 120,
+   "rows": [
+    120,
+    121
+   ],
+   "start": 590.8,
+   "end": 596.95,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "tg24_01.jpg",
+     "people": [
+      "Fabio Ferrari"
+     ],
+     "crop": [
+      0,
+      0.1,
+      1,
+      0.8
+     ],
+     "share": 3.4,
+     "row": 120
+    },
+    {
+     "image": "tg24_lead.jpg",
+     "people": [
+      "Fabio Ferrari",
+      "Fabrizio Bracconeri",
+      "Nicoletta Elmi",
+      "Sharon Gusberti"
+     ],
+     "crop": [
+      0.1,
+      0,
+      0.9,
+      1
+     ],
+     "share": 3.4,
+     "row": 121
+    }
+   ]
+  },
+  {
+   "row": 122,
+   "rows": [
+    122,
+    122
+   ],
+   "start": 596.95,
+   "end": 602.74,
+   "layout": "name_card",
+   "image": "tg24_01.jpg",
+   "people": [
+    "Fabio Ferrari"
+   ],
+   "solo": true,
+   "text": "FABIO FERRARI\nChicco",
+   "name": "FABIO FERRARI",
+   "role": "Chicco"
+  },
+  {
+   "row": 123,
+   "rows": [
+    123,
+    124
+   ],
+   "start": 602.74,
+   "end": 612.95,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "pferrari_agi.jpg",
+     "people": [],
+     "others": [
+      "Paolo Ferrari"
+     ],
+     "share": 5.1,
+     "row": 123
+    },
+    {
+     "image": "pferrari_sorrisi.jpg",
+     "people": [],
+     "others": [
+      "Paolo Ferrari"
+     ],
+     "share": 5.1,
+     "row": 124
+    }
+   ]
+  },
+  {
+   "row": 125,
+   "rows": [
+    125,
+    126
+   ],
+   "start": 612.95,
+   "end": 622.68,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "pferrari_velvet2.jpg",
+     "people": [],
+     "others": [
+      "Paolo Ferrari"
+     ],
+     "share": 4.8,
+     "row": 125
+    },
+    {
+     "image": "stock_theatre_empty_3.jpg",
+     "people": [],
+     "share": 4.8,
+     "row": 126
+    }
+   ]
+  },
+  {
+   "row": 127,
+   "rows": [
+    127,
+    127
+   ],
+   "start": 622.68,
+   "end": 628.4,
+   "layout": "counter",
+   "target": 8000000,
+   "label": "7–8 MILIONI DI SPETTATORI",
+   "text": "7–8 MILIONI DI SPETTATORI"
+  },
+  {
+   "row": 128,
+   "rows": [
+    128,
+    128
+   ],
+   "start": 628.4,
+   "end": 633.73,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "stock_family_tv_0.jpg",
+     "people": [],
+     "share": 5.9,
+     "row": 128
+    }
+   ]
+  },
+  {
+   "row": 129,
+   "rows": [
+    129,
+    130
+   ],
+   "start": 633.73,
+   "end": 644.03,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "tg24_02.jpg",
+     "people": [
+      "Fabio Ferrari"
+     ],
+     "share": 5.0,
+     "row": 129
+    },
+    {
+     "image": "tg24_03.jpg",
+     "people": [
+      "Fabio Ferrari"
+     ],
+     "share": 5.0,
+     "row": 130
+    }
+   ]
+  },
+  {
+   "row": 131,
+   "rows": [
+    131,
+    133
+   ],
+   "start": 644.03,
+   "end": 660.3,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "stock_theatre_closed_1.jpg",
+     "people": [],
+     "share": 5.4,
+     "row": 131
+    },
+    {
+     "image": "stock_bar_counter_1.jpg",
+     "people": [],
+     "share": 5.4,
+     "row": 132
+    },
+    {
+     "image": "stock_bar_night_0.jpg",
+     "people": [],
+     "share": 5.4,
+     "row": 133
+    }
+   ]
+  },
+  {
+   "row": 134,
+   "rows": [
+    134,
+    136
+   ],
+   "start": 660.3,
+   "end": 677.62,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "stock_tropical_1.jpg",
+     "people": [],
+     "share": 5.8,
+     "row": 134
+    },
+    {
+     "image": "sussidiario_ferrari_2025.jpg",
+     "people": [
+      "Fabio Ferrari"
+     ],
+     "share": 5.8,
+     "row": 135
+    },
+    {
+     "image": "stock_train_ticket_1.jpg",
+     "people": [],
+     "share": 5.8,
+     "row": 136
+    }
+   ]
+  },
+  {
+   "row": 137,
+   "rows": [
+    137,
+    137
+   ],
+   "start": 677.62,
+   "end": 683.0,
+   "layout": "name_card",
+   "image": "tg24_02.jpg",
+   "people": [
+    "Fabio Ferrari"
+   ],
+   "solo": true,
+   "crop": [
+    0.2,
+    0,
+    0.8,
+    1
+   ],
+   "text": "FABIO FERRARI\nOGGI • 67 ANNI",
+   "name": "FABIO FERRARI",
+   "role": "OGGI • 67 ANNI"
+  },
+  {
+   "row": 138,
+   "rows": [
+    138,
+    141
+   ],
+   "start": 683.0,
+   "end": 703.19,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "sussidiario_ferrari_2025.jpg",
+     "people": [
+      "Fabio Ferrari"
+     ],
+     "crop": [
+      0.15,
+      0,
+      0.85,
+      1
+     ],
+     "share": 5.1,
+     "row": 138
+    },
+    {
+     "image": "sussidiario_ferrari_2026.jpg",
+     "people": [
+      "Fabio Ferrari"
+     ],
+     "share": 5.1,
+     "row": 139
+    },
+    {
+     "image": "stock_assisi_3.jpg",
+     "people": [],
+     "share": 5.1,
+     "row": 140
+    },
+    {
+     "image": "tg24_03.jpg",
+     "people": [
+      "Fabio Ferrari"
+     ],
+     "crop": [
+      0,
+      0.05,
+      1,
+      0.7
+     ],
+     "share": 5.1,
+     "row": 141
+    }
+   ]
+  },
+  {
+   "row": 142,
+   "rows": [
+    142,
+    144
+   ],
+   "start": 703.19,
+   "end": 720.5,
+   "layout": "caption",
+   "style": "question",
+   "shots": [
+    {
+     "image": "sussidiario_ferrari_2026.jpg",
+     "people": [
+      "Fabio Ferrari"
+     ],
+     "crop": [
+      0.2,
+      0,
+      1,
+      1
+     ],
+     "share": 5.7,
+     "row": 142
+    },
+    {
+     "image": "stock_bar_warm_1.jpg",
+     "people": [],
+     "share": 5.7,
+     "row": 143
+    },
+    {
+     "image": "tg24_lead.jpg",
+     "people": [
+      "Fabio Ferrari",
+      "Fabrizio Bracconeri",
+      "Nicoletta Elmi",
+      "Sharon Gusberti"
+     ],
+     "share": 5.7,
+     "row": 144
+    }
+   ],
+   "text": "È UNA CADUTA?"
+  },
+  {
+   "row": 145,
+   "rows": [
+    145,
+    149
+   ],
+   "start": 720.5,
+   "end": 738.61,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "tg24_12.jpg",
+     "people": [
+      "Sharon Gusberti"
+     ],
+     "share": 3.7,
+     "row": 145
+    },
+    {
+     "image": "libero_elmi.jpg",
+     "people": [
+      "Nicoletta Elmi"
+     ],
+     "crop": [
+      0.5,
+      0,
+      1,
+      1
+     ],
+     "logo": true,
+     "share": 3.7,
+     "row": 146
+    },
+    {
+     "image": "tg24_04.jpg",
+     "people": [
+      "Renato Cestiè"
+     ],
+     "share": 3.7,
+     "row": 147
+    },
+    {
+     "image": "libero_bracconeri_2026a.jpg",
+     "people": [
+      "Fabrizio Bracconeri"
+     ],
+     "share": 3.7,
+     "row": 148
+    },
+    {
+     "image": "tg24_02.jpg",
+     "people": [
+      "Fabio Ferrari"
+     ],
+     "share": 3.7,
+     "row": 149
+    }
+   ]
+  },
+  {
+   "row": 150,
+   "rows": [
+    150,
+    150
+   ],
+   "start": 738.61,
+   "end": 744.08,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "stock_school_bell_1.jpg",
+     "people": [],
+     "share": 5.4,
+     "row": 150
+    }
+   ]
+  },
+  {
+   "row": 151,
+   "rows": [
+    151,
+    152
+   ],
+   "start": 744.08,
+   "end": 754.34,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "libero_moccia_2026.jpg",
+     "people": [
+      "Federico Moccia"
+     ],
+     "crop": [
+      0.3,
+      0,
+      0.75,
+      1
+     ],
+     "share": 5.2,
+     "row": 151
+    },
+    {
+     "image": "risi_rollingstone.jpg",
+     "people": [],
+     "others": [
+      "Claudio Risi"
+     ],
+     "share": 5.2,
+     "row": 152
+    }
+   ]
+  },
+  {
+   "row": 153,
+   "rows": [
+    153,
+    156
+   ],
+   "start": 754.34,
+   "end": 775.39,
+   "layout": "caption",
+   "style": "band",
+   "shots": [
+    {
+     "image": "libero_moccia_2026.jpg",
+     "people": [
+      "Federico Moccia"
+     ],
+     "crop": [
+      0.25,
+      0,
+      0.8,
+      1
+     ],
+     "share": 5.0,
+     "row": 153
+    },
+    {
+     "image": "stock_magnifier_3.jpg",
+     "people": [],
+     "share": 5.0,
+     "row": 154
+    },
+    {
+     "image": "stock_ponte_milvio_0.jpg",
+     "people": [],
+     "share": 5.0,
+     "row": 155
+    },
+    {
+     "image": "stock_love_locks_0.jpg",
+     "people": [],
+     "share": 5.0,
+     "row": 156
+    }
+   ],
+   "text": "TRE METRI SOPRA IL CIELO"
+  },
+  {
+   "row": 157,
+   "rows": [
+    157,
+    158
+   ],
+   "start": 775.39,
+   "end": 783.4,
+   "layout": "shots",
+   "shots": [
+    {
+     "image": "dilei_cast.jpg",
+     "people": [
+      "Sharon Gusberti",
+      "Fabio Ferrari",
+      "Fabrizio Bracconeri",
+      "Nicoletta Elmi"
+     ],
+     "share": 4.3,
+     "row": 157
+    },
+    {
+     "image": "stock_empty_class_light_2.jpg",
+     "people": [],
+     "share": 4.3,
+     "row": 158
+    }
+   ]
+  },
+  {
+   "row": 159,
+   "rows": [
+    159,
+    162
+   ],
+   "start": 783.4,
+   "end": 803.52,
+   "layout": "caption",
+   "style": "band",
+   "shots": [
+    {
+     "image": "libero_moccia_2026.jpg",
+     "people": [
+      "Federico Moccia"
+     ],
+     "crop": [
+      0.3,
+      0,
+      0.75,
+      1
+     ],
+     "share": 5.0,
+     "row": 159
+    },
+    {
+     "image": "stock_stage_lights_3.jpg",
+     "people": [],
+     "share": 5.0,
+     "row": 160
+    },
+    {
+     "image": "stock_theatre_empty_3.jpg",
+     "people": [],
+     "share": 5.0,
+     "row": 161
+    },
+    {
+     "image": "stock_question_blackboard_0.jpg",
+     "people": [],
+     "share": 5.0,
+     "row": 162
+    }
+   ],
+   "text": "RITORNO? NESSUNA CONFERMA"
+  },
+  {
+   "row": 163,
+   "rows": [
+    163,
+    166
+   ],
+   "start": 803.52,
+   "end": 813.76,
+   "layout": "grid",
+   "title": "CHICCO? SACCHI? BENEDETTA? SHARON?",
+   "tiles": [
+    {
+     "image": "tg24_01.jpg",
+     "people": [
+      "Fabio Ferrari"
+     ]
+    },
+    {
+     "image": "tg24_08.jpg",
+     "people": [
+      "Fabrizio Bracconeri"
+     ]
+    },
+    {
+     "image": "tg24_20.jpg",
+     "people": [
+      "Nicoletta Elmi"
+     ]
+    },
+    {
+     "image": "tg24_12.jpg",
+     "people": [
+      "Sharon Gusberti"
+     ]
+    }
+   ],
+   "text": "CHICCO? SACCHI? BENEDETTA? SHARON?"
+  },
+  {
+   "row": 167,
+   "rows": [
+    167,
+    169
+   ],
+   "start": 813.76,
+   "end": 833.76,
+   "layout": "end_screen",
+   "image": "tg24_lead.jpg",
+   "title": "Dopo i Titoli di Coda",
+   "text": "ISCRIVITI • DOPO I TITOLI DI CODA"
+  }
+ ]
+}
