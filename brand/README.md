@@ -1,4 +1,4 @@
-# Nhận diện kênh «Dopo i Titoli di Coda»
+# Nhận diện KÊNH Ý «Dopo i Titoli di Coda»
 
 Bộ nhận diện từ tập 1 của chủ kênh, cộng các sửa đổi đã duyệt ngày 07/12/2026. Số liệu máy đọc nằm ở `brand.json`;
 file này là bản giải thích cho người. Hai file phải luôn khớp nhau.

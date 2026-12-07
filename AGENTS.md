@@ -1,4 +1,4 @@
-# AGENTS.md: luật làm video kênh «Dopo i Titoli di Coda»
+# AGENTS.md: luật làm video KÊNH Ý «Dopo i Titoli di Coda»
 
 Đọc file này trước khi đụng vào bất kỳ tập nào. Mọi luật ở đây đã được chủ kênh duyệt; không tự ý đổi.
 Kênh YouTube tiếng Ý: diễn viên các phim truyền hình Ý cũ giờ ra sao. Giọng đọc ElevenLabs, ảnh thật, dựng bằng Python.
