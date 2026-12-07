@@ -1,0 +1,2996 @@
+{
+ "source_file": "sheet.xlsx",
+ "cast": [
+  {
+   "name": "Fabio Ferrari",
+   "role": "Chicco",
+   "life": "14/10/1959 –",
+   "alive": true,
+   "status": "Còn sống (67)",
+   "notes": "Đừng nhầm với người khác tên Fabio Ferrari (cầu thủ, doanh nhân). ⚠️ Bỏ mọi nội dung chính trị trên Instagram của ông."
+  },
+  {
+   "name": "Fabrizio Bracconeri",
+   "role": "Bruno Sacchi",
+   "life": "26/6/1964 –",
+   "alive": true,
+   "status": "Còn sống (62)",
+   "notes": "⚠️ NHẠY CẢM: KHÔNG ảnh con trai, KHÔNG ảnh gia đình."
+  },
+  {
+   "name": "Renato Cestiè",
+   "role": "Massimo Conti",
+   "life": "11/1/1963 –",
+   "alive": true,
+   "status": "Còn sống (63)",
+   "notes": "Không dùng cảnh đứa trẻ hấp hối trong các phim thập niên 70."
+  },
+  {
+   "name": "Nicoletta Elmi",
+   "role": "Benedetta Valentini",
+   "life": "13/2/1964 –",
+   "alive": true,
+   "status": "Còn sống (62)",
+   "notes": "Ảnh mới rất ít. Còn sống: KHÔNG chuyển ảnh sang đen trắng. KHÔNG ảnh gia đình."
+  },
+  {
+   "name": "Sharon Gusberti",
+   "role": "Sharon Zampetti",
+   "life": "6/8/1964 –",
+   "alive": true,
+   "status": "Còn sống",
+   "notes": "⚠️ Sống kín: chỉ dùng ảnh thời phim. KHÔNG ảnh chồng/con."
+  },
+  {
+   "name": "Giacomo Rosselli",
+   "role": "Daniele Rutelli",
+   "life": "—",
+   "alive": true,
+   "status": "Còn sống",
+   "notes": "—"
+  },
+  {
+   "name": "Francesca Ventura",
+   "role": "Tisini",
+   "life": "—",
+   "alive": true,
+   "status": "Còn sống",
+   "notes": "Trùng tên với nhiều người khác: chỉ lấy ảnh có chú thích phim."
+  },
+  {
+   "name": "Stefania Dadda",
+   "role": "Elias",
+   "life": "—",
+   "alive": true,
+   "status": "Còn sống",
+   "notes": "—"
+  },
+  {
+   "name": "Claudia Vegliante",
+   "role": "Rossella Schnell",
+   "life": "—",
+   "alive": true,
+   "status": "Còn sống",
+   "notes": "—"
+  },
+  {
+   "name": "Antonio Allocca",
+   "role": "thầy dạy tiếng Ý",
+   "life": "24/6/1937 – 31/12/2013",
+   "alive": false,
+   "status": "✝ 2013 (76t)",
+   "notes": "Ảnh cuối đời lúc khỏe; không ảnh lúc ốm/đám tang."
+  },
+  {
+   "name": "Guido Nicheli",
+   "role": "commendator Zampetti (bố Sharon)",
+   "life": "24/7/1934 – 28/10/2007",
+   "alive": false,
+   "status": "✝ 2007 (73t)",
+   "notes": "Không ảnh lúc ốm/đám tang."
+  },
+  {
+   "name": "Federico Moccia",
+   "role": "đồng sáng tạo phim (không đóng)",
+   "life": "1963 –",
+   "alive": true,
+   "status": "Còn sống",
+   "notes": "KHÔNG dùng cảnh phim Tre metri sopra il cielo."
+  }
+ ],
+ "rows": [
+  {
+   "row": 1,
+   "scene": 1,
+   "scene_first": true,
+   "it": "Gennaio 1987. Su Italia 1 suona la campanella del",
+   "vi": "Tháng 1/1987. Trên kênh Italia 1, chuông trường trung học Leopardi ở Roma vang lên, và suốt ba năm, hàng triệu thanh niên Ý như được ngồi giữa những dãy bàn ấy.",
+   "need": "Ảnh cả lớp 3ª C trong phim",
+   "screen_text": "GENNAIO 1987 • ITALIA 1",
+   "kind": "CŨ + STOCK",
+   "hold": 4.5,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=I+ragazzi+della+terza+C+cast+foto+di+classe"
+   ],
+   "notes": "⚠️ 3 GIÂY ĐẦU phải có mặt người: mở bằng ảnh cả lớp.",
+   "downloaded": ""
+  },
+  {
+   "row": 2,
+   "scene": 1,
+   "scene_first": false,
+   "it": "liceo Leopardi di Roma, e per tre anni milioni",
+   "vi": "Tháng 1/1987. Trên kênh Italia 1, chuông trường trung học Leopardi ở Roma vang lên, và suốt ba năm, hàng triệu thanh niên Ý như được ngồi giữa những dãy bàn ấy.",
+   "need": "STOCK lớp học thập niên 80, bàn gỗ",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 4.5,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=aula+scuola+anni+80+banchi"
+   ],
+   "notes": "⚠️ 3 GIÂY ĐẦU phải có mặt người: mở bằng ảnh cả lớp.",
+   "downloaded": ""
+  },
+  {
+   "row": 3,
+   "scene": 1,
+   "scene_first": false,
+   "it": "di ragazzi italiani si siedono, idealmente, tra quei banchi.",
+   "vi": "Tháng 1/1987. Trên kênh Italia 1, chuông trường trung học Leopardi ở Roma vang lên, và suốt ba năm, hàng triệu thanh niên Ý như được ngồi giữa những dãy bàn ấy.",
+   "need": "STOCK chuông trường cổ",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 4.5,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=campanella+scuola+vintage"
+   ],
+   "notes": "⚠️ 3 GIÂY ĐẦU phải có mặt người: mở bằng ảnh cả lớp.",
+   "downloaded": ""
+  },
+  {
+   "row": 4,
+   "scene": 4,
+   "scene_first": true,
+   "it": "Il volto più popolare della classe è Chicco. Chi lo interpretava, Fabio Ferrari,",
+   "vi": "Gương mặt nổi tiếng nhất lớp là Chicco. Người đóng vai này, Fabio Ferrari, kể rằng chỉ trong vòng một tháng anh đã trở nên cực kỳ nổi tiếng.",
+   "need": "Chicco (Fabio Ferrari) trong phim",
+   "screen_text": "",
+   "kind": "CŨ",
+   "hold": 5.5,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabio+Ferrari+Chicco+I+ragazzi+della+terza+C"
+   ],
+   "notes": "Zoom in chậm.",
+   "downloaded": ""
+  },
+  {
+   "row": 5,
+   "scene": 4,
+   "scene_first": false,
+   "it": "ha raccontato che nel giro di un mese era diventato popolarissimo.",
+   "vi": "Gương mặt nổi tiếng nhất lớp là Chicco. Người đóng vai này, Fabio Ferrari, kể rằng chỉ trong vòng một tháng anh đã trở nên cực kỳ nổi tiếng.",
+   "need": "Chicco cận mặt thời phim",
+   "screen_text": "",
+   "kind": "CŨ",
+   "hold": 5.5,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabio+Ferrari+Chicco+anni+80+I+ragazzi+della+terza+C"
+   ],
+   "notes": "Zoom in chậm.",
+   "downloaded": ""
+  },
+  {
+   "row": 6,
+   "scene": 6,
+   "scene_first": true,
+   "it": "Più di trent'anni dopo, durante il Covid, lo stesso Fabio Ferrari lavora",
+   "vi": "Hơn ba mươi năm sau, trong mùa Covid, cũng chính Fabio Ferrari làm việc khoảng một năm sau quầy của một quán bar. Làm pha chế.",
+   "need": "STOCK quầy bar, người pha chế (không thấy mặt)",
+   "screen_text": "",
+   "kind": "STOCK + MỚI",
+   "hold": 5.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=barman+bancone+bar+cocktail"
+   ],
+   "notes": "Ngừng 1 nhịp trước «Come barman».",
+   "downloaded": ""
+  },
+  {
+   "row": 7,
+   "scene": 6,
+   "scene_first": false,
+   "it": "per circa un anno dietro il bancone di un bar. Come barman.",
+   "vi": "Hơn ba mươi năm sau, trong mùa Covid, cũng chính Fabio Ferrari làm việc khoảng một năm sau quầy của một quán bar. Làm pha chế.",
+   "need": "Fabio Ferrari ảnh gần đây",
+   "screen_text": "",
+   "kind": "STOCK + MỚI",
+   "hold": 5.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabio+Ferrari+attore+2025"
+   ],
+   "notes": "Ngừng 1 nhịp trước «Come barman».",
+   "downloaded": ""
+  },
+  {
+   "row": 8,
+   "scene": 8,
+   "scene_first": true,
+   "it": "Che cosa è successo, dopo l'ultima campanella, ai ragazzi della Terza C?",
+   "vi": "Chuyện gì đã xảy ra với các bạn lớp 3ª C sau tiếng chuông cuối cùng? Ai còn đứng trước máy quay, ai đã đổi đời, và ai tiếc thay không còn nữa?",
+   "need": "Ảnh nhóm diễn viên khác (mùa 2 hoặc 3)",
+   "screen_text": "CHE FINE HANNO FATTO?",
+   "kind": "CŨ + STOCK",
+   "hold": 5.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=I+ragazzi+della+terza+C+attori+foto"
+   ],
+   "notes": "Dấu ? màu vàng.",
+   "downloaded": ""
+  },
+  {
+   "row": 9,
+   "scene": 8,
+   "scene_first": false,
+   "it": "Chi è rimasto davanti alla telecamera, chi ha cambiato vita, e chi purtroppo non c'è più?",
+   "vi": "Chuyện gì đã xảy ra với các bạn lớp 3ª C sau tiếng chuông cuối cùng? Ai còn đứng trước máy quay, ai đã đổi đời, và ai tiếc thay không còn nữa?",
+   "need": "STOCK hành lang trường vắng",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 5.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=corridoio+scuola+vuoto"
+   ],
+   "notes": "Dấu ? màu vàng.",
+   "downloaded": ""
+  },
+  {
+   "row": 10,
+   "scene": 10,
+   "scene_first": true,
+   "it": "Io sono andato a cercarli, uno per uno.",
+   "vi": "Tôi đã đi tìm họ, từng người một. Và nếu những năm 80 các bạn cũng đang học trung học, hãy viết cho tôi trong phần bình luận: hồi đó bạn giống ai nhất trong lớp?",
+   "need": "Chicco (Fabio Ferrari)",
+   "screen_text": "A CHI ASSOMIGLIAVATE?",
+   "kind": "GHÉP CŨ",
+   "hold": 2.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabio+Ferrari+Chicco+I+ragazzi+della+terza+C"
+   ],
+   "notes": "Ghép 4 ô vuông, mỗi ô hiện lần lượt ~1,5 giây rồi giữ cả 4.",
+   "downloaded": ""
+  },
+  {
+   "row": 11,
+   "scene": 10,
+   "scene_first": false,
+   "it": "E se negli anni Ottanta anche",
+   "vi": "Tôi đã đi tìm họ, từng người một. Và nếu những năm 80 các bạn cũng đang học trung học, hãy viết cho tôi trong phần bình luận: hồi đó bạn giống ai nhất trong lớp?",
+   "need": "Bruno Sacchi (Fabrizio Bracconeri)",
+   "screen_text": "",
+   "kind": "GHÉP CŨ",
+   "hold": 2.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabrizio+Bracconeri+Bruno+Sacchi+I+ragazzi+della+terza+C"
+   ],
+   "notes": "Ghép 4 ô vuông, mỗi ô hiện lần lượt ~1,5 giây rồi giữ cả 4.",
+   "downloaded": ""
+  },
+  {
+   "row": 12,
+   "scene": 10,
+   "scene_first": false,
+   "it": "voi eravate al liceo, scrivetemi nei commenti:",
+   "vi": "Tôi đã đi tìm họ, từng người một. Và nếu những năm 80 các bạn cũng đang học trung học, hãy viết cho tôi trong phần bình luận: hồi đó bạn giống ai nhất trong lớp?",
+   "need": "Benedetta (Nicoletta Elmi)",
+   "screen_text": "",
+   "kind": "GHÉP CŨ",
+   "hold": 2.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Nicoletta+Elmi+Benedetta+I+ragazzi+della+terza+C"
+   ],
+   "notes": "Ghép 4 ô vuông, mỗi ô hiện lần lượt ~1,5 giây rồi giữ cả 4.",
+   "downloaded": ""
+  },
+  {
+   "row": 13,
+   "scene": 10,
+   "scene_first": false,
+   "it": "a chi assomigliavate di più, in quella classe?",
+   "vi": "Tôi đã đi tìm họ, từng người một. Và nếu những năm 80 các bạn cũng đang học trung học, hãy viết cho tôi trong phần bình luận: hồi đó bạn giống ai nhất trong lớp?",
+   "need": "Sharon (Sharon Gusberti)",
+   "screen_text": "",
+   "kind": "GHÉP CŨ",
+   "hold": 2.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Sharon+Gusberti+Sharon+Zampetti+I+ragazzi+della+terza+C"
+   ],
+   "notes": "Ghép 4 ô vuông, mỗi ô hiện lần lượt ~1,5 giây rồi giữ cả 4.",
+   "downloaded": ""
+  },
+  {
+   "row": 14,
+   "scene": 14,
+   "scene_first": true,
+   "it": "Per chi non la ricorda bene: la serie era nata da un'idea",
+   "vi": "Cho ai không nhớ rõ: bộ phim ra đời từ ý tưởng của đạo diễn Claudio Risi và một biên kịch trẻ mà tôi sẽ kể ở cuối video. Ba mùa, ba mươi ba tập, từ 1987 đến 1989.",
+   "need": "Đạo diễn Claudio Risi",
+   "screen_text": "3 STAGIONI • 33 PUNTATE • 1987–1989",
+   "kind": "CŨ",
+   "hold": 5.3,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Claudio+Risi+regista"
+   ],
+   "notes": "Không dùng logo Italia 1 / Mediaset.",
+   "downloaded": ""
+  },
+  {
+   "row": 15,
+   "scene": 14,
+   "scene_first": false,
+   "it": "del regista Claudio Risi e di un giovane sceneggiatore di cui",
+   "vi": "Cho ai không nhớ rõ: bộ phim ra đời từ ý tưởng của đạo diễn Claudio Risi và một biên kịch trẻ mà tôi sẽ kể ở cuối video. Ba mùa, ba mươi ba tập, từ 1987 đến 1989.",
+   "need": "Cảnh trong lớp học của phim",
+   "screen_text": "",
+   "kind": "CŨ",
+   "hold": 5.3,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=I+ragazzi+della+terza+C+scena+classe"
+   ],
+   "notes": "Không dùng logo Italia 1 / Mediaset.",
+   "downloaded": ""
+  },
+  {
+   "row": 16,
+   "scene": 14,
+   "scene_first": false,
+   "it": "vi parlerò alla fine. Tre stagioni, trentatré puntate, dal 1987 al 1989.",
+   "vi": "Cho ai không nhớ rõ: bộ phim ra đời từ ý tưởng của đạo diễn Claudio Risi và một biên kịch trẻ mà tôi sẽ kể ở cuối video. Ba mùa, ba mươi ba tập, từ 1987 đến 1989.",
+   "need": "Ảnh quảng bá phim",
+   "screen_text": "",
+   "kind": "CŨ",
+   "hold": 5.3,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=I+ragazzi+della+terza+C+foto+promozionale"
+   ],
+   "notes": "Không dùng logo Italia 1 / Mediaset.",
+   "downloaded": ""
+  },
+  {
+   "row": 17,
+   "scene": 17,
+   "scene_first": true,
+   "it": "La storia era semplicissima: una classe di un liceo romano,",
+   "vi": "Câu chuyện rất đơn giản: một lớp học ở một trường trung học Roma, trên đường tới kỳ thi tốt nghiệp. Kiểm tra miệng, yêu đương, chép bài, những ông bố bà mẹ khó chiều. Chẳng có gì đặc biệt, vậy mà đó chính là cuộc sống của chúng ta hồi ấy. Có lẽ vì thế mà phim thành công đến vậy.",
+   "need": "Cảnh kiểm tra miệng trong phim",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 5.1,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=I+ragazzi+della+terza+C+interrogazione+scena"
+   ],
+   "notes": "Không dùng nhạc hiệu gốc của phim.",
+   "downloaded": ""
+  },
+  {
+   "row": 18,
+   "scene": 17,
+   "scene_first": false,
+   "it": "in marcia verso l'esame di maturità. Interrogazioni, amori, compiti copiati, genitori impossibili.",
+   "vi": "Câu chuyện rất đơn giản: một lớp học ở một trường trung học Roma, trên đường tới kỳ thi tốt nghiệp. Kiểm tra miệng, yêu đương, chép bài, những ông bố bà mẹ khó chiều. Chẳng có gì đặc biệt, vậy mà đó chính là cuộc sống của chúng ta hồi ấy. Có lẽ vì thế mà phim thành công đến vậy.",
+   "need": "STOCK đề thi, bút, giấy thi cũ",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 5.1,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=esame+maturit%C3%A0+anni+80"
+   ],
+   "notes": "Không dùng nhạc hiệu gốc của phim.",
+   "downloaded": ""
+  },
+  {
+   "row": 19,
+   "scene": 17,
+   "scene_first": false,
+   "it": "Niente di straordinario, eppure era esattamente la vita che facevamo anche noi.",
+   "vi": "Câu chuyện rất đơn giản: một lớp học ở một trường trung học Roma, trên đường tới kỳ thi tốt nghiệp. Kiểm tra miệng, yêu đương, chép bài, những ông bố bà mẹ khó chiều. Chẳng có gì đặc biệt, vậy mà đó chính là cuộc sống của chúng ta hồi ấy. Có lẽ vì thế mà phim thành công đến vậy.",
+   "need": "STOCK học sinh thập niên 80",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 5.1,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=studenti+liceo+anni+80"
+   ],
+   "notes": "Không dùng nhạc hiệu gốc của phim.",
+   "downloaded": ""
+  },
+  {
+   "row": 20,
+   "scene": 17,
+   "scene_first": false,
+   "it": "Forse è per questo che funzionava così bene.",
+   "vi": "Câu chuyện rất đơn giản: một lớp học ở một trường trung học Roma, trên đường tới kỳ thi tốt nghiệp. Kiểm tra miệng, yêu đương, chép bài, những ông bố bà mẹ khó chiều. Chẳng có gì đặc biệt, vậy mà đó chính là cuộc sống của chúng ta hồi ấy. Có lẽ vì thế mà phim thành công đến vậy.",
+   "need": "Cảnh vui trong lớp",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 5.1,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=I+ragazzi+della+terza+C+scena+divertente"
+   ],
+   "notes": "Không dùng nhạc hiệu gốc của phim.",
+   "downloaded": ""
+  },
+  {
+   "row": 21,
+   "scene": 21,
+   "scene_first": true,
+   "it": "Cominciamo dalla ragazza più elegante del Leopardi.",
+   "vi": "Bắt đầu với cô gái sang trọng nhất trường Leopardi. Sharon Zampetti là con gái của ngài Zampetti, nhà công nghiệp giàu có ở Milano. Kiêu kỳ, tự tin, thanh lịch nhất trường.",
+   "need": "Sharon trong phim",
+   "screen_text": "SHARON GUSBERTI\nSharon Zampetti",
+   "kind": "CŨ",
+   "hold": 6.0,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Sharon+Gusberti+Sharon+Zampetti+I+ragazzi+della+terza+C"
+   ],
+   "notes": "Tên VÀNG to, vai TRẮNG nhỏ góc dưới trái.",
+   "downloaded": ""
+  },
+  {
+   "row": 22,
+   "scene": 21,
+   "scene_first": false,
+   "it": "Sharon Zampetti era la figlia del commendator Zampetti, ricco industriale milanese.",
+   "vi": "Bắt đầu với cô gái sang trọng nhất trường Leopardi. Sharon Zampetti là con gái của ngài Zampetti, nhà công nghiệp giàu có ở Milano. Kiêu kỳ, tự tin, thanh lịch nhất trường.",
+   "need": "Sharon cùng bố (ngài Zampetti) trong phim",
+   "screen_text": "",
+   "kind": "CŨ",
+   "hold": 6.0,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Sharon+Zampetti+Guido+Nicheli+I+ragazzi+della+terza+C"
+   ],
+   "notes": "Tên VÀNG to, vai TRẮNG nhỏ góc dưới trái.",
+   "downloaded": ""
+  },
+  {
+   "row": 23,
+   "scene": 21,
+   "scene_first": false,
+   "it": "Snob, sicura di sé, la più elegante del Leopardi.",
+   "vi": "Bắt đầu với cô gái sang trọng nhất trường Leopardi. Sharon Zampetti là con gái của ngài Zampetti, nhà công nghiệp giàu có ở Milano. Kiêu kỳ, tự tin, thanh lịch nhất trường.",
+   "need": "Sharon cận mặt, thời trang thập niên 80",
+   "screen_text": "",
+   "kind": "CŨ",
+   "hold": 6.0,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Sharon+Gusberti+anni+80+I+ragazzi+della+terza+C"
+   ],
+   "notes": "Tên VÀNG to, vai TRẮNG nhỏ góc dưới trái.",
+   "downloaded": ""
+  },
+  {
+   "row": 24,
+   "scene": 24,
+   "scene_first": true,
+   "it": "A interpretarla c'era una milanese vera: Sharon Gusberti, nata nel 1964,",
+   "vi": "Người đóng vai này là một cô gái Milano thứ thiệt: Sharon Gusberti, sinh năm 1964, trùng tên với nhân vật. Trước phim, cô đã đóng điện ảnh trong Yuppies và Via Montenapoleone, hai bộ phim kể đúng về 'Milano da bere' (Milano hào nhoáng thập niên 80).",
+   "need": "Sharon Gusberti khoảng 1987",
+   "screen_text": "",
+   "kind": "CŨ + POSTER + STOCK",
+   "hold": 4.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Sharon+Gusberti+1987"
+   ],
+   "notes": "Mỗi poster ~4 giây.",
+   "downloaded": ""
+  },
+  {
+   "row": 25,
+   "scene": 24,
+   "scene_first": false,
+   "it": "con lo stesso nome del suo personaggio.",
+   "vi": "Người đóng vai này là một cô gái Milano thứ thiệt: Sharon Gusberti, sinh năm 1964, trùng tên với nhân vật. Trước phim, cô đã đóng điện ảnh trong Yuppies và Via Montenapoleone, hai bộ phim kể đúng về 'Milano da bere' (Milano hào nhoáng thập niên 80).",
+   "need": "Poster Yuppies (1986)",
+   "screen_text": "",
+   "kind": "CŨ + POSTER + STOCK",
+   "hold": 4.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Yuppies+1986+film+locandina"
+   ],
+   "notes": "Mỗi poster ~4 giây.",
+   "downloaded": ""
+  },
+  {
+   "row": 26,
+   "scene": 24,
+   "scene_first": false,
+   "it": "Prima della serie aveva già lavorato al cinema, in Yuppies e in Via Montenapoleone,",
+   "vi": "Người đóng vai này là một cô gái Milano thứ thiệt: Sharon Gusberti, sinh năm 1964, trùng tên với nhân vật. Trước phim, cô đã đóng điện ảnh trong Yuppies và Via Montenapoleone, hai bộ phim kể đúng về 'Milano da bere' (Milano hào nhoáng thập niên 80).",
+   "need": "Poster Via Montenapoleone (1987)",
+   "screen_text": "",
+   "kind": "CŨ + POSTER + STOCK",
+   "hold": 4.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Via+Montenapoleone+film+1987+locandina"
+   ],
+   "notes": "Mỗi poster ~4 giây.",
+   "downloaded": ""
+  },
+  {
+   "row": 27,
+   "scene": 24,
+   "scene_first": false,
+   "it": "due film che raccontavano proprio la Milano da bere.",
+   "vi": "Người đóng vai này là một cô gái Milano thứ thiệt: Sharon Gusberti, sinh năm 1964, trùng tên với nhân vật. Trước phim, cô đã đóng điện ảnh trong Yuppies và Via Montenapoleone, hai bộ phim kể đúng về 'Milano da bere' (Milano hào nhoáng thập niên 80).",
+   "need": "STOCK Milano thập niên 80",
+   "screen_text": "",
+   "kind": "CŨ + POSTER + STOCK",
+   "hold": 4.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Milano+anni+80+Galleria+Vittorio+Emanuele"
+   ],
+   "notes": "Mỗi poster ~4 giây.",
+   "downloaded": ""
+  },
+  {
+   "row": 28,
+   "scene": 28,
+   "scene_first": true,
+   "it": "Poi, dopo la terza stagione, una scelta netta: Sharon lascia la recitazione.",
+   "vi": "Rồi sau mùa thứ ba, một lựa chọn dứt khoát: Sharon bỏ nghề diễn. Cô lấy một quý tộc Milano và chọn cuộc sống riêng tư, tránh xa máy quay. Từ đó, theo những gì tôi tìm được, cô không quay lại sân khấu nữa. Và thật lòng, tôi thấy một lựa chọn dứt khoát như vậy có gì đó hiếm có.",
+   "need": "Sharon trong phim, ảnh khác",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 4.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Sharon+Gusberti+I+ragazzi+della+terza+C+scena"
+   ],
+   "notes": "⚠️ KHÔNG ảnh chồng/con, KHÔNG ảnh đời tư gần đây (cô sống kín, không có ảnh công khai mới). ⚠️ Nghe lại ~2:36: có thể có «grazie» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 29,
+   "scene": 28,
+   "scene_first": false,
+   "it": "Sposa un nobile milanese e sceglie una vita privata,",
+   "vi": "Rồi sau mùa thứ ba, một lựa chọn dứt khoát: Sharon bỏ nghề diễn. Cô lấy một quý tộc Milano và chọn cuộc sống riêng tư, tránh xa máy quay. Từ đó, theo những gì tôi tìm được, cô không quay lại sân khấu nữa. Và thật lòng, tôi thấy một lựa chọn dứt khoát như vậy có gì đó hiếm có.",
+   "need": "STOCK dinh thự cổ ở Milano",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 4.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Milano+palazzo+nobiliare"
+   ],
+   "notes": "⚠️ KHÔNG ảnh chồng/con, KHÔNG ảnh đời tư gần đây (cô sống kín, không có ảnh công khai mới). ⚠️ Nghe lại ~2:36: có thể có «grazie» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 30,
+   "scene": 28,
+   "scene_first": false,
+   "it": "lontana dalle telecamere. Da allora, per quanto ho potuto trovare,",
+   "vi": "Rồi sau mùa thứ ba, một lựa chọn dứt khoát: Sharon bỏ nghề diễn. Cô lấy một quý tộc Milano và chọn cuộc sống riêng tư, tránh xa máy quay. Từ đó, theo những gì tôi tìm được, cô không quay lại sân khấu nữa. Và thật lòng, tôi thấy một lựa chọn dứt khoát như vậy có gì đó hiếm có.",
+   "need": "STOCK rèm sân khấu khép lại",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 4.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=sipario+chiuso+teatro"
+   ],
+   "notes": "⚠️ KHÔNG ảnh chồng/con, KHÔNG ảnh đời tư gần đây (cô sống kín, không có ảnh công khai mới). ⚠️ Nghe lại ~2:36: có thể có «grazie» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 31,
+   "scene": 28,
+   "scene_first": false,
+   "it": "non è più tornata in scena. E io, sinceramente,",
+   "vi": "Rồi sau mùa thứ ba, một lựa chọn dứt khoát: Sharon bỏ nghề diễn. Cô lấy một quý tộc Milano và chọn cuộc sống riêng tư, tránh xa máy quay. Từ đó, theo những gì tôi tìm được, cô không quay lại sân khấu nữa. Và thật lòng, tôi thấy một lựa chọn dứt khoát như vậy có gì đó hiếm có.",
+   "need": "Sharon ảnh thời phim, nhìn xa",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 4.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Sharon+Gusberti+attrice"
+   ],
+   "notes": "⚠️ KHÔNG ảnh chồng/con, KHÔNG ảnh đời tư gần đây (cô sống kín, không có ảnh công khai mới). ⚠️ Nghe lại ~2:36: có thể có «grazie» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 32,
+   "scene": 28,
+   "scene_first": false,
+   "it": "trovo che una scelta così netta abbia qualcosa di raro.",
+   "vi": "Rồi sau mùa thứ ba, một lựa chọn dứt khoát: Sharon bỏ nghề diễn. Cô lấy một quý tộc Milano và chọn cuộc sống riêng tư, tránh xa máy quay. Từ đó, theo những gì tôi tìm được, cô không quay lại sân khấu nữa. Và thật lòng, tôi thấy một lựa chọn dứt khoát như vậy có gì đó hiếm có.",
+   "need": "STOCK cánh cửa gỗ đóng",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 4.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=portone+legno+chiuso+elegante"
+   ],
+   "notes": "⚠️ KHÔNG ảnh chồng/con, KHÔNG ảnh đời tư gần đây (cô sống kín, không có ảnh công khai mới). ⚠️ Nghe lại ~2:36: có thể có «grazie» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 33,
+   "scene": 33,
+   "scene_first": true,
+   "it": "Ma una classe non è fatta solo di protagonisti.",
+   "vi": "Nhưng một lớp học đâu chỉ có nhân vật chính. Ở cuối lớp còn những gương mặt khác mà chắc chắn bạn còn nhớ.",
+   "need": "Ảnh nhóm cả lớp, góc khác",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 4.2,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=I+ragazzi+della+terza+C+classe+foto"
+   ],
+   "notes": "—",
+   "downloaded": ""
+  },
+  {
+   "row": 34,
+   "scene": 33,
+   "scene_first": false,
+   "it": "In fondo all'aula c'erano altri volti che ricordate di sicuro.",
+   "vi": "Nhưng một lớp học đâu chỉ có nhân vật chính. Ở cuối lớp còn những gương mặt khác mà chắc chắn bạn còn nhớ.",
+   "need": "STOCK dãy bàn cuối lớp",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 4.2,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=banchi+aula+fondo+classe"
+   ],
+   "notes": "—",
+   "downloaded": ""
+  },
+  {
+   "row": 35,
+   "scene": 35,
+   "scene_first": true,
+   "it": "Giacomo Rosselli era Daniele Rutelli. Dopo la serie non ha lasciato il mestiere:",
+   "vi": "Giacomo Rosselli đóng Daniele Rutelli. Sau phim anh không bỏ nghề: sống ở Roma và chủ yếu diễn kịch. Vài năm trước có người thấy lại anh trong một quảng cáo về hiến tạng, bên cạnh Alessandro Gassmann.",
+   "need": "Rosselli trong phim",
+   "screen_text": "GIACOMO ROSSELLI\nDaniele Rutelli",
+   "kind": "CŨ + STOCK",
+   "hold": 5.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Giacomo+Rosselli+I+ragazzi+della+terza+C"
+   ],
+   "notes": "Không cần ảnh quảng cáo có Gassmann.",
+   "downloaded": ""
+  },
+  {
+   "row": 36,
+   "scene": 35,
+   "scene_first": false,
+   "it": "vive a Roma e ha continuato soprattutto in teatro. Qualcuno lo ha rivisto anni",
+   "vi": "Giacomo Rosselli đóng Daniele Rutelli. Sau phim anh không bỏ nghề: sống ở Roma và chủ yếu diễn kịch. Vài năm trước có người thấy lại anh trong một quảng cáo về hiến tạng, bên cạnh Alessandro Gassmann.",
+   "need": "Rosselli ảnh khác",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 5.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Giacomo+Rosselli+attore"
+   ],
+   "notes": "Không cần ảnh quảng cáo có Gassmann.",
+   "downloaded": ""
+  },
+  {
+   "row": 37,
+   "scene": 35,
+   "scene_first": false,
+   "it": "fa in uno spot per la donazione degli organi, accanto ad Alessandro Gassmann.",
+   "vi": "Giacomo Rosselli đóng Daniele Rutelli. Sau phim anh không bỏ nghề: sống ở Roma và chủ yếu diễn kịch. Vài năm trước có người thấy lại anh trong một quảng cáo về hiến tạng, bên cạnh Alessandro Gassmann.",
+   "need": "STOCK sân khấu kịch ở Roma",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 5.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=teatro+palco+Roma"
+   ],
+   "notes": "Không cần ảnh quảng cáo có Gassmann.",
+   "downloaded": ""
+  },
+  {
+   "row": 38,
+   "scene": 38,
+   "scene_first": true,
+   "it": "Francesca Ventura, la Tisini, ha preso un'altra strada: è diventata direttrice artistica",
+   "vi": "Francesca Ventura, vai Tisini, chọn con đường khác: trở thành giám đốc nghệ thuật của một chuỗi sự kiện văn hóa ở Toscana, và viết một tiểu thuyết trinh thám.",
+   "need": "Ventura trong phim",
+   "screen_text": "FRANCESCA VENTURA\nTisini",
+   "kind": "CŨ + STOCK",
+   "hold": 5.5,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Francesca+Ventura+Tisini+I+ragazzi+della+terza+C"
+   ],
+   "notes": "⚠️ Dễ nhầm người trùng tên: chỉ lấy ảnh có ghi rõ «Ragazzi della 3ª C».",
+   "downloaded": ""
+  },
+  {
+   "row": 39,
+   "scene": 38,
+   "scene_first": false,
+   "it": "di una rassegna culturale in Toscana, e ha scritto un romanzo giallo.",
+   "vi": "Francesca Ventura, vai Tisini, chọn con đường khác: trở thành giám đốc nghệ thuật của một chuỗi sự kiện văn hóa ở Toscana, và viết một tiểu thuyết trinh thám.",
+   "need": "STOCK sách trinh thám + phong cảnh Toscana",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 5.5,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=libro+giallo+Toscana"
+   ],
+   "notes": "⚠️ Dễ nhầm người trùng tên: chỉ lấy ảnh có ghi rõ «Ragazzi della 3ª C».",
+   "downloaded": ""
+  },
+  {
+   "row": 40,
+   "scene": 40,
+   "scene_first": true,
+   "it": "Stefania Dadda, Elias nella serie, è passata dietro la macchina da presa:",
+   "vi": "Stefania Dadda, vai Elias, chuyển ra sau máy quay: thực hiện các dự án và phim tài liệu cho Rai Sat, nhưng vẫn không rời sân khấu.",
+   "need": "Dadda trong phim",
+   "screen_text": "STEFANIA DADDA\nElias",
+   "kind": "CŨ + STOCK",
+   "hold": 6.0,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Stefania+Dadda+I+ragazzi+della+terza+C"
+   ],
+   "notes": "—",
+   "downloaded": ""
+  },
+  {
+   "row": 41,
+   "scene": 40,
+   "scene_first": false,
+   "it": "ha firmato progetti e documentari per Rai Sat, senza abbandonare il palcoscenico.",
+   "vi": "Stefania Dadda, vai Elias, chuyển ra sau máy quay: thực hiện các dự án và phim tài liệu cho Rai Sat, nhưng vẫn không rời sân khấu.",
+   "need": "STOCK máy quay làm phim tài liệu",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 6.0,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=macchina+da+presa+documentario"
+   ],
+   "notes": "—",
+   "downloaded": ""
+  },
+  {
+   "row": 42,
+   "scene": 42,
+   "scene_first": true,
+   "it": "E Claudia Vegliante, Rossella Schnell, è rimasta in teatro,",
+   "vi": "Còn Claudia Vegliante, vai Rossella Schnell, ở lại với sân khấu kịch, vừa là diễn viên vừa là trợ lý đạo diễn.",
+   "need": "Vegliante trong phim",
+   "screen_text": "CLAUDIA VEGLIANTE\nRossella Schnell",
+   "kind": "CŨ + STOCK",
+   "hold": 4.1,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Claudia+Vegliante+Rossella+I+ragazzi+della+terza+C"
+   ],
+   "notes": "—",
+   "downloaded": ""
+  },
+  {
+   "row": 43,
+   "scene": 42,
+   "scene_first": false,
+   "it": "come attrice e come aiuto regista.",
+   "vi": "Còn Claudia Vegliante, vai Rossella Schnell, ở lại với sân khấu kịch, vừa là diễn viên vừa là trợ lý đạo diễn.",
+   "need": "STOCK hậu trường sân khấu",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 4.1,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=dietro+le+quinte+teatro"
+   ],
+   "notes": "—",
+   "downloaded": ""
+  },
+  {
+   "row": 44,
+   "scene": 44,
+   "scene_first": true,
+   "it": "Devo essere onesto con voi: su di loro le notizie",
+   "vi": "Tôi phải thành thật với các bạn: tin mới nhất tôi tìm được về họ là từ vài năm trước. Nếu ai có tin mới hơn, phần bình luận luôn mở.",
+   "need": "STOCK chồng báo cũ",
+   "screen_text": "",
+   "kind": "STOCK",
+   "hold": 4.2,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=giornali+vecchi+archivio"
+   ],
+   "notes": "⚠️ Nghe lại ~3:45: có thể có «grazie ciao» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 45,
+   "scene": 44,
+   "scene_first": false,
+   "it": "più recenti che ho trovato risalgono a qualche anno fa.",
+   "vi": "Tôi phải thành thật với các bạn: tin mới nhất tôi tìm được về họ là từ vài năm trước. Nếu ai có tin mới hơn, phần bình luận luôn mở.",
+   "need": "STOCK kính lúp trên trang báo",
+   "screen_text": "",
+   "kind": "STOCK",
+   "hold": 4.2,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=lente+ingrandimento+giornale"
+   ],
+   "notes": "⚠️ Nghe lại ~3:45: có thể có «grazie ciao» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 46,
+   "scene": 44,
+   "scene_first": false,
+   "it": "Se qualcuno ha notizie più fresche, i commenti sono aperti.",
+   "vi": "Tôi phải thành thật với các bạn: tin mới nhất tôi tìm được về họ là từ vài năm trước. Nếu ai có tin mới hơn, phần bình luận luôn mở.",
+   "need": "STOCK tay gõ bàn phím",
+   "screen_text": "",
+   "kind": "STOCK",
+   "hold": 4.2,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=mani+tastiera+computer"
+   ],
+   "notes": "⚠️ Nghe lại ~3:45: có thể có «grazie ciao» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 47,
+   "scene": 47,
+   "scene_first": true,
+   "it": "Adesso vi racconto la storia che mi ha colpito di più. Quella di Benedetta.",
+   "vi": "Giờ tôi kể câu chuyện khiến tôi xúc động nhất. Câu chuyện của Benedetta.",
+   "need": "Benedetta trong phim, cận mặt",
+   "screen_text": "",
+   "kind": "CŨ",
+   "hold": 5.8,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Nicoletta+Elmi+Benedetta+I+ragazzi+della+terza+C"
+   ],
+   "notes": "—",
+   "downloaded": ""
+  },
+  {
+   "row": 48,
+   "scene": 48,
+   "scene_first": true,
+   "it": "Benedetta Valentini era la ragazza ansiosa della classe,",
+   "vi": "Benedetta Valentini là cô bạn hay lo âu nhất lớp, người coi mỗi lần kiểm tra miệng như một bi kịch. Người đóng vai là Nicoletta Elmi, người Roma, sinh năm 1964.",
+   "need": "Benedetta trong phim, ảnh khác",
+   "screen_text": "NICOLETTA ELMI\nBenedetta Valentini",
+   "kind": "CŨ + STOCK",
+   "hold": 4.8,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Nicoletta+Elmi+Benedetta+Valentini+I+ragazzi+della+terza+C"
+   ],
+   "notes": "Tên VÀNG to, vai TRẮNG nhỏ.",
+   "downloaded": ""
+  },
+  {
+   "row": 49,
+   "scene": 48,
+   "scene_first": false,
+   "it": "quella che viveva ogni interrogazione come una tragedia.",
+   "vi": "Benedetta Valentini là cô bạn hay lo âu nhất lớp, người coi mỗi lần kiểm tra miệng như một bi kịch. Người đóng vai là Nicoletta Elmi, người Roma, sinh năm 1964.",
+   "need": "Nicoletta Elmi khoảng 1987",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 4.8,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Nicoletta+Elmi+1987"
+   ],
+   "notes": "Tên VÀNG to, vai TRẮNG nhỏ.",
+   "downloaded": ""
+  },
+  {
+   "row": 50,
+   "scene": 48,
+   "scene_first": false,
+   "it": "A interpretarla c'era Nicoletta Elmi, romana, nata nel 1964.",
+   "vi": "Benedetta Valentini là cô bạn hay lo âu nhất lớp, người coi mỗi lần kiểm tra miệng như một bi kịch. Người đóng vai là Nicoletta Elmi, người Roma, sinh năm 1964.",
+   "need": "STOCK cô gái lo lắng trước bài kiểm tra",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 4.8,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=ragazza+ansiosa+compito+scuola"
+   ],
+   "notes": "Tên VÀNG to, vai TRẮNG nhỏ.",
+   "downloaded": ""
+  },
+  {
+   "row": 51,
+   "scene": 51,
+   "scene_first": true,
+   "it": "E qui c'è una cosa che molti spettatori di allora non sapevano. Quando arrivò alla Terza C,",
+   "vi": "Và đây là điều nhiều khán giả hồi ấy không biết. Khi đến với lớp 3ª C, Nicoletta Elmi đã có sau lưng cả một sự nghiệp. Hồi nhỏ, với mái tóc đỏ và ánh mắt nghiêm nghị, cô là gương mặt của phim kinh dị Ý.",
+   "need": "Elmi hồi nhỏ, tóc đỏ",
+   "screen_text": "",
+   "kind": "CŨ",
+   "hold": 5.8,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Nicoletta+Elmi+bambina"
+   ],
+   "notes": "Chỉ ảnh chân dung, KHÔNG cảnh máu me/kinh dị.",
+   "downloaded": ""
+  },
+  {
+   "row": 52,
+   "scene": 51,
+   "scene_first": false,
+   "it": "Nicoletta Elmi aveva già alle spalle una carriera intera. Da bambina,",
+   "vi": "Và đây là điều nhiều khán giả hồi ấy không biết. Khi đến với lớp 3ª C, Nicoletta Elmi đã có sau lưng cả một sự nghiệp. Hồi nhỏ, với mái tóc đỏ và ánh mắt nghiêm nghị, cô là gương mặt của phim kinh dị Ý.",
+   "need": "Elmi hồi nhỏ, ảnh khác",
+   "screen_text": "",
+   "kind": "CŨ",
+   "hold": 5.8,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Nicoletta+Elmi+bambina+capelli+rossi"
+   ],
+   "notes": "Chỉ ảnh chân dung, KHÔNG cảnh máu me/kinh dị.",
+   "downloaded": ""
+  },
+  {
+   "row": 53,
+   "scene": 51,
+   "scene_first": false,
+   "it": "con quei capelli rossi e quello sguardo serio, era stata il volto dei film di paura italiani.",
+   "vi": "Và đây là điều nhiều khán giả hồi ấy không biết. Khi đến với lớp 3ª C, Nicoletta Elmi đã có sau lưng cả một sự nghiệp. Hồi nhỏ, với mái tóc đỏ và ánh mắt nghiêm nghị, cô là gương mặt của phim kinh dị Ý.",
+   "need": "Elmi thập niên 70",
+   "screen_text": "",
+   "kind": "CŨ",
+   "hold": 5.8,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Nicoletta+Elmi+anni+70"
+   ],
+   "notes": "Chỉ ảnh chân dung, KHÔNG cảnh máu me/kinh dị.",
+   "downloaded": ""
+  },
+  {
+   "row": 54,
+   "scene": 54,
+   "scene_first": true,
+   "it": "Era comparsa in Morte a Venezia di Luchino Visconti.",
+   "vi": "Cô xuất hiện trong Morte a Venezia của Luchino Visconti. Hai lần làm việc với Mario Bava. Và năm 1975, cô là cô bé đáng sợ trong Profondo Rosso của Dario Argento.",
+   "need": "Poster Morte a Venezia (1971)",
+   "screen_text": "MORTE A VENEZIA • MARIO BAVA • PROFONDO ROSSO",
+   "kind": "POSTER",
+   "hold": 4.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Morte+a+Venezia+1971+locandina"
+   ],
+   "notes": "Mỗi poster ~5 giây. KHÔNG dùng cảnh phim (bản quyền, cảnh bạo lực).",
+   "downloaded": ""
+  },
+  {
+   "row": 55,
+   "scene": 54,
+   "scene_first": false,
+   "it": "Aveva lavorato due volte con Mario Bava.",
+   "vi": "Cô xuất hiện trong Morte a Venezia của Luchino Visconti. Hai lần làm việc với Mario Bava. Và năm 1975, cô là cô bé đáng sợ trong Profondo Rosso của Dario Argento.",
+   "need": "Poster Reazione a catena (Mario Bava)",
+   "screen_text": "",
+   "kind": "POSTER",
+   "hold": 4.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Reazione+a+catena+Mario+Bava+locandina"
+   ],
+   "notes": "Mỗi poster ~5 giây. KHÔNG dùng cảnh phim (bản quyền, cảnh bạo lực).",
+   "downloaded": ""
+  },
+  {
+   "row": 56,
+   "scene": 54,
+   "scene_first": false,
+   "it": "E nel 1975 era la bambina inquietante di Profondo Rosso, di Dario Argento.",
+   "vi": "Cô xuất hiện trong Morte a Venezia của Luchino Visconti. Hai lần làm việc với Mario Bava. Và năm 1975, cô là cô bé đáng sợ trong Profondo Rosso của Dario Argento.",
+   "need": "Poster Profondo Rosso (1975)",
+   "screen_text": "",
+   "kind": "POSTER",
+   "hold": 4.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Profondo+rosso+1975+locandina"
+   ],
+   "notes": "Mỗi poster ~5 giây. KHÔNG dùng cảnh phim (bản quyền, cảnh bạo lực).",
+   "downloaded": ""
+  },
+  {
+   "row": 57,
+   "scene": 57,
+   "scene_first": true,
+   "it": "Poi, da adulta, la commedia,",
+   "vi": "Rồi khi lớn, cô đóng phim hài với anh em Vanzina, và cuối cùng là lớp 3ª C.",
+   "need": "Poster Amarsi un po' (1984)",
+   "screen_text": "",
+   "kind": "POSTER + CŨ",
+   "hold": 3.6,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Amarsi+un+po+1984+Vanzina+locandina"
+   ],
+   "notes": "—",
+   "downloaded": ""
+  },
+  {
+   "row": 58,
+   "scene": 57,
+   "scene_first": false,
+   "it": "con i Vanzina, e infine la Terza C.",
+   "vi": "Rồi khi lớn, cô đóng phim hài với anh em Vanzina, và cuối cùng là lớp 3ª C.",
+   "need": "Elmi thập niên 80",
+   "screen_text": "",
+   "kind": "POSTER + CŨ",
+   "hold": 3.6,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Nicoletta+Elmi+anni+80"
+   ],
+   "notes": "—",
+   "downloaded": ""
+  },
+  {
+   "row": 59,
+   "scene": 59,
+   "scene_first": true,
+   "it": "All'inizio della terza stagione, però, Nicoletta decide di lasciare la serie.",
+   "vi": "Nhưng đầu mùa ba, Nicoletta quyết định rời phim. Cô kể nhà sản xuất đã trả rất cao để giữ cô lại. Cô nói không.",
+   "need": "Benedetta trong phim, mùa 2",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 5.8,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Nicoletta+Elmi+I+ragazzi+della+terza+C+seconda+stagione"
+   ],
+   "notes": "Ngừng 1 nhịp trước «Lei disse di no».",
+   "downloaded": ""
+  },
+  {
+   "row": 60,
+   "scene": 59,
+   "scene_first": false,
+   "it": "Ha raccontato che la produzione le offrì molto per restare. Lei disse di no.",
+   "vi": "Nhưng đầu mùa ba, Nicoletta quyết định rời phim. Cô kể nhà sản xuất đã trả rất cao để giữ cô lại. Cô nói không.",
+   "need": "STOCK hợp đồng, cây bút đặt xuống",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 5.8,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=contratto+penna+firma"
+   ],
+   "notes": "Ngừng 1 nhịp trước «Lei disse di no».",
+   "downloaded": ""
+  },
+  {
+   "row": 61,
+   "scene": 61,
+   "scene_first": true,
+   "it": "Si iscrisse all'università, studiò tre anni e diventò logopedista. Ha lavorato con i bambini,",
+   "vi": "Cô vào đại học, học ba năm và trở thành chuyên viên trị liệu ngôn ngữ. Cô làm việc với trẻ em, tại khoa thần kinh – tâm thần nhi của một bệnh viện ở Milano.",
+   "need": "STOCK giảng đường đại học",
+   "screen_text": "",
+   "kind": "STOCK",
+   "hold": 5.7,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=universit%C3%A0+aula+studenti"
+   ],
+   "notes": "⚠️ Ảnh STOCK trẻ em: chọn ảnh không rõ mặt.",
+   "downloaded": ""
+  },
+  {
+   "row": 62,
+   "scene": 61,
+   "scene_first": false,
+   "it": "nel reparto di neuropsichiatria infantile di un ospedale milanese.",
+   "vi": "Cô vào đại học, học ba năm và trở thành chuyên viên trị liệu ngôn ngữ. Cô làm việc với trẻ em, tại khoa thần kinh – tâm thần nhi của một bệnh viện ở Milano.",
+   "need": "STOCK trị liệu ngôn ngữ với trẻ (không thấy rõ mặt trẻ)",
+   "screen_text": "",
+   "kind": "STOCK",
+   "hold": 5.7,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=logopedista+bambino+terapia"
+   ],
+   "notes": "⚠️ Ảnh STOCK trẻ em: chọn ảnh không rõ mặt.",
+   "downloaded": ""
+  },
+  {
+   "row": 63,
+   "scene": 63,
+   "scene_first": true,
+   "it": "Oggi ha sessantadue anni. La bambina dei film dell'orrore ha passato la vita ad aiutare",
+   "vi": "Hôm nay cô 62 tuổi. Cô bé của những phim kinh dị đã dành cả đời giúp những đứa trẻ khác tìm ra lời nói. Tôi không thể tưởng tượng một cái kết đẹp hơn.",
+   "need": "Nicoletta Elmi ảnh gần đây (phỏng vấn/sự kiện)",
+   "screen_text": "NICOLETTA ELMI\nOGGI • 62 ANNI",
+   "kind": "MỚI + STOCK",
+   "hold": 6.1,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Nicoletta+Elmi+oggi"
+   ],
+   "notes": "Nếu không có ảnh mới công khai: dùng ảnh thời phim, GIỮ MÀU (không chuyển đen trắng – cô còn sống). KHÔNG ảnh gia đình.",
+   "downloaded": ""
+  },
+  {
+   "row": 64,
+   "scene": 63,
+   "scene_first": false,
+   "it": "altri bambini a trovare le parole. Io non riesco a immaginare un finale più bello.",
+   "vi": "Hôm nay cô 62 tuổi. Cô bé của những phim kinh dị đã dành cả đời giúp những đứa trẻ khác tìm ra lời nói. Tôi không thể tưởng tượng một cái kết đẹp hơn.",
+   "need": "STOCK chữ cái gỗ cho trẻ",
+   "screen_text": "",
+   "kind": "MỚI + STOCK",
+   "hold": 6.1,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=lettere+alfabeto+legno+bambini"
+   ],
+   "notes": "Nếu không có ảnh mới công khai: dùng ảnh thời phim, GIỮ MÀU (không chuyển đen trắng – cô còn sống). KHÔNG ảnh gia đình.",
+   "downloaded": ""
+  },
+  {
+   "row": 65,
+   "scene": 65,
+   "scene_first": true,
+   "it": "Prima di andare avanti, però, c'è una pausa che dobbiamo fare.",
+   "vi": "Nhưng trước khi đi tiếp, ta cần dừng lại một chút. Vì trong số những người lớn của lớp 3ª C, có hai gương mặt không còn nữa.",
+   "need": "STOCK ngọn nến trên nền tối",
+   "screen_text": "IN MEMORIA",
+   "kind": "STOCK",
+   "hold": 5.4,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=candela+accesa+sfondo+scuro"
+   ],
+   "notes": "Nhạc trầm xuống. ⚠️ Nghe lại ~5:22: CC ghi «grazie» trước «Prima di andare avanti»; ~5:32: có thể có «tre» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 66,
+   "scene": 65,
+   "scene_first": false,
+   "it": "Perché tra gli adulti della Terza C, due volti non ci sono più.",
+   "vi": "Nhưng trước khi đi tiếp, ta cần dừng lại một chút. Vì trong số những người lớn của lớp 3ª C, có hai gương mặt không còn nữa.",
+   "need": "STOCK lớp học trống, ánh sáng xiên",
+   "screen_text": "",
+   "kind": "STOCK",
+   "hold": 5.4,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=aula+vuota+luce+finestra"
+   ],
+   "notes": "Nhạc trầm xuống. ⚠️ Nghe lại ~5:22: CC ghi «grazie» trước «Prima di andare avanti»; ~5:32: có thể có «tre» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 67,
+   "scene": 67,
+   "scene_first": true,
+   "it": "Il primo è il professore di italiano: Antonio Allocca.",
+   "vi": "Người đầu tiên là thầy dạy tiếng Ý: Antonio Allocca. Người Napoli, quê Portici, ông là kiểu diễn viên phụ ai cũng biết mặt dù không nhớ tên. Bạn đã thấy ông bên cạnh Fantozzi, trong Cristo si è fermato a Eboli, trong Così parlò Bellavista.",
+   "need": "Allocca vai thầy giáo trong phim",
+   "screen_text": "ANTONIO ALLOCCA\nil professore di italiano",
+   "kind": "CŨ + POSTER",
+   "hold": 4.8,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Antonio+Allocca+professore+I+ragazzi+della+terza+C"
+   ],
+   "notes": "—",
+   "downloaded": ""
+  },
+  {
+   "row": 68,
+   "scene": 67,
+   "scene_first": false,
+   "it": "Napoletano di Portici, era uno di quei caratteristi che tutti conoscono anche",
+   "vi": "Người đầu tiên là thầy dạy tiếng Ý: Antonio Allocca. Người Napoli, quê Portici, ông là kiểu diễn viên phụ ai cũng biết mặt dù không nhớ tên. Bạn đã thấy ông bên cạnh Fantozzi, trong Cristo si è fermato a Eboli, trong Così parlò Bellavista.",
+   "need": "Allocca chân dung",
+   "screen_text": "",
+   "kind": "CŨ + POSTER",
+   "hold": 4.8,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Antonio+Allocca+attore"
+   ],
+   "notes": "—",
+   "downloaded": ""
+  },
+  {
+   "row": 69,
+   "scene": 67,
+   "scene_first": false,
+   "it": "senza ricordarne il nome. Lo avete visto accanto a Fantozzi,",
+   "vi": "Người đầu tiên là thầy dạy tiếng Ý: Antonio Allocca. Người Napoli, quê Portici, ông là kiểu diễn viên phụ ai cũng biết mặt dù không nhớ tên. Bạn đã thấy ông bên cạnh Fantozzi, trong Cristo si è fermato a Eboli, trong Così parlò Bellavista.",
+   "need": "Allocca trong phim Fantozzi",
+   "screen_text": "",
+   "kind": "CŨ + POSTER",
+   "hold": 4.8,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Antonio+Allocca+Fantozzi"
+   ],
+   "notes": "—",
+   "downloaded": ""
+  },
+  {
+   "row": 70,
+   "scene": 67,
+   "scene_first": false,
+   "it": "in Cristo si è fermato a Eboli, in Così parlò Bellavista.",
+   "vi": "Người đầu tiên là thầy dạy tiếng Ý: Antonio Allocca. Người Napoli, quê Portici, ông là kiểu diễn viên phụ ai cũng biết mặt dù không nhớ tên. Bạn đã thấy ông bên cạnh Fantozzi, trong Cristo si è fermato a Eboli, trong Così parlò Bellavista.",
+   "need": "Poster Così parlò Bellavista",
+   "screen_text": "",
+   "kind": "CŨ + POSTER",
+   "hold": 4.8,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Cos%C3%AC+parl%C3%B2+Bellavista+locandina"
+   ],
+   "notes": "—",
+   "downloaded": ""
+  },
+  {
+   "row": 71,
+   "scene": 71,
+   "scene_first": true,
+   "it": "Antonio Allocca è morto l'ultimo giorno del 2013,",
+   "vi": "Antonio Allocca mất vào ngày cuối cùng của năm 2013, ngày 31 tháng 12. Ông thọ 76 tuổi.",
+   "need": "Allocca chân dung khác, chuyển đen trắng",
+   "screen_text": "ANTONIO ALLOCCA\n1937 – 2013 • 76 ANNI",
+   "kind": "CŨ",
+   "hold": 4.6,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Antonio+Allocca+ritratto"
+   ],
+   "notes": "Fade chậm sang đen trắng.",
+   "downloaded": ""
+  },
+  {
+   "row": 72,
+   "scene": 71,
+   "scene_first": false,
+   "it": "il 31 dicembre. Aveva settantasei anni.",
+   "vi": "Antonio Allocca mất vào ngày cuối cùng của năm 2013, ngày 31 tháng 12. Ông thọ 76 tuổi.",
+   "need": "STOCK nến (dùng lại được)",
+   "screen_text": "",
+   "kind": "CŨ",
+   "hold": 4.6,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=candela+accesa+sfondo+scuro"
+   ],
+   "notes": "Fade chậm sang đen trắng.",
+   "downloaded": ""
+  },
+  {
+   "row": 73,
+   "scene": 73,
+   "scene_first": true,
+   "it": "Il secondo è il commendator Zampetti, il papà di Sharon:",
+   "vi": "Người thứ hai là ngài Zampetti, bố của Sharon: Guido Nicheli. Với cả một thế hệ, ông là 'cumenda' (ông chủ) Milano tiêu biểu nhất, gương mặt của giới làm ăn Milano trong các phim của anh em Vanzina.",
+   "need": "Nicheli vai ngài Zampetti",
+   "screen_text": "GUIDO NICHELI\ncommendator Zampetti",
+   "kind": "CŨ",
+   "hold": 4.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Guido+Nicheli+commendator+Zampetti+I+ragazzi+della+terza+C"
+   ],
+   "notes": "⚠️ CC ghi «Micheli»: nghe lại xem giọng đọc có đọc đúng «Nicheli» không, sai thì tạo lại câu. ~6:15: có thể có «tre» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 74,
+   "scene": 73,
+   "scene_first": false,
+   "it": "Guido Nicheli. Per un'intera generazione era il cumenda milanese per eccellenza,",
+   "vi": "Người thứ hai là ngài Zampetti, bố của Sharon: Guido Nicheli. Với cả một thế hệ, ông là 'cumenda' (ông chủ) Milano tiêu biểu nhất, gương mặt của giới làm ăn Milano trong các phim của anh em Vanzina.",
+   "need": "Nicheli chân dung",
+   "screen_text": "",
+   "kind": "CŨ",
+   "hold": 4.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Guido+Nicheli+attore"
+   ],
+   "notes": "⚠️ CC ghi «Micheli»: nghe lại xem giọng đọc có đọc đúng «Nicheli» không, sai thì tạo lại câu. ~6:15: có thể có «tre» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 75,
+   "scene": 73,
+   "scene_first": false,
+   "it": "il volto della Milano degli affari nei film dei Vanzina.",
+   "vi": "Người thứ hai là ngài Zampetti, bố của Sharon: Guido Nicheli. Với cả một thế hệ, ông là 'cumenda' (ông chủ) Milano tiêu biểu nhất, gương mặt của giới làm ăn Milano trong các phim của anh em Vanzina.",
+   "need": "Nicheli trong phim của Vanzina",
+   "screen_text": "",
+   "kind": "CŨ",
+   "hold": 4.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Guido+Nicheli+Vanzina+film"
+   ],
+   "notes": "⚠️ CC ghi «Micheli»: nghe lại xem giọng đọc có đọc đúng «Nicheli» không, sai thì tạo lại câu. ~6:15: có thể có «tre» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 76,
+   "scene": 76,
+   "scene_first": true,
+   "it": "Guido Nicheli è morto il 28 ottobre 2007. Aveva settantatré anni.",
+   "vi": "Guido Nicheli mất ngày 28 tháng 10 năm 2007. Ông thọ 73 tuổi. Gửi cả hai người, từ đây, một lời cảm ơn.",
+   "need": "Nicheli chân dung, đen trắng",
+   "screen_text": "GUIDO NICHELI\n1934 – 2007 • 73 ANNI",
+   "kind": "CŨ + STOCK",
+   "hold": 5.6,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Guido+Nicheli+ritratto"
+   ],
+   "notes": "⚠️ Nghe lại ~6:22–6:25: có thể có «tre» và «grazie» lặp thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 77,
+   "scene": 76,
+   "scene_first": false,
+   "it": "A tutti e due, da qui, un grazie.",
+   "vi": "Guido Nicheli mất ngày 28 tháng 10 năm 2007. Ông thọ 73 tuổi. Gửi cả hai người, từ đây, một lời cảm ơn.",
+   "need": "STOCK hai ngọn nến",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 5.6,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=due+candele+accese"
+   ],
+   "notes": "⚠️ Nghe lại ~6:22–6:25: có thể có «tre» và «grazie» lặp thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 78,
+   "scene": 78,
+   "scene_first": true,
+   "it": "Ora torniamo in classe. E torniamo al ragazzo più",
+   "vi": "Giờ quay lại lớp học. Và quay lại với cậu bạn 'Roma' nhất lớp 3ª C. Bruno Sacchi là cậu bạn Roma chính hiệu, người làm cả lớp cười.",
+   "need": "Bruno Sacchi trong phim",
+   "screen_text": "FABRIZIO BRACCONERI\nBruno Sacchi",
+   "kind": "CŨ",
+   "hold": 4.4,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabrizio+Bracconeri+Bruno+Sacchi+I+ragazzi+della+terza+C"
+   ],
+   "notes": "⚠️ Nghe lại ~6:27 và ~6:34: có thể có «ciao» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 79,
+   "scene": 78,
+   "scene_first": false,
+   "it": "romano della Terza C. Bruno Sacchi era il compagno romano verace,",
+   "vi": "Giờ quay lại lớp học. Và quay lại với cậu bạn 'Roma' nhất lớp 3ª C. Bruno Sacchi là cậu bạn Roma chính hiệu, người làm cả lớp cười.",
+   "need": "Sacchi trong lớp, cảnh vui",
+   "screen_text": "",
+   "kind": "CŨ",
+   "hold": 4.4,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Bruno+Sacchi+I+ragazzi+della+terza+C+scena"
+   ],
+   "notes": "⚠️ Nghe lại ~6:27 và ~6:34: có thể có «ciao» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 80,
+   "scene": 78,
+   "scene_first": false,
+   "it": "quello che in classe faceva ridere tutti.",
+   "vi": "Giờ quay lại lớp học. Và quay lại với cậu bạn 'Roma' nhất lớp 3ª C. Bruno Sacchi là cậu bạn Roma chính hiệu, người làm cả lớp cười.",
+   "need": "Bracconeri thập niên 80",
+   "screen_text": "",
+   "kind": "CŨ",
+   "hold": 4.4,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabrizio+Bracconeri+anni+80"
+   ],
+   "notes": "⚠️ Nghe lại ~6:27 và ~6:34: có thể có «ciao» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 81,
+   "scene": 81,
+   "scene_first": true,
+   "it": "A interpretarlo c'era Fabrizio Bracconeri,",
+   "vi": "Người đóng vai là Fabrizio Bracconeri, sinh ở Roma năm 1964.",
+   "need": "Bracconeri hồi trẻ",
+   "screen_text": "",
+   "kind": "CŨ",
+   "hold": 3.3,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabrizio+Bracconeri+giovane"
+   ],
+   "notes": "—",
+   "downloaded": ""
+  },
+  {
+   "row": 82,
+   "scene": 81,
+   "scene_first": false,
+   "it": "nato a Roma nel 1964.",
+   "vi": "Người đóng vai là Fabrizio Bracconeri, sinh ở Roma năm 1964.",
+   "need": "Bracconeri khoảng 1987",
+   "screen_text": "",
+   "kind": "CŨ",
+   "hold": 3.3,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabrizio+Bracconeri+1987"
+   ],
+   "notes": "—",
+   "downloaded": ""
+  },
+  {
+   "row": 83,
+   "scene": 83,
+   "scene_first": true,
+   "it": "La sua storia comincia in un'officina. Il giovane Fabrizio lavorava",
+   "vi": "Câu chuyện của anh bắt đầu trong một xưởng sửa xe. Chàng trai Fabrizio làm trong garage của chú mình, và trong số khách có Carlo Verdone. Fabrizio nài nỉ ông suốt mấy tháng: anh muốn một vai diễn.",
+   "need": "STOCK xưởng sửa xe thập niên 80",
+   "screen_text": "",
+   "kind": "STOCK + CŨ",
+   "hold": 4.4,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=officina+meccanica+anni+80"
+   ],
+   "notes": "—",
+   "downloaded": ""
+  },
+  {
+   "row": 84,
+   "scene": 83,
+   "scene_first": false,
+   "it": "nel garage di suo zio, e tra i clienti c'era Carlo Verdone.",
+   "vi": "Câu chuyện của anh bắt đầu trong một xưởng sửa xe. Chàng trai Fabrizio làm trong garage của chú mình, và trong số khách có Carlo Verdone. Fabrizio nài nỉ ông suốt mấy tháng: anh muốn một vai diễn.",
+   "need": "STOCK garage cũ, xe cổ",
+   "screen_text": "",
+   "kind": "STOCK + CŨ",
+   "hold": 4.4,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=garage+vecchio+auto+epoca"
+   ],
+   "notes": "—",
+   "downloaded": ""
+  },
+  {
+   "row": 85,
+   "scene": 83,
+   "scene_first": false,
+   "it": "Fabrizio lo ha tormentato per mesi: voleva una parte.",
+   "vi": "Câu chuyện của anh bắt đầu trong một xưởng sửa xe. Chàng trai Fabrizio làm trong garage của chú mình, và trong số khách có Carlo Verdone. Fabrizio nài nỉ ông suốt mấy tháng: anh muốn một vai diễn.",
+   "need": "Carlo Verdone thập niên 80",
+   "screen_text": "",
+   "kind": "STOCK + CŨ",
+   "hold": 4.4,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Carlo+Verdone+anni+80"
+   ],
+   "notes": "—",
+   "downloaded": ""
+  },
+  {
+   "row": 86,
+   "scene": 86,
+   "scene_first": true,
+   "it": "Alla fine Verdone ha ceduto, e nel 1983 gli ha dato",
+   "vi": "Cuối cùng Verdone xiêu lòng, và năm 1983 cho anh một vai trong Acqua e sapone. Kết quả: một đề cử Nastro d'argento cho diễn viên mới xuất sắc nhất. Chàng trai xưởng sửa xe, ngay bộ phim đầu tiên.",
+   "need": "Poster Acqua e sapone (1983)",
+   "screen_text": "ACQUA E SAPONE • 1983",
+   "kind": "POSTER + CŨ + STOCK",
+   "hold": 5.7,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Acqua+e+sapone+1983+locandina"
+   ],
+   "notes": "⚠️ Nghe lại ~7:07 và ~7:17: có thể có «tre», «quattro» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 87,
+   "scene": 86,
+   "scene_first": false,
+   "it": "un ruolo in Acqua e sapone. Risultato: una candidatura al Nastro",
+   "vi": "Cuối cùng Verdone xiêu lòng, và năm 1983 cho anh một vai trong Acqua e sapone. Kết quả: một đề cử Nastro d'argento cho diễn viên mới xuất sắc nhất. Chàng trai xưởng sửa xe, ngay bộ phim đầu tiên.",
+   "need": "Bracconeri trong Acqua e sapone",
+   "screen_text": "",
+   "kind": "POSTER + CŨ + STOCK",
+   "hold": 5.7,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabrizio+Bracconeri+Acqua+e+sapone"
+   ],
+   "notes": "⚠️ Nghe lại ~7:07 và ~7:17: có thể có «tre», «quattro» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 88,
+   "scene": 86,
+   "scene_first": false,
+   "it": "d'argento come miglior attore esordiente. Il ragazzo dell'officina, al primo film.",
+   "vi": "Cuối cùng Verdone xiêu lòng, và năm 1983 cho anh một vai trong Acqua e sapone. Kết quả: một đề cử Nastro d'argento cho diễn viên mới xuất sắc nhất. Chàng trai xưởng sửa xe, ngay bộ phim đầu tiên.",
+   "need": "STOCK tượng giải thưởng",
+   "screen_text": "",
+   "kind": "POSTER + CŨ + STOCK",
+   "hold": 5.7,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=premio+statuetta+argento"
+   ],
+   "notes": "⚠️ Nghe lại ~7:07 và ~7:17: có thể có «tre», «quattro» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 89,
+   "scene": 89,
+   "scene_first": true,
+   "it": "Dopo la Terza C, la televisione non lo ha più lasciato.",
+   "vi": "Sau lớp 3ª C, truyền hình không rời anh nữa. Gương mặt nhiều bạn nhớ nhất có lẽ là ở chương trình Forum, bên cạnh Rita Dalla Chiesa: lần đầu đầu thập niên 90, rồi trở lại từ 2004 đến 2013.",
+   "need": "Bracconeri ở Forum cùng Rita Dalla Chiesa",
+   "screen_text": "FORUM • 1992–1995 • 2004–2013",
+   "kind": "CŨ",
+   "hold": 5.4,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabrizio+Bracconeri+Forum+Rita+Dalla+Chiesa"
+   ],
+   "notes": "KHÔNG logo Mediaset/Canale 5.",
+   "downloaded": ""
+  },
+  {
+   "row": 90,
+   "scene": 89,
+   "scene_first": false,
+   "it": "Il volto che molti di voi ricordano di più, forse, è quello di Forum, accanto a Rita Dalla Chiesa:",
+   "vi": "Sau lớp 3ª C, truyền hình không rời anh nữa. Gương mặt nhiều bạn nhớ nhất có lẽ là ở chương trình Forum, bên cạnh Rita Dalla Chiesa: lần đầu đầu thập niên 90, rồi trở lại từ 2004 đến 2013.",
+   "need": "Bracconeri ở Forum, ảnh khác",
+   "screen_text": "",
+   "kind": "CŨ",
+   "hold": 5.4,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabrizio+Bracconeri+Forum"
+   ],
+   "notes": "KHÔNG logo Mediaset/Canale 5.",
+   "downloaded": ""
+  },
+  {
+   "row": 91,
+   "scene": 89,
+   "scene_first": false,
+   "it": "prima all'inizio degli anni Novanta, poi di nuovo dal 2004 fino al 2013.",
+   "vi": "Sau lớp 3ª C, truyền hình không rời anh nữa. Gương mặt nhiều bạn nhớ nhất có lẽ là ở chương trình Forum, bên cạnh Rita Dalla Chiesa: lần đầu đầu thập niên 90, rồi trở lại từ 2004 đến 2013.",
+   "need": "Bracconeri trong College (1990)",
+   "screen_text": "",
+   "kind": "CŨ",
+   "hold": 5.4,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabrizio+Bracconeri+College+1990"
+   ],
+   "notes": "KHÔNG logo Mediaset/Canale 5.",
+   "downloaded": ""
+  },
+  {
+   "row": 92,
+   "scene": 92,
+   "scene_first": true,
+   "it": "Poi la scelta di cambiare tutto. Bracconeri si è trasferito in Sicilia,",
+   "vi": "Rồi anh chọn thay đổi tất cả. Bracconeri chuyển về Sicilia, tỉnh Trapani, để ở bên con trai bị tự kỷ. Chính anh đã kể chuyện này một cách công khai.",
+   "need": "STOCK phong cảnh Trapani",
+   "screen_text": "",
+   "kind": "STOCK",
+   "hold": 4.3,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Trapani+paesaggio"
+   ],
+   "notes": "⚠️ NHẠY CẢM: KHÔNG ảnh con trai, KHÔNG ảnh gia đình. Chỉ phong cảnh.",
+   "downloaded": ""
+  },
+  {
+   "row": 93,
+   "scene": 92,
+   "scene_first": false,
+   "it": "in provincia di Trapani, per stare accanto al figlio,",
+   "vi": "Rồi anh chọn thay đổi tất cả. Bracconeri chuyển về Sicilia, tỉnh Trapani, để ở bên con trai bị tự kỷ. Chính anh đã kể chuyện này một cách công khai.",
+   "need": "STOCK đồng quê Sicilia",
+   "screen_text": "",
+   "kind": "STOCK",
+   "hold": 4.3,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=campagna+Sicilia+Trapani"
+   ],
+   "notes": "⚠️ NHẠY CẢM: KHÔNG ảnh con trai, KHÔNG ảnh gia đình. Chỉ phong cảnh.",
+   "downloaded": ""
+  },
+  {
+   "row": 94,
+   "scene": 92,
+   "scene_first": false,
+   "it": "che ha l'autismo. Lo ha raccontato lui stesso, apertamente.",
+   "vi": "Rồi anh chọn thay đổi tất cả. Bracconeri chuyển về Sicilia, tỉnh Trapani, để ở bên con trai bị tự kỷ. Chính anh đã kể chuyện này một cách công khai.",
+   "need": "STOCK con đường nông thôn Sicilia lúc hoàng hôn",
+   "screen_text": "",
+   "kind": "STOCK",
+   "hold": 4.3,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=strada+campagna+Sicilia+tramonto"
+   ],
+   "notes": "⚠️ NHẠY CẢM: KHÔNG ảnh con trai, KHÔNG ảnh gia đình. Chỉ phong cảnh.",
+   "downloaded": ""
+  },
+  {
+   "row": 95,
+   "scene": 95,
+   "scene_first": true,
+   "it": "E proprio da lì è nato il suo ultimo lavoro.",
+   "vi": "Và chính từ đó công việc mới nhất của anh ra đời. Mùa hè 2026, Rai 2 phát sóng Lo Spazio dei Talenti: Bracconeri đi khắp nước Ý kể chuyện những người trẻ biến khó khăn thành sức mạnh.",
+   "need": "Bracconeri trong Lo Spazio dei Talenti",
+   "screen_text": "LO SPAZIO DEI TALENTI • RAI 2 • 2026",
+   "kind": "MỚI + STOCK",
+   "hold": 5.7,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabrizio+Bracconeri+Lo+spazio+dei+talenti"
+   ],
+   "notes": "KHÔNG logo Rai. KHÔNG ảnh người tham gia chương trình.",
+   "downloaded": ""
+  },
+  {
+   "row": 96,
+   "scene": 95,
+   "scene_first": false,
+   "it": "Nell'estate del 2026 Rai 2 ha mandato in onda Lo Spazio dei Talenti:",
+   "vi": "Và chính từ đó công việc mới nhất của anh ra đời. Mùa hè 2026, Rai 2 phát sóng Lo Spazio dei Talenti: Bracconeri đi khắp nước Ý kể chuyện những người trẻ biến khó khăn thành sức mạnh.",
+   "need": "Bracconeri ảnh 2026",
+   "screen_text": "",
+   "kind": "MỚI + STOCK",
+   "hold": 5.7,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabrizio+Bracconeri+2026"
+   ],
+   "notes": "KHÔNG logo Rai. KHÔNG ảnh người tham gia chương trình.",
+   "downloaded": ""
+  },
+  {
+   "row": 97,
+   "scene": 95,
+   "scene_first": false,
+   "it": "Bracconeri attraversa l'Italia per raccontare ragazzi che hanno trasformato una difficoltà in una forza.",
+   "vi": "Và chính từ đó công việc mới nhất của anh ra đời. Mùa hè 2026, Rai 2 phát sóng Lo Spazio dei Talenti: Bracconeri đi khắp nước Ý kể chuyện những người trẻ biến khó khăn thành sức mạnh.",
+   "need": "STOCK bản đồ Ý / hành trình",
+   "screen_text": "",
+   "kind": "MỚI + STOCK",
+   "hold": 5.7,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=mappa+Italia+viaggio"
+   ],
+   "notes": "KHÔNG logo Rai. KHÔNG ảnh người tham gia chương trình.",
+   "downloaded": ""
+  },
+  {
+   "row": 98,
+   "scene": 98,
+   "scene_first": true,
+   "it": "Il ragazzo che faceva ridere la Terza C, a sessantadue anni,",
+   "vi": "Cậu bạn từng làm cả lớp 3ª C cười, ở tuổi 62, đã trở thành người kể câu chuyện của người khác.",
+   "need": "Bracconeri ảnh gần đây",
+   "screen_text": "FABRIZIO BRACCONERI\nOGGI • 62 ANNI",
+   "kind": "MỚI",
+   "hold": 4.8,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabrizio+Bracconeri+oggi"
+   ],
+   "notes": "—",
+   "downloaded": ""
+  },
+  {
+   "row": 99,
+   "scene": 98,
+   "scene_first": false,
+   "it": "è diventato quello che racconta le storie degli altri.",
+   "vi": "Cậu bạn từng làm cả lớp 3ª C cười, ở tuổi 62, đã trở thành người kể câu chuyện của người khác.",
+   "need": "Bracconeri cười",
+   "screen_text": "",
+   "kind": "MỚI",
+   "hold": 4.8,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabrizio+Bracconeri+sorriso"
+   ],
+   "notes": "—",
+   "downloaded": ""
+  },
+  {
+   "row": 100,
+   "scene": 100,
+   "scene_first": true,
+   "it": "E adesso, un volto che negli",
+   "vi": "Và bây giờ, một gương mặt từng khiến cả nước Ý khóc trong thập niên 70.",
+   "need": "Cestiè hồi nhỏ",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 3.3,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Renato+Cesti%C3%A8+bambino"
+   ],
+   "notes": "—",
+   "downloaded": ""
+  },
+  {
+   "row": 101,
+   "scene": 100,
+   "scene_first": false,
+   "it": "anni Settanta faceva piangere l'Italia intera.",
+   "vi": "Và bây giờ, một gương mặt từng khiến cả nước Ý khóc trong thập niên 70.",
+   "need": "STOCK khăn tay, rạp phim cũ",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 3.3,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=fazzoletto+lacrime+cinema+vintage"
+   ],
+   "notes": "—",
+   "downloaded": ""
+  },
+  {
+   "row": 102,
+   "scene": 102,
+   "scene_first": true,
+   "it": "Massimo Conti, nella serie, era interpretato da Renato Cestiè.",
+   "vi": "Massimo Conti trong phim do Renato Cestiè đóng. Nhưng khi đến với lớp 3ª C, Renato Cestiè đã từng là một ngôi sao. Không, là ngôi sao nhí nổi tiếng nhất nước Ý.",
+   "need": "Cestiè vai Massimo trong phim",
+   "screen_text": "RENATO CESTIÈ\nMassimo Conti",
+   "kind": "CŨ",
+   "hold": 4.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Renato+Cesti%C3%A8+Massimo+Conti+I+ragazzi+della+terza+C"
+   ],
+   "notes": "⚠️ CC ghi «Cestier»: nghe lại phát âm.",
+   "downloaded": ""
+  },
+  {
+   "row": 103,
+   "scene": 102,
+   "scene_first": false,
+   "it": "Ma quando arrivò alla Terza C, Renato Cestiè era già stato una stella.",
+   "vi": "Massimo Conti trong phim do Renato Cestiè đóng. Nhưng khi đến với lớp 3ª C, Renato Cestiè đã từng là một ngôi sao. Không, là ngôi sao nhí nổi tiếng nhất nước Ý.",
+   "need": "Cestiè thập niên 80",
+   "screen_text": "",
+   "kind": "CŨ",
+   "hold": 4.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Renato+Cesti%C3%A8+anni+80"
+   ],
+   "notes": "⚠️ CC ghi «Cestier»: nghe lại phát âm.",
+   "downloaded": ""
+  },
+  {
+   "row": 104,
+   "scene": 102,
+   "scene_first": false,
+   "it": "Anzi: la stella bambina più famosa d'Italia.",
+   "vi": "Massimo Conti trong phim do Renato Cestiè đóng. Nhưng khi đến với lớp 3ª C, Renato Cestiè đã từng là một ngôi sao. Không, là ngôi sao nhí nổi tiếng nhất nước Ý.",
+   "need": "Cestiè ngôi sao nhí thập niên 70",
+   "screen_text": "",
+   "kind": "CŨ",
+   "hold": 4.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Renato+Cesti%C3%A8+bambino+anni+70"
+   ],
+   "notes": "⚠️ CC ghi «Cestier»: nghe lại phát âm.",
+   "downloaded": ""
+  },
+  {
+   "row": 105,
+   "scene": 105,
+   "scene_first": true,
+   "it": "Nato a Roma nel 1963, negli anni Settanta era il protagonista di quei",
+   "vi": "Sinh ở Roma năm 1963, những năm 70 cậu là vai chính của loại phim mà khán giả gọi là 'phim lấy nước mắt'. Nổi tiếng nhất là L'ultima neve di primavera, năm 1973. Kịch bản gần như luôn giống nhau: một đứa trẻ bị bỏ bê, một căn bệnh, và cái kết khiến người ta bước ra khỏi rạp với đôi mắt đỏ hoe.",
+   "need": "Cestiè hồi nhỏ, ảnh quảng bá phim",
+   "screen_text": "L'ULTIMA NEVE DI PRIMAVERA • 1973",
+   "kind": "CŨ + POSTER + STOCK",
+   "hold": 5.6,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Renato+Cesti%C3%A8+bambino+attore"
+   ],
+   "notes": "KHÔNG dùng cảnh đứa trẻ ốm/hấp hối.",
+   "downloaded": ""
+  },
+  {
+   "row": 106,
+   "scene": 105,
+   "scene_first": false,
+   "it": "film che il pubblico chiamava strappalacrime. Il più celebre è L'ultima neve di primavera,",
+   "vi": "Sinh ở Roma năm 1963, những năm 70 cậu là vai chính của loại phim mà khán giả gọi là 'phim lấy nước mắt'. Nổi tiếng nhất là L'ultima neve di primavera, năm 1973. Kịch bản gần như luôn giống nhau: một đứa trẻ bị bỏ bê, một căn bệnh, và cái kết khiến người ta bước ra khỏi rạp với đôi mắt đỏ hoe.",
+   "need": "Poster L'ultima neve di primavera (1973)",
+   "screen_text": "",
+   "kind": "CŨ + POSTER + STOCK",
+   "hold": 5.6,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=L%27ultima+neve+di+primavera+1973+locandina"
+   ],
+   "notes": "KHÔNG dùng cảnh đứa trẻ ốm/hấp hối.",
+   "downloaded": ""
+  },
+  {
+   "row": 107,
+   "scene": 105,
+   "scene_first": false,
+   "it": "del 1973. Il copione era quasi sempre lo stesso: un bambino trascurato, una malattia,",
+   "vi": "Sinh ở Roma năm 1963, những năm 70 cậu là vai chính của loại phim mà khán giả gọi là 'phim lấy nước mắt'. Nổi tiếng nhất là L'ultima neve di primavera, năm 1973. Kịch bản gần như luôn giống nhau: một đứa trẻ bị bỏ bê, một căn bệnh, và cái kết khiến người ta bước ra khỏi rạp với đôi mắt đỏ hoe.",
+   "need": "Cestiè trong L'ultima neve di primavera",
+   "screen_text": "",
+   "kind": "CŨ + POSTER + STOCK",
+   "hold": 5.6,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Renato+Cesti%C3%A8+L%27ultima+neve+di+primavera"
+   ],
+   "notes": "KHÔNG dùng cảnh đứa trẻ ốm/hấp hối.",
+   "downloaded": ""
+  },
+  {
+   "row": 108,
+   "scene": 105,
+   "scene_first": false,
+   "it": "e un finale che faceva uscire dal cinema con gli occhi rossi.",
+   "vi": "Sinh ở Roma năm 1963, những năm 70 cậu là vai chính của loại phim mà khán giả gọi là 'phim lấy nước mắt'. Nổi tiếng nhất là L'ultima neve di primavera, năm 1973. Kịch bản gần như luôn giống nhau: một đứa trẻ bị bỏ bê, một căn bệnh, và cái kết khiến người ta bước ra khỏi rạp với đôi mắt đỏ hoe.",
+   "need": "STOCK khán giả trong rạp thập niên 70",
+   "screen_text": "",
+   "kind": "CŨ + POSTER + STOCK",
+   "hold": 5.6,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=sala+cinema+anni+70+pubblico"
+   ],
+   "notes": "KHÔNG dùng cảnh đứa trẻ ốm/hấp hối.",
+   "downloaded": ""
+  },
+  {
+   "row": 109,
+   "scene": 109,
+   "scene_first": true,
+   "it": "Quei film ebbero un successo enorme, anche all'estero.",
+   "vi": "Những bộ phim ấy thành công vang dội, cả ở nước ngoài.",
+   "need": "STOCK poster phim cũ dán tường",
+   "screen_text": "",
+   "kind": "STOCK",
+   "hold": 4.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=locandine+cinema+anni+70+muro"
+   ],
+   "notes": "⚠️ Nghe lại ~8:57: CC ghi «Italian tre» trước câu, có thể là tiếng thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 110,
+   "scene": 110,
+   "scene_first": true,
+   "it": "Poi Renato cresce. E crescere, per un bambino prodigio,",
+   "vi": "Rồi Renato lớn lên. Và với một thần đồng, lớn lên luôn là phần khó nhất. Sau lớp 3ª C chỉ còn vài vai nữa. Giữa thập niên 90, Renato Cestiè đưa ra một quyết định mạnh tay: rời giới giải trí và mở một phòng gym ở Roma.",
+   "need": "Cestiè tuổi thiếu niên",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 5.0,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Renato+Cesti%C3%A8+ragazzo"
+   ],
+   "notes": "⚠️ Nghe lại ~9:02 và ~9:09: có thể có «quattro», «cinque» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 111,
+   "scene": 110,
+   "scene_first": false,
+   "it": "è sempre la parte più difficile. Dopo la Terza C arrivano pochi altri ruoli.",
+   "vi": "Rồi Renato lớn lên. Và với một thần đồng, lớn lên luôn là phần khó nhất. Sau lớp 3ª C chỉ còn vài vai nữa. Giữa thập niên 90, Renato Cestiè đưa ra một quyết định mạnh tay: rời giới giải trí và mở một phòng gym ở Roma.",
+   "need": "Cestiè thập niên 90",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 5.0,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Renato+Cesti%C3%A8+anni+90"
+   ],
+   "notes": "⚠️ Nghe lại ~9:02 và ~9:09: có thể có «quattro», «cinque» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 112,
+   "scene": 110,
+   "scene_first": false,
+   "it": "E a metà degli anni Novanta Renato Cestiè fa una scelta drastica:",
+   "vi": "Rồi Renato lớn lên. Và với một thần đồng, lớn lên luôn là phần khó nhất. Sau lớp 3ª C chỉ còn vài vai nữa. Giữa thập niên 90, Renato Cestiè đưa ra một quyết định mạnh tay: rời giới giải trí và mở một phòng gym ở Roma.",
+   "need": "STOCK phòng gym thập niên 90",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 5.0,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=palestra+anni+90+pesi"
+   ],
+   "notes": "⚠️ Nghe lại ~9:02 và ~9:09: có thể có «quattro», «cinque» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 113,
+   "scene": 110,
+   "scene_first": false,
+   "it": "lascia lo spettacolo e apre una palestra a Roma.",
+   "vi": "Rồi Renato lớn lên. Và với một thần đồng, lớn lên luôn là phần khó nhất. Sau lớp 3ª C chỉ còn vài vai nữa. Giữa thập niên 90, Renato Cestiè đưa ra một quyết định mạnh tay: rời giới giải trí và mở một phòng gym ở Roma.",
+   "need": "STOCK phòng gym ở Roma",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 5.0,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=palestra+Roma"
+   ],
+   "notes": "⚠️ Nghe lại ~9:02 và ~9:09: có thể có «quattro», «cinque» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 114,
+   "scene": 114,
+   "scene_first": true,
+   "it": "In seguito ha raccontato di aver detto basta anche per orgoglio,",
+   "vi": "Sau này anh kể rằng mình dừng lại một phần vì tự ái, và đã hối tiếc. Năm 2014 anh xuất hiện lại trên truyền hình, làm khách mời của Avanti un altro.",
+   "need": "Cestiè phỏng vấn",
+   "screen_text": "",
+   "kind": "MỚI + STOCK",
+   "hold": 4.2,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Renato+Cesti%C3%A8+intervista"
+   ],
+   "notes": "KHÔNG logo Mediaset.",
+   "downloaded": ""
+  },
+  {
+   "row": 115,
+   "scene": 114,
+   "scene_first": false,
+   "it": "e di essersene pentito. Nel 2014 è ricomparso in televisione,",
+   "vi": "Sau này anh kể rằng mình dừng lại một phần vì tự ái, và đã hối tiếc. Năm 2014 anh xuất hiện lại trên truyền hình, làm khách mời của Avanti un altro.",
+   "need": "Cestiè ở Avanti un altro (2014)",
+   "screen_text": "",
+   "kind": "MỚI + STOCK",
+   "hold": 4.2,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Renato+Cesti%C3%A8+Avanti+un+altro+2014"
+   ],
+   "notes": "KHÔNG logo Mediaset.",
+   "downloaded": ""
+  },
+  {
+   "row": 116,
+   "scene": 114,
+   "scene_first": false,
+   "it": "come ospite di Avanti un altro.",
+   "vi": "Sau này anh kể rằng mình dừng lại một phần vì tự ái, và đã hối tiếc. Năm 2014 anh xuất hiện lại trên truyền hình, làm khách mời của Avanti un altro.",
+   "need": "STOCK người đàn ông nhìn qua cửa sổ",
+   "screen_text": "",
+   "kind": "MỚI + STOCK",
+   "hold": 4.2,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=uomo+pensieroso+finestra"
+   ],
+   "notes": "KHÔNG logo Mediaset.",
+   "downloaded": ""
+  },
+  {
+   "row": 117,
+   "scene": 117,
+   "scene_first": true,
+   "it": "Oggi ha sessantatré anni. Il bambino che moriva alla fine",
+   "vi": "Hôm nay anh 63 tuổi. Cậu bé chết ở cuối mỗi bộ phim đã dành cả đời rèn luyện những cơ thể khỏe mạnh. Có người gọi đó là trớ trêu. Tôi gọi đó là sự phục thù ngọt ngào.",
+   "need": "Cestiè ảnh gần đây",
+   "screen_text": "RENATO CESTIÈ\nOGGI • 63 ANNI",
+   "kind": "MỚI + STOCK",
+   "hold": 5.3,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Renato+Cesti%C3%A8+oggi"
+   ],
+   "notes": "Ngừng 1 nhịp trước «Io la chiamo rivincita».",
+   "downloaded": ""
+  },
+  {
+   "row": 118,
+   "scene": 117,
+   "scene_first": false,
+   "it": "di ogni film ha passato la vita ad allenare corpi sani e forti.",
+   "vi": "Hôm nay anh 63 tuổi. Cậu bé chết ở cuối mỗi bộ phim đã dành cả đời rèn luyện những cơ thể khỏe mạnh. Có người gọi đó là trớ trêu. Tôi gọi đó là sự phục thù ngọt ngào.",
+   "need": "Cestiè ảnh khác gần đây",
+   "screen_text": "",
+   "kind": "MỚI + STOCK",
+   "hold": 5.3,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Renato+Cesti%C3%A8+2020"
+   ],
+   "notes": "Ngừng 1 nhịp trước «Io la chiamo rivincita».",
+   "downloaded": ""
+  },
+  {
+   "row": 119,
+   "scene": 117,
+   "scene_first": false,
+   "it": "Qualcuno la chiamerebbe ironia. Io la chiamo rivincita.",
+   "vi": "Hôm nay anh 63 tuổi. Cậu bé chết ở cuối mỗi bộ phim đã dành cả đời rèn luyện những cơ thể khỏe mạnh. Có người gọi đó là trớ trêu. Tôi gọi đó là sự phục thù ngọt ngào.",
+   "need": "STOCK tập luyện trong gym",
+   "screen_text": "",
+   "kind": "MỚI + STOCK",
+   "hold": 5.3,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=allenamento+palestra"
+   ],
+   "notes": "Ngừng 1 nhịp trước «Io la chiamo rivincita».",
+   "downloaded": ""
+  },
+  {
+   "row": 120,
+   "scene": 120,
+   "scene_first": true,
+   "it": "E arriviamo, finalmente, a Chicco.",
+   "vi": "Và cuối cùng, ta đến với Chicco. Cậu bạn mà ta đã bắt đầu câu chuyện.",
+   "need": "Chicco trong phim, ảnh đẹp nhất",
+   "screen_text": "",
+   "kind": "CŨ",
+   "hold": 3.4,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabio+Ferrari+Chicco+I+ragazzi+della+terza+C+scena"
+   ],
+   "notes": "—",
+   "downloaded": ""
+  },
+  {
+   "row": 121,
+   "scene": 120,
+   "scene_first": false,
+   "it": "Al ragazzo con cui abbiamo cominciato.",
+   "vi": "Và cuối cùng, ta đến với Chicco. Cậu bạn mà ta đã bắt đầu câu chuyện.",
+   "need": "Chicco cùng cả lớp",
+   "screen_text": "",
+   "kind": "CŨ",
+   "hold": 3.4,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Chicco+I+ragazzi+della+terza+C+classe"
+   ],
+   "notes": "—",
+   "downloaded": ""
+  },
+  {
+   "row": 122,
+   "scene": 122,
+   "scene_first": true,
+   "it": "Fabio Ferrari è nato a Roma il 14 ottobre 1959.",
+   "vi": "Fabio Ferrari sinh ở Roma ngày 14/10/1959. Và cái họ không phải ngẫu nhiên: bố anh là Paolo Ferrari, một trong những gương mặt kinh điển của truyền hình Ý, mất năm 2018.",
+   "need": "Fabio Ferrari hồi trẻ",
+   "screen_text": "FABIO FERRARI\nChicco",
+   "kind": "CŨ",
+   "hold": 5.1,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabio+Ferrari+attore+giovane"
+   ],
+   "notes": "Paolo Ferrari đã mất (2018): ảnh ông dùng màu bình thường, không cần đen trắng.",
+   "downloaded": ""
+  },
+  {
+   "row": 123,
+   "scene": 122,
+   "scene_first": false,
+   "it": "E il cognome non è un caso: suo padre era Paolo Ferrari,",
+   "vi": "Fabio Ferrari sinh ở Roma ngày 14/10/1959. Và cái họ không phải ngẫu nhiên: bố anh là Paolo Ferrari, một trong những gương mặt kinh điển của truyền hình Ý, mất năm 2018.",
+   "need": "Paolo Ferrari (bố) chân dung",
+   "screen_text": "",
+   "kind": "CŨ",
+   "hold": 5.1,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Paolo+Ferrari+attore"
+   ],
+   "notes": "Paolo Ferrari đã mất (2018): ảnh ông dùng màu bình thường, không cần đen trắng.",
+   "downloaded": ""
+  },
+  {
+   "row": 124,
+   "scene": 122,
+   "scene_first": false,
+   "it": "uno dei volti storici della televisione italiana, scomparso nel 2018.",
+   "vi": "Fabio Ferrari sinh ở Roma ngày 14/10/1959. Và cái họ không phải ngẫu nhiên: bố anh là Paolo Ferrari, một trong những gương mặt kinh điển của truyền hình Ý, mất năm 2018.",
+   "need": "Paolo Ferrari thời đỉnh cao truyền hình",
+   "screen_text": "",
+   "kind": "CŨ",
+   "hold": 5.1,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Paolo+Ferrari+televisione+anni+70"
+   ],
+   "notes": "Paolo Ferrari đã mất (2018): ảnh ông dùng màu bình thường, không cần đen trắng.",
+   "downloaded": ""
+  },
+  {
+   "row": 125,
+   "scene": 125,
+   "scene_first": true,
+   "it": "Crescere figlio d'arte non è mai semplice. Fabio ha raccontato un'infanzia agiata,",
+   "vi": "Làm con nhà nghệ sĩ chưa bao giờ dễ. Fabio kể về một tuổi thơ sung túc, nhưng cũng về sự vắng mặt của bố mẹ luôn bận diễn.",
+   "need": "Paolo Ferrari trên sân khấu kịch",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 4.8,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Paolo+Ferrari+teatro"
+   ],
+   "notes": "KHÔNG ảnh mẹ hay gia đình riêng của Fabio.",
+   "downloaded": ""
+  },
+  {
+   "row": 126,
+   "scene": 125,
+   "scene_first": false,
+   "it": "ma anche l'assenza di due genitori sempre in scena.",
+   "vi": "Làm con nhà nghệ sĩ chưa bao giờ dễ. Fabio kể về một tuổi thơ sung túc, nhưng cũng về sự vắng mặt của bố mẹ luôn bận diễn.",
+   "need": "STOCK hậu trường nhà hát, ghế trống",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 4.8,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=camerino+teatro+vuoto"
+   ],
+   "notes": "KHÔNG ảnh mẹ hay gia đình riêng của Fabio.",
+   "downloaded": ""
+  },
+  {
+   "row": 127,
+   "scene": 127,
+   "scene_first": true,
+   "it": "Poi arriva Chicco, e con lui la popolarità improvvisa.",
+   "vi": "Rồi Chicco đến, và cùng với nó là danh tiếng bất ngờ. Chính anh nhớ những con số chóng mặt: bảy, tám triệu khán giả.",
+   "need": "Fabio Ferrari khoảng 1988",
+   "screen_text": "7–8 MILIONI DI SPETTATORI",
+   "kind": "CŨ + STOCK",
+   "hold": 5.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabio+Ferrari+1988"
+   ],
+   "notes": "Số đếm nhảy lên tới 8.000.000.",
+   "downloaded": ""
+  },
+  {
+   "row": 128,
+   "scene": 127,
+   "scene_first": false,
+   "it": "Lui stesso ricorda numeri da capogiro: sette, otto milioni di spettatori.",
+   "vi": "Rồi Chicco đến, và cùng với nó là danh tiếng bất ngờ. Chính anh nhớ những con số chóng mặt: bảy, tám triệu khán giả.",
+   "need": "STOCK gia đình xem TV thập niên 80",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 5.9,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=famiglia+televisione+anni+80"
+   ],
+   "notes": "Số đếm nhảy lên tới 8.000.000.",
+   "downloaded": ""
+  },
+  {
+   "row": 129,
+   "scene": 129,
+   "scene_first": true,
+   "it": "Dopo la serie Fabio lavora al cinema, in televisione e soprattutto in teatro.",
+   "vi": "Sau phim, Fabio đóng điện ảnh, truyền hình và nhất là sân khấu kịch. Nhưng danh tiếng, như mọi diễn viên đều biết, không phải hợp đồng trọn đời.",
+   "need": "Ferrari trên sân khấu kịch",
+   "screen_text": "",
+   "kind": "CŨ",
+   "hold": 5.0,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabio+Ferrari+teatro"
+   ],
+   "notes": "—",
+   "downloaded": ""
+  },
+  {
+   "row": 130,
+   "scene": 129,
+   "scene_first": false,
+   "it": "Ma la fama, come sanno tutti gli attori, non è un contratto a vita.",
+   "vi": "Sau phim, Fabio đóng điện ảnh, truyền hình và nhất là sân khấu kịch. Nhưng danh tiếng, như mọi diễn viên đều biết, không phải hợp đồng trọn đời.",
+   "need": "Ferrari trong phim thập niên 90",
+   "screen_text": "",
+   "kind": "CŨ",
+   "hold": 5.0,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabio+Ferrari+film+anni+90"
+   ],
+   "notes": "—",
+   "downloaded": ""
+  },
+  {
+   "row": 131,
+   "scene": 131,
+   "scene_first": true,
+   "it": "Arriva il Covid. I teatri chiudono. Fabio Ferrari ha raccontato di essere rimasto",
+   "vi": "Covid đến. Nhà hát đóng cửa. Fabio Ferrari kể anh đã khoảng mười tám tháng không có việc diễn. Và anh làm điều mà bao người bình thường làm: xắn tay áo lên. Khoảng một năm, anh làm pha chế.",
+   "need": "STOCK nhà hát đóng cửa",
+   "screen_text": "",
+   "kind": "STOCK",
+   "hold": 5.4,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=teatro+chiuso+covid"
+   ],
+   "notes": "Không dùng ảnh Ferrari đứng quầy nếu không có nguồn rõ ràng.",
+   "downloaded": ""
+  },
+  {
+   "row": 132,
+   "scene": 131,
+   "scene_first": false,
+   "it": "circa diciotto mesi senza lavorare come attore. E allora fa quello che fanno tante persone normali:",
+   "vi": "Covid đến. Nhà hát đóng cửa. Fabio Ferrari kể anh đã khoảng mười tám tháng không có việc diễn. Và anh làm điều mà bao người bình thường làm: xắn tay áo lên. Khoảng một năm, anh làm pha chế.",
+   "need": "STOCK pha chế cocktail (không rõ mặt)",
+   "screen_text": "",
+   "kind": "STOCK",
+   "hold": 5.4,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=barman+cocktail+mani"
+   ],
+   "notes": "Không dùng ảnh Ferrari đứng quầy nếu không có nguồn rõ ràng.",
+   "downloaded": ""
+  },
+  {
+   "row": 133,
+   "scene": 131,
+   "scene_first": false,
+   "it": "si rimbocca le maniche. Per circa un anno lavora come barman.",
+   "vi": "Covid đến. Nhà hát đóng cửa. Fabio Ferrari kể anh đã khoảng mười tám tháng không có việc diễn. Và anh làm điều mà bao người bình thường làm: xắn tay áo lên. Khoảng một năm, anh làm pha chế.",
+   "need": "STOCK quầy bar buổi tối",
+   "screen_text": "",
+   "kind": "STOCK",
+   "hold": 5.4,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=bancone+bar+sera"
+   ],
+   "notes": "Không dùng ảnh Ferrari đứng quầy nếu không có nguồn rõ ràng.",
+   "downloaded": ""
+  },
+  {
+   "row": 134,
+   "scene": 134,
+   "scene_first": true,
+   "it": "Nello stesso periodo gli arriva una proposta che avrebbe potuto riportarlo in prima serata:",
+   "vi": "Cùng thời gian đó, anh nhận một lời mời có thể đưa anh trở lại giờ vàng: L'Isola dei Famosi. Anh từ chối. Anh giải thích rằng mình cảm thấy bị đối xử như một cậu nhóc, và điều kiện đưa ra không thuyết phục anh chút nào.",
+   "need": "STOCK đảo nhiệt đới",
+   "screen_text": "",
+   "kind": "STOCK + MỚI",
+   "hold": 5.8,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=isola+tropicale+spiaggia"
+   ],
+   "notes": "KHÔNG logo L'Isola dei Famosi/Mediaset. Ngừng 1 nhịp trước «Lui rifiuta».",
+   "downloaded": ""
+  },
+  {
+   "row": 135,
+   "scene": 134,
+   "scene_first": false,
+   "it": "L'Isola dei Famosi. Lui rifiuta. Ha spiegato che si era sentito",
+   "vi": "Cùng thời gian đó, anh nhận một lời mời có thể đưa anh trở lại giờ vàng: L'Isola dei Famosi. Anh từ chối. Anh giải thích rằng mình cảm thấy bị đối xử như một cậu nhóc, và điều kiện đưa ra không thuyết phục anh chút nào.",
+   "need": "Ferrari ảnh phỏng vấn 2025",
+   "screen_text": "",
+   "kind": "STOCK + MỚI",
+   "hold": 5.8,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabio+Ferrari+intervista+2025"
+   ],
+   "notes": "KHÔNG logo L'Isola dei Famosi/Mediaset. Ngừng 1 nhịp trước «Lui rifiuta».",
+   "downloaded": ""
+  },
+  {
+   "row": 136,
+   "scene": 134,
+   "scene_first": false,
+   "it": "trattato come un ragazzino, e che le condizioni offerte non lo convincevano affatto.",
+   "vi": "Cùng thời gian đó, anh nhận một lời mời có thể đưa anh trở lại giờ vàng: L'Isola dei Famosi. Anh từ chối. Anh giải thích rằng mình cảm thấy bị đối xử như một cậu nhóc, và điều kiện đưa ra không thuyết phục anh chút nào.",
+   "need": "STOCK vé tàu cũ",
+   "screen_text": "",
+   "kind": "STOCK + MỚI",
+   "hold": 5.8,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=biglietto+treno+vecchio"
+   ],
+   "notes": "KHÔNG logo L'Isola dei Famosi/Mediaset. Ngừng 1 nhịp trước «Lui rifiuta».",
+   "downloaded": ""
+  },
+  {
+   "row": 137,
+   "scene": 137,
+   "scene_first": true,
+   "it": "E oggi? Oggi Fabio Ferrari ha sessantasette anni,",
+   "vi": "Còn hôm nay? Hôm nay Fabio Ferrari 67 tuổi, và đã tìm thấy một sân khấu mà năm 1987 không ai tưởng tượng nổi: mạng xã hội. Video Instagram của anh đạt hàng triệu lượt xem. Anh đi diễn khắp nơi, và nói công khai về đức tin của mình: ở Assisi, trước khán giả, anh đã mời mọi người quay lại nhà thờ dự lễ.",
+   "need": "Ferrari ảnh 2025",
+   "screen_text": "FABIO FERRARI\nOGGI • 67 ANNI",
+   "kind": "MỚI + STOCK",
+   "hold": 5.1,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabio+Ferrari+2025"
+   ],
+   "notes": "⚠️ KHÔNG dùng ảnh/clip có nội dung chính trị từ Instagram của ông. ⚠️ Nghe lại ~11:43: có thể có «ciao» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 138,
+   "scene": 137,
+   "scene_first": false,
+   "it": "e ha trovato un palcoscenico che nel 1987 nessuno poteva immaginare: i social.",
+   "vi": "Còn hôm nay? Hôm nay Fabio Ferrari 67 tuổi, và đã tìm thấy một sân khấu mà năm 1987 không ai tưởng tượng nổi: mạng xã hội. Video Instagram của anh đạt hàng triệu lượt xem. Anh đi diễn khắp nơi, và nói công khai về đức tin của mình: ở Assisi, trước khán giả, anh đã mời mọi người quay lại nhà thờ dự lễ.",
+   "need": "Ferrari ảnh từ Instagram cá nhân (ảnh trung tính)",
+   "screen_text": "",
+   "kind": "MỚI + STOCK",
+   "hold": 5.1,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabio+Ferrari+Instagram"
+   ],
+   "notes": "⚠️ KHÔNG dùng ảnh/clip có nội dung chính trị từ Instagram của ông. ⚠️ Nghe lại ~11:43: có thể có «ciao» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 139,
+   "scene": 137,
+   "scene_first": false,
+   "it": "I suoi video su Instagram arrivano a milioni di visualizzazioni.",
+   "vi": "Còn hôm nay? Hôm nay Fabio Ferrari 67 tuổi, và đã tìm thấy một sân khấu mà năm 1987 không ai tưởng tượng nổi: mạng xã hội. Video Instagram của anh đạt hàng triệu lượt xem. Anh đi diễn khắp nơi, và nói công khai về đức tin của mình: ở Assisi, trước khán giả, anh đã mời mọi người quay lại nhà thờ dự lễ.",
+   "need": "Ferrari trên sân khấu gần đây",
+   "screen_text": "",
+   "kind": "MỚI + STOCK",
+   "hold": 5.1,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabio+Ferrari+spettacolo+2025"
+   ],
+   "notes": "⚠️ KHÔNG dùng ảnh/clip có nội dung chính trị từ Instagram của ông. ⚠️ Nghe lại ~11:43: có thể có «ciao» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 140,
+   "scene": 137,
+   "scene_first": false,
+   "it": "Porta in giro i suoi spettacoli, e parla apertamente della sua fede: ad Assisi,",
+   "vi": "Còn hôm nay? Hôm nay Fabio Ferrari 67 tuổi, và đã tìm thấy một sân khấu mà năm 1987 không ai tưởng tượng nổi: mạng xã hội. Video Instagram của anh đạt hàng triệu lượt xem. Anh đi diễn khắp nơi, và nói công khai về đức tin của mình: ở Assisi, trước khán giả, anh đã mời mọi người quay lại nhà thờ dự lễ.",
+   "need": "STOCK Vương cung thánh đường Assisi",
+   "screen_text": "",
+   "kind": "MỚI + STOCK",
+   "hold": 5.1,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Assisi+basilica+San+Francesco"
+   ],
+   "notes": "⚠️ KHÔNG dùng ảnh/clip có nội dung chính trị từ Instagram của ông. ⚠️ Nghe lại ~11:43: có thể có «ciao» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 141,
+   "scene": 137,
+   "scene_first": false,
+   "it": "davanti al pubblico, ha invitato tutti a tornare a messa.",
+   "vi": "Còn hôm nay? Hôm nay Fabio Ferrari 67 tuổi, và đã tìm thấy một sân khấu mà năm 1987 không ai tưởng tượng nổi: mạng xã hội. Video Instagram của anh đạt hàng triệu lượt xem. Anh đi diễn khắp nơi, và nói công khai về đức tin của mình: ở Assisi, trước khán giả, anh đã mời mọi người quay lại nhà thờ dự lễ.",
+   "need": "Ferrari ở Assisi",
+   "screen_text": "",
+   "kind": "MỚI + STOCK",
+   "hold": 5.1,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabio+Ferrari+Assisi"
+   ],
+   "notes": "⚠️ KHÔNG dùng ảnh/clip có nội dung chính trị từ Instagram của ông. ⚠️ Nghe lại ~11:43: có thể có «ciao» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 142,
+   "scene": 142,
+   "scene_first": true,
+   "it": "Allora, torniamo alla domanda dell'inizio. Il ragazzo più popolare d'Italia che finisce dietro un bancone:",
+   "vi": "Vậy, quay lại câu hỏi ban đầu. Chàng trai nổi tiếng nhất nước Ý rồi đứng sau quầy bar: đó có phải là một cú ngã? Tôi nghĩ là không. Tôi nghĩ đó cũng chính là điều đã xảy ra với cả lớp 3ª C.",
+   "need": "Ferrari cận mặt, ảnh gần đây",
+   "screen_text": "È UNA CADUTA?",
+   "kind": "MỚI + STOCK + CŨ",
+   "hold": 5.7,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabio+Ferrari+primo+piano"
+   ],
+   "notes": "⚠️ Nghe lại ~11:51: CC ghi «no Italian» trước «Io credo di no»; ~12:00: «ciao» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 143,
+   "scene": 142,
+   "scene_first": false,
+   "it": "è una caduta? Io credo di no.",
+   "vi": "Vậy, quay lại câu hỏi ban đầu. Chàng trai nổi tiếng nhất nước Ý rồi đứng sau quầy bar: đó có phải là một cú ngã? Tôi nghĩ là không. Tôi nghĩ đó cũng chính là điều đã xảy ra với cả lớp 3ª C.",
+   "need": "STOCK quầy bar ánh đèn ấm",
+   "screen_text": "",
+   "kind": "MỚI + STOCK + CŨ",
+   "hold": 5.7,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=bancone+bar+luce+calda"
+   ],
+   "notes": "⚠️ Nghe lại ~11:51: CC ghi «no Italian» trước «Io credo di no»; ~12:00: «ciao» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 144,
+   "scene": 142,
+   "scene_first": false,
+   "it": "Credo che sia la stessa cosa che è successa a tutta la Terza C.",
+   "vi": "Vậy, quay lại câu hỏi ban đầu. Chàng trai nổi tiếng nhất nước Ý rồi đứng sau quầy bar: đó có phải là một cú ngã? Tôi nghĩ là không. Tôi nghĩ đó cũng chính là điều đã xảy ra với cả lớp 3ª C.",
+   "need": "Ảnh cả lớp 3ª C",
+   "screen_text": "",
+   "kind": "MỚI + STOCK + CŨ",
+   "hold": 5.7,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=I+ragazzi+della+terza+C+cast+foto+di+classe"
+   ],
+   "notes": "⚠️ Nghe lại ~11:51: CC ghi «no Italian» trước «Io credo di no»; ~12:00: «ciao» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 145,
+   "scene": 145,
+   "scene_first": true,
+   "it": "Una se n'è andata per scelta, e non è più tornata.",
+   "vi": "Một người ra đi vì tự chọn, và không quay lại. Một người đổi nghề để giúp trẻ em. Một người mở phòng gym. Một người kể về nước Ý không chịu khuất phục. Còn Chicco, khi hết việc, đã đeo tạp dề mà không hề xấu hổ.",
+   "need": "Sharon (ảnh thời phim)",
+   "screen_text": "",
+   "kind": "GHÉP MỚI",
+   "hold": 3.7,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Sharon+Gusberti+Sharon+Zampetti+I+ragazzi+della+terza+C"
+   ],
+   "notes": "Mỗi ảnh hiện đúng lúc đọc câu về người đó (~3,5 giây).",
+   "downloaded": ""
+  },
+  {
+   "row": 146,
+   "scene": 145,
+   "scene_first": false,
+   "it": "Una ha cambiato mestiere per aiutare i bambini.",
+   "vi": "Một người ra đi vì tự chọn, và không quay lại. Một người đổi nghề để giúp trẻ em. Một người mở phòng gym. Một người kể về nước Ý không chịu khuất phục. Còn Chicco, khi hết việc, đã đeo tạp dề mà không hề xấu hổ.",
+   "need": "Elmi (ảnh mới nhất có được)",
+   "screen_text": "",
+   "kind": "GHÉP MỚI",
+   "hold": 3.7,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Nicoletta+Elmi+oggi"
+   ],
+   "notes": "Mỗi ảnh hiện đúng lúc đọc câu về người đó (~3,5 giây).",
+   "downloaded": ""
+  },
+  {
+   "row": 147,
+   "scene": 145,
+   "scene_first": false,
+   "it": "Uno ha aperto una palestra.",
+   "vi": "Một người ra đi vì tự chọn, và không quay lại. Một người đổi nghề để giúp trẻ em. Một người mở phòng gym. Một người kể về nước Ý không chịu khuất phục. Còn Chicco, khi hết việc, đã đeo tạp dề mà không hề xấu hổ.",
+   "need": "Cestiè hôm nay",
+   "screen_text": "",
+   "kind": "GHÉP MỚI",
+   "hold": 3.7,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Renato+Cesti%C3%A8+oggi"
+   ],
+   "notes": "Mỗi ảnh hiện đúng lúc đọc câu về người đó (~3,5 giây).",
+   "downloaded": ""
+  },
+  {
+   "row": 148,
+   "scene": 145,
+   "scene_first": false,
+   "it": "Uno racconta l'Italia che non si arrende. E Chicco, quando il lavoro è finito,",
+   "vi": "Một người ra đi vì tự chọn, và không quay lại. Một người đổi nghề để giúp trẻ em. Một người mở phòng gym. Một người kể về nước Ý không chịu khuất phục. Còn Chicco, khi hết việc, đã đeo tạp dề mà không hề xấu hổ.",
+   "need": "Bracconeri hôm nay",
+   "screen_text": "",
+   "kind": "GHÉP MỚI",
+   "hold": 3.7,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabrizio+Bracconeri+oggi"
+   ],
+   "notes": "Mỗi ảnh hiện đúng lúc đọc câu về người đó (~3,5 giây).",
+   "downloaded": ""
+  },
+  {
+   "row": 149,
+   "scene": 145,
+   "scene_first": false,
+   "it": "si è messo un grembiule senza vergognarsi.",
+   "vi": "Một người ra đi vì tự chọn, và không quay lại. Một người đổi nghề để giúp trẻ em. Một người mở phòng gym. Một người kể về nước Ý không chịu khuất phục. Còn Chicco, khi hết việc, đã đeo tạp dề mà không hề xấu hổ.",
+   "need": "Ferrari hôm nay",
+   "screen_text": "",
+   "kind": "GHÉP MỚI",
+   "hold": 3.7,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabio+Ferrari+2025"
+   ],
+   "notes": "Mỗi ảnh hiện đúng lúc đọc câu về người đó (~3,5 giây).",
+   "downloaded": ""
+  },
+  {
+   "row": 150,
+   "scene": 150,
+   "scene_first": true,
+   "it": "Nessuno di loro è rimasto fermo all'ultima campanella.",
+   "vi": "Không ai trong số họ đứng yên ở tiếng chuông cuối cùng.",
+   "need": "STOCK chuông trường",
+   "screen_text": "",
+   "kind": "STOCK",
+   "hold": 5.4,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=campanella+scuola+vintage"
+   ],
+   "notes": "⚠️ Nghe lại ~12:18: có thể có «due» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 151,
+   "scene": 151,
+   "scene_first": true,
+   "it": "C'è poi un dettaglio che pochi ricordano. Tra chi ha inventato la serie,",
+   "vi": "Còn một chi tiết ít người nhớ. Trong số những người tạo ra bộ phim, cùng đạo diễn Claudio Risi, có một Federico Moccia còn trẻ.",
+   "need": "Federico Moccia hồi trẻ",
+   "screen_text": "",
+   "kind": "CŨ",
+   "hold": 5.2,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Federico+Moccia+giovane"
+   ],
+   "notes": "⚠️ Nghe lại ~12:24: có thể có «tre» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 152,
+   "scene": 151,
+   "scene_first": false,
+   "it": "insieme al regista Claudio Risi, c'era un giovane Federico Moccia.",
+   "vi": "Còn một chi tiết ít người nhớ. Trong số những người tạo ra bộ phim, cùng đạo diễn Claudio Risi, có một Federico Moccia còn trẻ.",
+   "need": "Claudio Risi",
+   "screen_text": "",
+   "kind": "CŨ",
+   "hold": 5.2,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Claudio+Risi+regista"
+   ],
+   "notes": "⚠️ Nghe lại ~12:24: có thể có «tre» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 153,
+   "scene": 153,
+   "scene_first": true,
+   "it": "Qualche anno dopo scrisse un romanzo che diversi editori rifiutarono,",
+   "vi": "Vài năm sau anh viết một cuốn tiểu thuyết bị nhiều nhà xuất bản từ chối, và chỉ in được ít bản. Tên sách là Tre metri sopra il cielo. Mười hai năm sau nó mới thành hiện tượng, và sau đó các cặp tình nhân treo kín ổ khóa lên cầu Ponte Milvio.",
+   "need": "Federico Moccia",
+   "screen_text": "TRE METRI SOPRA IL CIELO",
+   "kind": "MỚI + STOCK",
+   "hold": 5.0,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Federico+Moccia+scrittore"
+   ],
+   "notes": "KHÔNG dùng cảnh phim Tre metri sopra il cielo.",
+   "downloaded": ""
+  },
+  {
+   "row": 154,
+   "scene": 153,
+   "scene_first": false,
+   "it": "e che uscì in poche copie. Si intitolava Tre metri sopra il cielo.",
+   "vi": "Vài năm sau anh viết một cuốn tiểu thuyết bị nhiều nhà xuất bản từ chối, và chỉ in được ít bản. Tên sách là Tre metri sopra il cielo. Mười hai năm sau nó mới thành hiện tượng, và sau đó các cặp tình nhân treo kín ổ khóa lên cầu Ponte Milvio.",
+   "need": "Bìa sách Tre metri sopra il cielo",
+   "screen_text": "",
+   "kind": "MỚI + STOCK",
+   "hold": 5.0,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Tre+metri+sopra+il+cielo+libro+copertina"
+   ],
+   "notes": "KHÔNG dùng cảnh phim Tre metri sopra il cielo.",
+   "downloaded": ""
+  },
+  {
+   "row": 155,
+   "scene": 153,
+   "scene_first": false,
+   "it": "Diventò un caso solo dodici anni più tardi,",
+   "vi": "Vài năm sau anh viết một cuốn tiểu thuyết bị nhiều nhà xuất bản từ chối, và chỉ in được ít bản. Tên sách là Tre metri sopra il cielo. Mười hai năm sau nó mới thành hiện tượng, và sau đó các cặp tình nhân treo kín ổ khóa lên cầu Ponte Milvio.",
+   "need": "Ổ khóa tình yêu trên cầu Ponte Milvio",
+   "screen_text": "",
+   "kind": "MỚI + STOCK",
+   "hold": 5.0,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=lucchetti+Ponte+Milvio"
+   ],
+   "notes": "KHÔNG dùng cảnh phim Tre metri sopra il cielo.",
+   "downloaded": ""
+  },
+  {
+   "row": 156,
+   "scene": 153,
+   "scene_first": false,
+   "it": "e dopo di lui gli innamorati hanno riempito di lucchetti Ponte Milvio.",
+   "vi": "Vài năm sau anh viết một cuốn tiểu thuyết bị nhiều nhà xuất bản từ chối, và chỉ in được ít bản. Tên sách là Tre metri sopra il cielo. Mười hai năm sau nó mới thành hiện tượng, và sau đó các cặp tình nhân treo kín ổ khóa lên cầu Ponte Milvio.",
+   "need": "STOCK ổ khóa trên cầu",
+   "screen_text": "",
+   "kind": "MỚI + STOCK",
+   "hold": 5.0,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=lucchetti+amore+ponte"
+   ],
+   "notes": "KHÔNG dùng cảnh phim Tre metri sopra il cielo.",
+   "downloaded": ""
+  },
+  {
+   "row": 157,
+   "scene": 157,
+   "scene_first": true,
+   "it": "Insomma, da quella classe del Leopardi sono uscite più",
+   "vi": "Tóm lại, từ lớp học trường Leopardi ấy đã có nhiều câu chuyện hơn tất cả những gì truyền hình từng kể.",
+   "need": "Ảnh cả lớp, góc khác",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 4.3,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=I+ragazzi+della+terza+C+cast"
+   ],
+   "notes": "Fade chậm.",
+   "downloaded": ""
+  },
+  {
+   "row": 158,
+   "scene": 157,
+   "scene_first": false,
+   "it": "storie di quante ne abbia mai raccontate la televisione.",
+   "vi": "Tóm lại, từ lớp học trường Leopardi ấy đã có nhiều câu chuyện hơn tất cả những gì truyền hình từng kể.",
+   "need": "STOCK lớp học trống lúc hoàng hôn",
+   "screen_text": "",
+   "kind": "CŨ + STOCK",
+   "hold": 4.3,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=aula+vuota+tramonto"
+   ],
+   "notes": "Fade chậm.",
+   "downloaded": ""
+  },
+  {
+   "row": 159,
+   "scene": 159,
+   "scene_first": true,
+   "it": "Si è parlato più volte di un ritorno dei ragazzi della Terza C.",
+   "vi": "Người ta đã nhiều lần nói về việc lớp 3ª C tái hợp. Năm 2016 Bracconeri còn công bố một vở kịch cùng Moccia. Nhưng đến nay, tôi chưa tìm thấy xác nhận rằng sự trở lại ấy từng được diễn. Nếu bạn biết gì, hãy viết cho tôi.",
+   "need": "Bracconeri và Moccia (2016)",
+   "screen_text": "RITORNO? NESSUNA CONFERMA",
+   "kind": "MỚI + STOCK",
+   "hold": 5.0,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabrizio+Bracconeri+Federico+Moccia"
+   ],
+   "notes": "—",
+   "downloaded": ""
+  },
+  {
+   "row": 160,
+   "scene": 159,
+   "scene_first": false,
+   "it": "Nel 2016 Bracconeri annunciò perfino uno spettacolo teatrale insieme a Moccia.",
+   "vi": "Người ta đã nhiều lần nói về việc lớp 3ª C tái hợp. Năm 2016 Bracconeri còn công bố một vở kịch cùng Moccia. Nhưng đến nay, tôi chưa tìm thấy xác nhận rằng sự trở lại ấy từng được diễn. Nếu bạn biết gì, hãy viết cho tôi.",
+   "need": "STOCK sân khấu kịch đèn sáng",
+   "screen_text": "",
+   "kind": "MỚI + STOCK",
+   "hold": 5.0,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=teatro+palco+luci"
+   ],
+   "notes": "—",
+   "downloaded": ""
+  },
+  {
+   "row": 161,
+   "scene": 159,
+   "scene_first": false,
+   "it": "Io però, a oggi, non ho trovato conferme che quel",
+   "vi": "Người ta đã nhiều lần nói về việc lớp 3ª C tái hợp. Năm 2016 Bracconeri còn công bố một vở kịch cùng Moccia. Nhưng đến nay, tôi chưa tìm thấy xác nhận rằng sự trở lại ấy từng được diễn. Nếu bạn biết gì, hãy viết cho tôi.",
+   "need": "STOCK ghế nhà hát trống",
+   "screen_text": "",
+   "kind": "MỚI + STOCK",
+   "hold": 5.0,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=poltrone+teatro+vuote"
+   ],
+   "notes": "—",
+   "downloaded": ""
+  },
+  {
+   "row": 162,
+   "scene": 159,
+   "scene_first": false,
+   "it": "ritorno sia mai andato in scena. Se voi ne sapete qualcosa, scrivetemelo.",
+   "vi": "Người ta đã nhiều lần nói về việc lớp 3ª C tái hợp. Năm 2016 Bracconeri còn công bố một vở kịch cùng Moccia. Nhưng đến nay, tôi chưa tìm thấy xác nhận rằng sự trở lại ấy từng được diễn. Nếu bạn biết gì, hãy viết cho tôi.",
+   "need": "STOCK dấu hỏi trên bảng đen",
+   "screen_text": "",
+   "kind": "MỚI + STOCK",
+   "hold": 5.0,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=punto+interrogativo+lavagna"
+   ],
+   "notes": "—",
+   "downloaded": ""
+  },
+  {
+   "row": 163,
+   "scene": 163,
+   "scene_first": true,
+   "it": "E rispondete anche alla domanda di prima:",
+   "vi": "Và hãy trả lời câu hỏi lúc đầu: trong lớp ấy, bạn là ai? Chicco, Sacchi, Benedetta, hay Sharon?",
+   "need": "Chicco (Fabio Ferrari)",
+   "screen_text": "CHICCO? SACCHI? BENEDETTA? SHARON?",
+   "kind": "DÙNG LẠI",
+   "hold": 2.5,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabio+Ferrari+Chicco+I+ragazzi+della+terza+C"
+   ],
+   "notes": "Dùng lại ảnh ở cảnh có lời: «Io sono andato a cercarli, uno per…». ⚠️ Nghe lại ~13:23: có thể có «grazie» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 164,
+   "scene": 163,
+   "scene_first": false,
+   "it": "in quella classe,",
+   "vi": "Và hãy trả lời câu hỏi lúc đầu: trong lớp ấy, bạn là ai? Chicco, Sacchi, Benedetta, hay Sharon?",
+   "need": "Bruno Sacchi (Fabrizio Bracconeri)",
+   "screen_text": "",
+   "kind": "DÙNG LẠI",
+   "hold": 2.5,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Fabrizio+Bracconeri+Bruno+Sacchi+I+ragazzi+della+terza+C"
+   ],
+   "notes": "Dùng lại ảnh ở cảnh có lời: «Io sono andato a cercarli, uno per…». ⚠️ Nghe lại ~13:23: có thể có «grazie» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 165,
+   "scene": 163,
+   "scene_first": false,
+   "it": "voi chi eravate? Chicco,",
+   "vi": "Và hãy trả lời câu hỏi lúc đầu: trong lớp ấy, bạn là ai? Chicco, Sacchi, Benedetta, hay Sharon?",
+   "need": "Benedetta (Nicoletta Elmi)",
+   "screen_text": "",
+   "kind": "DÙNG LẠI",
+   "hold": 2.5,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Nicoletta+Elmi+Benedetta+I+ragazzi+della+terza+C"
+   ],
+   "notes": "Dùng lại ảnh ở cảnh có lời: «Io sono andato a cercarli, uno per…». ⚠️ Nghe lại ~13:23: có thể có «grazie» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 166,
+   "scene": 163,
+   "scene_first": false,
+   "it": "Sacchi, Benedetta, o Sharon?",
+   "vi": "Và hãy trả lời câu hỏi lúc đầu: trong lớp ấy, bạn là ai? Chicco, Sacchi, Benedetta, hay Sharon?",
+   "need": "Sharon (Sharon Gusberti)",
+   "screen_text": "",
+   "kind": "DÙNG LẠI",
+   "hold": 2.5,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=Sharon+Gusberti+Sharon+Zampetti+I+ragazzi+della+terza+C"
+   ],
+   "notes": "Dùng lại ảnh ở cảnh có lời: «Io sono andato a cercarli, uno per…». ⚠️ Nghe lại ~13:23: có thể có «grazie» thừa.",
+   "downloaded": ""
+  },
+  {
+   "row": 167,
+   "scene": 167,
+   "scene_first": true,
+   "it": "Se questo viaggio tra i banchi vi è piaciuto,",
+   "vi": "Nếu chuyến đi giữa những dãy bàn này làm bạn thích, hãy đăng ký Dopo i Titoli di Coda. Lần sau ta mở một bộ phim khác, và một cuốn album kỷ niệm khác. Cảm ơn vì đã ở lại đến cuối. Hẹn gặp lại.",
+   "need": "Ảnh cả lớp 3ª C trong phim",
+   "screen_text": "ISCRIVITI • DOPO I TITOLI DI CODA",
+   "kind": "DÙNG LẠI",
+   "hold": 5.6,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=I+ragazzi+della+terza+C+cast+foto+di+classe"
+   ],
+   "notes": "Dùng lại ảnh ở cảnh có lời: «Gennaio 1987. Su Italia 1 suona la…». Dùng lại ảnh cả lớp (cảnh 1), làm mờ, nút đăng ký. Giữ 20 giây cuối cho end screen. ⚠️ Nghe lại ~13:33 «grazie ciao» và ~13:46 «grazie grazie».",
+   "downloaded": ""
+  },
+  {
+   "row": 168,
+   "scene": 167,
+   "scene_first": false,
+   "it": "iscrivetevi a Dopo i Titoli di Coda. La prossima volta apriamo un'altra fiction, e un altro album di ricordi.",
+   "vi": "Nếu chuyến đi giữa những dãy bàn này làm bạn thích, hãy đăng ký Dopo i Titoli di Coda. Lần sau ta mở một bộ phim khác, và một cuốn album kỷ niệm khác. Cảm ơn vì đã ở lại đến cuối. Hẹn gặp lại.",
+   "need": "STOCK lớp học thập niên 80, bàn gỗ",
+   "screen_text": "",
+   "kind": "DÙNG LẠI",
+   "hold": 5.6,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=aula+scuola+anni+80+banchi"
+   ],
+   "notes": "Dùng lại ảnh ở cảnh có lời: «Gennaio 1987. Su Italia 1 suona la…». Dùng lại ảnh cả lớp (cảnh 1), làm mờ, nút đăng ký. Giữ 20 giây cuối cho end screen. ⚠️ Nghe lại ~13:33 «grazie ciao» và ~13:46 «grazie grazie».",
+   "downloaded": ""
+  },
+  {
+   "row": 169,
+   "scene": 167,
+   "scene_first": false,
+   "it": "Grazie per essere rimasti fino alla fine. Alla prossima.",
+   "vi": "Nếu chuyến đi giữa những dãy bàn này làm bạn thích, hãy đăng ký Dopo i Titoli di Coda. Lần sau ta mở một bộ phim khác, và một cuốn album kỷ niệm khác. Cảm ơn vì đã ở lại đến cuối. Hẹn gặp lại.",
+   "need": "STOCK chuông trường cổ",
+   "screen_text": "",
+   "kind": "DÙNG LẠI",
+   "hold": 5.6,
+   "count": 1,
+   "links": [
+    "https://www.google.com/search?udm=2&q=campanella+scuola+vintage"
+   ],
+   "notes": "Dùng lại ảnh ở cảnh có lời: «Gennaio 1987. Su Italia 1 suona la…». Dùng lại ảnh cả lớp (cảnh 1), làm mờ, nút đăng ký. Giữ 20 giây cuối cho end screen. ⚠️ Nghe lại ~13:33 «grazie ciao» và ~13:46 «grazie grazie».",
+   "downloaded": ""
+  }
+ ],
+ "guide": [
+  "TẬP: I RAGAZZI DELLA 3ª C – BẢNG PHÂN CẢNH (kênh Dopo i Titoli di Coda)",
+  "Bảng này: MỖI DÒNG = 1 ẢNH (169 ảnh), đánh số liên tục. Màu nền xen kẽ = một cảnh (một đoạn lời). Cột tiếng Việt, chữ trên màn hình và cách dựng ghi một lần cho cả cảnh (ô gộp).",
+  "CHỮ HIỆN TRÊN MÀN HÌNH: chỉ những ô có chữ (in màu nâu đậm) mới đưa lên video. Ô có dấu '—' = không có chữ.",
+  "Bước 1: đọc tab '1. Nhân vật' để nhận mặt từng diễn viên trước khi tải ảnh.",
+  "Bước 2: tab '2. Cảnh dựng'. Màu nền xen kẽ = mỗi chương.",
+  "⚠️ NGHE LẠI AUDIO TRƯỚC KHI DỰNG – phụ đề tự động có những chữ không có trong kịch bản:",
+  "• 1:36 «quindi» trước «Cominciamo» (vô hại, giữ được)  • 2:36 «grazie»  • 3:45 «grazie ciao»  • 5:22 «grazie»  • 5:32 «tre»",
+  "• 6:15 «tre»  • 6:22–6:25 «tre», «grazie» lặp  • 6:27 «ciao»  • 6:34 «ciao»  • 7:07 «tre»  • 7:17 «quattro»",
+  "• 8:57 «Italian tre»  • 9:02 «quattro»  • 9:09 «cinque»  • 10:13 «uno»  • 10:22 «due»  • 11:43 «ciao»  • 11:51 «no Italian»  • 12:00 «ciao»",
+  "• 12:18 «due»  • 12:24 «tre»  • 13:23 «grazie»  • 13:33 «grazie ciao»  • 13:46 «grazie» lặp",
+  "Tên riêng cần nghe kỹ phát âm: 6:05 và 6:16 «Nicheli» (CC ghi «Micheli»); 8:21 và 8:27 «Cestiè» (CC ghi «Cestier»).",
+  "Hầu hết rơi đúng chỗ ngắt nghỉ. Nếu là tiếng thừa của ElevenLabs thì cắt ngay trong CapCut, hoặc tạo lại riêng đoạn đó. Nếu chỉ là lỗi nhận dạng phụ đề (thực ra im lặng) thì bỏ qua.",
+  "Phụ đề tự động này có nhiều lỗi (số, tên riêng). Nếu bật phụ đề cho video thì phải dùng bản phụ đề đã sửa.",
+  "Quy tắc chung: ảnh 4–6 giây zoom nhẹ; clip ≤5 giây TẮT TIẾNG; nền bordeaux; tên VÀNG Playfair Display, vai/chú thích TRẮNG NGÀ Lora.",
+  "CỘT 'LOẠI ẢNH': CŨ = ảnh thời phim (1987–1989) hoặc trước đó; MỚI = ảnh 2020–2026; POSTER = poster phim (từ khóa có «locandina»); STOCK = ảnh minh hoạ Pexels không có người nổi tiếng; CHỮ = chỉ chữ; DÙNG LẠI = lấy ảnh đã tải ở cảnh trước; GHÉP = nhiều ảnh trong một khung.",
+  "Người đã mất (Allocca, Nicheli): ảnh lúc còn khỏe, chuyển đen trắng. Người còn sống: KHÔNG chuyển đen trắng.",
+  "BẢN QUYỀN: không dùng nhạc hiệu gốc của phim; không dùng cảnh phim Profondo Rosso, Morte a Venezia, Tre metri sopra il cielo (chỉ poster/bìa sách); không logo Italia 1, Mediaset, Rai; clip gốc ≤5 giây, tắt tiếng.",
+  "NHẠY CẢM: không ảnh con cái, vợ/chồng của bất kỳ diễn viên nào (đặc biệt con trai Bracconeri, gia đình Sharon Gusberti). Không ảnh/clip có nội dung chính trị (Ferrari, Bracconeri)."
+ ]
+}

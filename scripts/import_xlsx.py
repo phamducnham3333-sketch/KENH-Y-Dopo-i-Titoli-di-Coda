@@ -57,17 +57,67 @@ def parse_rows(ws):
     return out
 
 
+COLS = {  # định dạng mới (từ tập 3): mỗi dòng = 1 ảnh, ô gộp = 1 cảnh
+    "Ảnh số": "img", "Lời đọc": "it", "Nghĩa tiếng Việt": "vi", "Hình cần": "need", "Chữ hiện": "screen_text",
+    "Loại ảnh": "kind", "Giữ ảnh": "hold", "Link": "links", "Cách dựng": "notes", "Đã tải": "downloaded",
+}
+
+
+def parse_rows_per_image(ws):
+    """Bảng 'mỗi dòng 1 ảnh'. Ô gộp (tiếng Việt, chữ màn hình, ghi chú) được chép xuống mọi dòng của cảnh;
+    "scene" = số ảnh đầu tiên của cảnh, "scene_first" = dòng mang chữ màn hình của cảnh."""
+    head = [_s(c.value) for c in ws[1]]
+    key = {}
+    for j, h in enumerate(head):
+        for k, v in COLS.items():
+            if h.startswith(k):
+                key[v] = j
+    grid = [[c.value for c in r] for r in ws.iter_rows(min_row=1)]
+    scene_of = {}
+    for rng in ws.merged_cells.ranges:
+        for r in range(rng.min_row, rng.max_row + 1):
+            for c in range(rng.min_col, rng.max_col + 1):
+                grid[r - 1][c - 1] = grid[rng.min_row - 1][rng.min_col - 1]
+                if c - 1 == key.get("vi"):
+                    scene_of[r] = rng.min_row
+    out, scene = [], None
+    for r in range(2, len(grid) + 1):
+        row = grid[r - 1]
+        if row[key["img"]] in (None, ""):
+            continue
+        g = lambda k: _s(row[key[k]]) if k in key else ""  # noqa: E731
+        sc = scene_of.get(r, r if g("vi") else scene)
+        scene = sc
+        text = g("screen_text")
+        hold = row[key["hold"]] if "hold" in key else None
+        out.append({
+            "row": int(float(g("img"))),
+            "scene": int(float(_s(grid[sc - 1][key["img"]]))) if sc else None,
+            "scene_first": r == sc,
+            "it": g("it"), "vi": g("vi"), "need": g("need"),
+            "screen_text": "" if text in ("", "—", "-") or r != sc else text,
+            "kind": g("kind"),
+            "hold": float(hold) if isinstance(hold, (int, float)) or _s(hold).replace(".", "", 1).isdigit() else None,
+            "count": 1,
+            "links": [l.strip() for l in g("links").split("\n") if l.strip() and l.strip() != "—"],
+            "notes": g("notes"),
+            "downloaded": g("downloaded"),
+        })
+    return out
+
+
 def main(src, dst):
     wb = openpyxl.load_workbook(src, data_only=True)
     sheets = wb.worksheets
     data = {
         "source_file": src.split("/")[-1],
         "cast": parse_cast(sheets[0]),
-        "rows": parse_rows(sheets[1]),
+        "rows": (parse_rows_per_image(sheets[1]) if _s(sheets[1]["A1"].value).startswith("Ảnh số")
+                 else parse_rows(sheets[1])),
         "guide": [_s(r[0]) for r in sheets[2].iter_rows(values_only=True) if r and r[0]] if len(sheets) > 2 else [],
     }
     json.dump(data, open(dst, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(f"{len(data['rows'])} cảnh, {len(data['cast'])} diễn viên → {dst}")
+    print(f"{len(data['rows'])} dòng, {len(data['cast'])} diễn viên → {dst}")
 
 
 if __name__ == "__main__":
