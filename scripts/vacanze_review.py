@@ -1,7 +1,7 @@
 """Check episode against the delivery encode and extract every scene midpoint."""
 
 import json
-import subprocess
+import av
 import sys
 from pathlib import Path
 
@@ -30,28 +30,19 @@ def review(video, out):
     # Decode one frame from the actual MP4 at each midpoint. Select by frame
     # number so a seek to a nearby keyframe cannot change the chosen shot.
     indices = [round((s["start"] + s["end"]) * 15) for s in scenes]
-    select = "select=" + "+".join(f"eq(n\\,{i})" for i in indices)
-    args = [
-        "ffmpeg",
-        "-v",
-        "error",
-        "-i",
-        str(video),
-        "-an",
-        "-vf",
-        select,
-        "-fps_mode",
-        "passthrough",
-        "-f",
-        "rawvideo",
-        "-pix_fmt",
-        "rgb24",
-        "-",
-    ]
-    with subprocess.Popen(args, stdout=subprocess.PIPE) as proc:
-        for i, idx in enumerate(indices):
-            raw = proc.stdout.read(w * h * 3)
-            im = Image.frombytes("RGB", (w, h), raw)
+    with av.open(str(video)) as source:
+        stream = source.streams.video[0]
+        stream.codec_context.thread_type = "AUTO"
+        wanted = set(indices)
+        count = 0
+        for idx, frame in enumerate(source.decode(stream)):
+            if idx not in wanted:
+                continue
+            i = count
+            assert indices[i] == idx and abs(frame.time - idx / 30) < 0.001
+            count += 1
+            im = frame.to_image()
+            assert im.size == (w, h)
             im.save(thumbs / f"{i + 1:02d}.jpg", quality=95)
             if not full and i + 1 in SAMPLES:
                 im.save(out / f"scene{i + 1}.jpg", quality=96, subsampling=0)
@@ -63,7 +54,7 @@ def review(video, out):
                 fill="#F5B82E",
                 font=font,
             )
-        if proc.wait():
+        if count != len(scenes):
             raise RuntimeError("Video decode failed")
     sheet.save(out / ("bang-189-canh.jpg" if full else "canh-01-55.jpg"), quality=93)
 
