@@ -1,0 +1,16 @@
+{
+  "episode": "vacanze-di-natale",
+  "version": 3,
+  "hook": "C",
+  "motion_seed": 1983,
+  "crossfade_sec": 0,
+  "caption_default": "solid",
+  "motif": "43 anni dopo",
+  "reuse_ok": {
+    "1a/19": "Ảnh do bảng chỉ định, đổi từ ô nhỏ sang thẻ Billo.",
+    "2a/35": "Ô lật đầu phim và chân dung OGGI.",
+    "1/2": "Lật bốn ô, giữ Brega và Garrone theo mẫu A.",
+    "31/55": "31.jpg là ảnh đen trắng của người đang sống. Dùng ảnh màu 55, khung cắt riêng ở cảnh 31."
+  },
+  "revision": 2
+}
