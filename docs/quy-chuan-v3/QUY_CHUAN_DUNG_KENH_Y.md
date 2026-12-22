@@ -62,7 +62,7 @@ Code: `engine/bocuc.py` (nhánh dựng Vacanze), mẫu tĩnh `sua_bo_cuc/code/ma
 
 Luật cứng:
 - Ảnh không thu nhỏ giữa nền mờ, không viền vàng, không mép trắng, không dải thừa ở mép. Ảnh dọc có chữ: cao hết khung, sát một mép, chữ to trên nền bê tông tối.
-- Chữ không bao giờ đè lên đầu hay mặt. Nhãn tìm góc không có đầu người. Câu nói để dưới cằm; chạm đầu thì chia hai bên.
+- **Cấm đặt chữ ở vùng đầu** (chủ kênh chốt 22/12/2026), áp cho MỌI loại chữ: nhãn, lời người kể, câu nói nhân vật, số liệu. Vùng đầu tính từ đỉnh tóc đến cằm, kiểm ở khung đầu, giữa và cuối cảnh (vì ảnh chuyển động). Ưu tiên chữ ở dưới cằm; không đủ chỗ thì chia hai bên (ảnh một bên, chữ một bên).
 - Câu nói hiện cả câu một lần, không gõ từng chữ, không tiếng gõ. Tên người nói màu vàng, không dưới 44 px.
 - Hai ảnh: hai khung riêng viền kem, cách xa, chữ dưới mỗi khung (không ghép chia đôi sát nhau).
 - Các kiểu nửa chữ nửa ảnh đổi bên trái/phải xen kẽ.

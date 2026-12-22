@@ -31,7 +31,7 @@ def focus(pic):
 TEXT = {7: "1983", 30: "", 98: "", 102: "", 113: "ANNI '90 | OGGI · 2026", 144: "", 145: "",
         159: "", 160: "", 161: "anni 2000", 181: ""}
 SWAP = {117: "135.jpg", 166: "156.jpg", 98: "89.jpg"}  # 98: ảnh 79 dọc quá hẹp, mất cằm
-CROP = {24: [0, 0, 1, 0.80]}  # bìa báo: giữ đủ đầu cả nhóm
+CROP = {24: [0, 0, 1, 0.80], 31: [0, 0, 1, 1], 131: [0.56, 0, 1, 1]}  # 131: bỏ hẳn người con (quy chuẩn)  # bìa báo: giữ đủ đầu cả nhóm
 EDGE = {4: [6/820, 0, 1, 1], 48: None, 65: None}
 FY = {}
 EXTRA = {"4.jpg": (0.02, 0.01, 0, 0)}  # vệt trắng mảnh còn sót ở mép trái/trên

@@ -200,9 +200,9 @@ def draw_quote_bottom(im, text):
         y += s * 1.22
 
 
-QUOTE_SIDE = {134, 24, 31, 95}   # chữ buộc chia hai bên (đã xem ảnh)       # câu nói buộc chia hai bên (đã xem ảnh)
-QUOTE_BOTTOM = set()     # câu nói buộc để dưới
-LABEL_AT = {31: "tl", 104: "br"}
+QUOTE_SIDE = {134, 24, 95}   # chữ buộc chia hai bên (đã xem ảnh)       # câu nói buộc chia hai bên (đã xem ảnh)
+QUOTE_BOTTOM = {31}     # câu nói buộc để dưới
+LABEL_AT = {104: "br"}
 NUMBER = {4: [("Che cosa è", 112, 800, WHITE), ("accaduto agli", 112, 800, WHITE), ("attori?", 112, 800, GOLD)],
           188: [("In che anno", 112, 800, WHITE), ("l'avete visto?", 112, 800, WHITE), ("E con chi?", 112, 800, GOLD)],
           14: [("≈ 3 miliardi", 120, 900, GOLD), ("di lire", 96, 800, WHITE), ("9° POSTO", 60, 0, CREAM)]}
@@ -293,7 +293,7 @@ def shots(ctx, sc):
         if show and sc["text"]:
             if side:
                 side_text(im, sc["text"], *side, lines=NUMBER.get(sc["row"]))
-            elif sc["text"].startswith("«"):
+            elif sc["text"].startswith("«") or sc["row"] in QUOTE_BOTTOM:
                 draw_quote_bottom(im, sc["text"])
             else:
                 place_label(im, sc, faces)
