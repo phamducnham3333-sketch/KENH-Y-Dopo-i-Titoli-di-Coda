@@ -1,42 +1,45 @@
-# Báo cáo tập vacanze-di-natale
+# Vacanze di Natale · Bản nháp phần 1, lần 2
 
-- Thời lượng: 308.6 s (5:08.6), 55 cảnh, 59 lượt ảnh, 59 tên file khác nhau
-- Bố cục: shots 38, note 4, poster 3, map 3, name_card 2, ensemble 1, flip 1, split 1, bell 1, memoriam 1
-- Cảnh có chữ: 48/55 (87%)
-- Cảnh dài nhất: dòng 55 (8.6 s, shots)
-- Ảnh trùng dữ liệu ở các cặp 1a và 19, 2a và 35, 43 và 45. Xem design.json.
+Cảnh 1–55, từ 00:00.0 đến 05:08.6. [Xem bảng 55 khung giữa cảnh](canh-01-55.jpg) · [Tải MP4](vacanze-di-natale-phan1-nhap-v2.mp4?raw=1)
 
-## Preflight: 0 lỗi, 5 cảnh báo
+## Đã sửa theo yêu cầu
 
-- storyboard không khai báo nhạc nền
-- cảnh 10 (dòng 10, shots): số «1983» trên màn hình không thấy trong lời đọc dòng 8–12 (lời đọc có thể viết bằng chữ: kiểm tra tay)
-- cảnh 24 (dòng 24, shots): số «70» trên màn hình không thấy trong lời đọc dòng 22–26 (lời đọc có thể viết bằng chữ: kiểm tra tay)
-- cảnh 34 (dòng 34, shots): số «40» trên màn hình không thấy trong lời đọc dòng 32–36 (lời đọc có thể viết bằng chữ: kiểm tra tay)
-- cảnh 54 (dòng 54, memoriam): số «1934» trên màn hình không thấy trong lời đọc dòng 52–56 (lời đọc có thể viết bằng chữ: kiểm tra tay)
+| Mục | Kết quả |
+|---|---|
+| 2.1 · Mở đầu | Dùng nền bê tông sáng 55%, lưới 3 × 2 và vùng cắt mẫu A. Sáu ô 480 × 330 có viền 4 px. Tựa 64 px, tên 44 px, vai 48 px. Ô Mario Brega dùng 2c thay 1c. Bốn ô Calà, Sandrelli, Amendola và De Sica lần lượt lật. Ô Brega và Garrone đứng yên. |
+| 2.2 · Kích thước | Đọc co_anh_phan1.csv. Ảnh đóng khung có viền 4 px trên chính ảnh mờ Gaussian 40 px, sáng 45%. Giới hạn 1700 × 970 và 2 lần ảnh gốc. Ảnh tràn tối đa 1,5 lần. Chừa kích thước cho cuối chuyển động. Cảnh 25 giữ ảnh cả hai người theo chỉ dẫn. |
+| 2.3 · Thời gian hiện ảnh | Cảnh 8, 14, 26, 31, 42, 52, 55 giữ ảnh khi hiện chữ. Chỉ 18, 44, 46, 47, 49, 50 là đồ họa thuần. Cảnh 47 hiện nguyên câu cùng lúc bằng cách tăng độ đục. |
+| 2.4 · Chữ | Nhãn Atkinson Hyperlegible Bold 44 px, nền 88%, lề 96 px. Chuyển nhãn 4 và 33 sang phải để tránh khuôn mặt. Trích dẫn Merriweather Italic 48 px, dòng tác giả 36 px. Thẻ diễn viên 44/88/56 px. Ghi chú 18 và 47 dùng chữ nghiêng 56 px. |
+| 2.5 · Nguồn ảnh | Thay 4, 30, 33, 43, 55 theo v11. Đã tách 4 khỏi 12a, 43 khỏi 45. Cảnh 12 thêm ảnh thứ hai ở giây 59,5. |
+| 2.6 · Số cảnh | Chỉ xuất ở bản nháp, góc trên phải, 28 px, độ đục 60%. |
+| 3 · Bản đồ | Dữ liệu đất liền Natural Earth 1:50m. Màu #E8DEC8 ở 85%, không biên giới. Chấm vàng có sóng lan. Cảnh 44 phóng gần Ý. Cảnh 49 và 50 chung phép chiếu, đường cong từ Rio đến Porto Ercole được vẽ dần. |
+| 3 · Chuông và ảnh | Cảnh 46 dùng biển đồng và hiệu ứng khắc, đảo DOGUI thành GUIDO trong 1,5 giây. 41 bỏ quảng cáo, tập trung người đeo kính râm. 42 giữ toàn ảnh. 19 dùng vùng cắt riêng Calà, 35 đẩy 4%. 54 giữ thẻ tưởng niệm. |
 
-## QA video `vacanze-di-natale-phan1-nhap.mp4`: 0 lỗi
+Các số đo bố cục ở trên tính trên khung 1920 × 1080. Bản nháp co đồng đều xuống 1280 × 720.
 
+## Quyết định và điểm cần soát
 
-Đã kiểm tra 9.258 khung ở 30 fps, 1280 × 720, một luồng AAC, đỉnh âm −1,1 dBFS. Chớp trắng đúng 2 khung tại 41,5 s, 100 s và 192,3 s.
+- **1b** là ảnh đơn sắc ngay trong mẫu A đã duyệt. Giữ nguyên mẫu ở cảnh 1 và đầu cảnh 2. Không chuyển ảnh màu của người sống thành đen trắng. **1a** giữ cả hai người đúng mẫu. Mẫu 2c cắt sát mặt Brega theo tọa độ được giao.
+- **19** dùng vùng 499 × 540 riêng của Calà, phóng đúng 2 lần vào phần ảnh rộng 998 px. Người ở sát mép phải vì ảnh gốc có người khác đứng sát bên.
+- **31** có ảnh gốc đơn sắc của người còn sống. Thay bằng bản cắt riêng từ ảnh màu 55 cùng giai đoạn, đóng khung. Cảnh 55 dùng tràn khung. Việc dùng lại đã ghi trong design.json, cùng các cặp 1a/19 và 2a/35.
+- **41** không thể đồng thời cắt chặt, xóa quảng cáo và tràn màn hình với trần 1,5 lần. Dùng khung 1284 × 884 trên nền mờ từ vùng cắt 642 × 442. **54** giữ bố cục cũ trên bê tông, ảnh 580 × 870 để không vượt 2 lần.
+- **12 và 42** đẩy nhẹ cả khung ảnh, giữ bốn cạnh và viền trong suốt cảnh. Cảnh 47 mờ vào cả câu trong 1,45 giây để thời gian đứng yên dưới 7 giây.
+- Mốc và chữ của 55 cảnh khớp bản trước. Dòng 55 của v11 đã ghi 05:00.0. Các khung mẫu lấy ở giữa cảnh nên có thể chưa thấy chữ hiện muộn, chẳng hạn câu nói ở 55, hoặc chưa lật hết bốn ô ở 2.
 
-## Những ảnh cần chủ kênh soát
+## Nguồn và mức độ chắc chắn
 
-Mình dùng tên file, vị trí, trang phục, bảng v10 và chú thích nguồn. Danh tính và năm chụp chưa được xác minh độc lập.
+Chỉ dựa vào tên file, bảng v11, vị trí, trang phục và sources.csv. Không nhận dạng khuôn mặt. Cần chủ kênh xác nhận thêm các điểm sau trước khi xuất bản.
 
-- **1b, 1c, 1e**. Giữ màu gốc, kể cả ảnh 1b vốn đơn sắc. Cắt theo cô gái duy nhất, người đội mũ giữa ảnh và người áo trắng. Bảng suy tên Mario Brega ở 1c từ thứ tự tên file. 1f dùng bản cắt sẵn 480 × 360.
-- **2c và 2e**. 2c là tư liệu phim năm 1973 theo CSV. Không gắn nhãn hôm nay. 2e ứng với Christian De Sica ở ô thứ sáu. Đường dẫn bài nguồn của 2e mang năm 2020, chưa xác minh được khoảng 2024–2026 trong bảng. Ô Riccardo Garrone giữ nguyên vì không có ảnh thứ hai.
-- **7**. Ảnh và khoanh vùng theo bảng. Sheet nhân vật chưa xác minh vai của Paolo Baroni trong phim này.
-- **19**. Ảnh gốc có hai người sát nhau nên phần cắt riêng Jerry Calà khá mềm. Ảnh 25 cũng cắt riêng người nam theo chú thích.
-- **24, 29, 53**. 24 là bìa tạp chí tháng 4/1980 theo CSV, đã cắt bỏ tên tạp chí. 29 và 53 có nhãn POSTER nhưng file trông giống khung phim. Dùng đúng file, đặt giữa khung.
-- **30 và 55**. Hai ảnh có cùng bố cục và trang phục nhưng bảng ghi hai thời điểm khác nhau. Không có chứng cứ độc lập cho mốc Berlin 1993. Ảnh 55 bị cắt trán ngay trong nguồn. Câu tiễn biệt chuyển sang nền bê tông khi giọng đọc tới lời trích.
-- **33**. File là áp phích sự kiện ghi 11 luglio 2023, khác với chữ “marzo 2023” trong bảng. Cần kiểm tra trước khi xuất bản.
-- **43 và 45**. Hai file trùng nội dung, dùng hai khung cắt. Các trường hợp dùng lại ghi trong design.json.
-- CSV còn một số nguồn chỉ ghi Wikimedia Commons hoặc chủ kênh cung cấp. Cần đối chiếu giấy phép và tác giả trước khi xuất bản.
+- 2c và 43 dùng theo chú thích nguồn. 2e có đường dẫn bài năm 2020 nên chưa xác minh được năm chụp. Vai của Paolo Baroni ở cảnh 7 chưa được xác minh trong bảng nhân vật.
+- 24 là bìa tháng 4/1980. 29 và 53 được ghi POSTER nhưng trông như ảnh phim. 30 là khung phim, không phải ảnh chụp tại Berlin. 33 đăng trong bài ngày 18/03/2023, ngày chụp chưa rõ.
+- 41 cắt vào người đeo kính theo mô tả. 55 được ghi khoảng 2009, chưa xác minh chính xác năm chụp.
+- Một số nguồn chỉ ghi chủ kênh cung cấp hoặc Wikimedia Commons. Cần đối chiếu thông tin tác giả và giấy phép trước khi xuất bản.
 
-## Mốc dựng
+## Kiểm tra
 
-- Voice gốc dài 1.098,475 giây. scripts/cut_points.py cho thấy khoảng lặng 307,80–309,60 giây. Phần 1 lấy liên tục từ 0 đến 308,60 giây. Không cắt tiếng theo SRT.
-- Hàng 55 ghi 04:60.0, tương đương 05:00.0. Chuyển hình 4→5 ở 21,0 giây và 22→23 ở 121,6 giây để ảnh tĩnh không quá 7 giây. Cảnh 12 thêm vế phải theo lời kể ở 59,5 giây.
-- 55 chuỗi chữ khớp cột Chữ trên màn hình, kể cả ô trống. Tên và vai mở đầu lấy từ sheet Nhân vật. Dấu phân cách ở thẻ và khung chia đôi được thể hiện bằng bố cục.
-- Ảnh 8 và 31 dẫn vào ghi chú. Các cảnh 18, 44, 46, 47, 49, 50 là đồ họa không dùng ảnh. Dữ liệu bản đồ Natural Earth thuộc phạm vi công cộng.
-- Bốn cảnh báo số ở 10, 24, 34 và 54 giữ nguyên theo bảng v10. Nháp không có nhạc nền theo yêu cầu. Chỉ dùng hiệu ứng trượt ở hai thẻ vai.
+- Preflight không có lỗi. Năm cảnh báo gồm chủ ý không dùng nhạc và bốn số không thấy trong lời đọc gần đó ở 10, 24, 34, 54. Giữ chữ theo bảng v11.
+- Đã so sánh 55 mốc đầu, 55 mốc cuối và 55 trường chữ với bản đầu. Không có thay đổi. Đã đối chiếu cột chữ tiếng Ý, kể cả các ô trống.
+- 19 cảnh đẩy vào nhẹ 4%. Các ảnh chính không phóng quá 2 lần, ảnh tràn không quá 1,5 lần. Các nền mờ chỉ làm nền. Không phát hiện hai cảnh liền nhau dùng lại cùng file ảnh ngoài các ô cố định của lưới mở đầu.
+- 33 bài kiểm thử đã qua trên nhánh nháp. Mã dựng và kiểm thử ở các commit `437bb6c` và `a200a39`, đầu vào v11 ở `db73e91`.
+- MP4 16.879.989 byte, H.264 1280 × 720, 30 fps, 9.258 khung, 308,600 giây. QA bản nháp không có lỗi. Đỉnh âm −1,1 dBFS. Một luồng AAC trùng từng byte với bản đầu, không thêm nhạc. Chớp trắng đúng hai khung tại 41,5, 100 và 192,3 giây.
+- Đã trích và xem 55 khung giữa từ bản mã hóa. Không thấy dải chữ đè mặt hoặc cảnh ảnh chuyển sang màn chữ trống trong bảng soát. Ảnh 12b chỉ có 197 × 203 px nên còn nhỏ dù đã phóng đến giới hạn 2 lần.
