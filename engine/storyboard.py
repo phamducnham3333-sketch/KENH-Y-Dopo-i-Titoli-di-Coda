@@ -2,6 +2,7 @@
 import json
 
 REQUIRED = {
+    **dict.fromkeys(("timeline","study","subscribe","question"),["text"]),
     "ensemble": ["shots"], "flip": ["shots"], "split": ["shots", "text"],
     "poster": ["shots"], "map": ["text"], "note": ["text"], "bell": ["text"],
     "shots": ["shots"],

@@ -384,6 +384,944 @@
       "screen_text": "«Lascia un vuoto enorme dentro di me.» — Jerry Calà",
       "start": 300.0,
       "end": 307.9
+    },
+    {
+      "row": 56,
+      "it": "E mentre Donatone si godeva il sole e il whisky Ivana restava sola a desiderare un po' di compagnia sul ghiaccio",
+      "screen_text": "",
+      "start": 309.4,
+      "end": 316.7
+    },
+    {
+      "row": 57,
+      "it": "In quel desiderio silenzioso c'è tutta la malinconia di Ivana quando Jerry Calà ricorda Stefania Sandrelli",
+      "screen_text": "NEL RUOLO DI · IVANA · Stefania Sandrelli",
+      "start": 317.6,
+      "end": 322.2
+    },
+    {
+      "row": 58,
+      "it": "Cita la scena in cui i due si parlano usando soltanto titoli di canzoni",
+      "screen_text": "Un dialogo fatto di titoli di canzoni",
+      "start": 324.9,
+      "end": 328.9
+    },
+    {
+      "row": 59,
+      "it": "A chiudere quello scambio è Billo con una parola sola ancora",
+      "screen_text": "«Ancora.» — Billo",
+      "start": 329.6,
+      "end": 333.9
+    },
+    {
+      "row": 60,
+      "it": "Calà racconta anche un momento delle riprese prima di girare un bacio",
+      "screen_text": "",
+      "start": 334.6,
+      "end": 338.8
+    },
+    {
+      "row": 61,
+      "it": "Lei gli confidò non li so dare finti",
+      "screen_text": "«Non li so dare finti.» — Stefania Sandrelli",
+      "start": 338.9,
+      "end": 341.5
+    },
+    {
+      "row": 62,
+      "it": "E Jerry preso alla sprovvista ribatté figurati io la storia di Stefania",
+      "screen_text": "«Figurati io.» — Jerry Calà",
+      "start": 342.0,
+      "end": 347.8
+    },
+    {
+      "row": 63,
+      "it": "Era cominciata lontano dalle piste da sci a Viareggio dove i genitori gestivano una pensione",
+      "screen_text": "Viareggio",
+      "start": 347.9,
+      "end": 353.4
+    },
+    {
+      "row": 64,
+      "it": "Una sua fotografia uscì sul settimanale Le Ore secondo il suo racconto Pietro Germi la vide",
+      "screen_text": "Pietro Germi",
+      "start": 354.1,
+      "end": 360.8
+    },
+    {
+      "row": 65,
+      "it": "E la volle accanto a Marcello Mastroianni in Divorzio all'italiana",
+      "screen_text": "Divorzio all'italiana · 1961",
+      "start": 361.0,
+      "end": 365.0
+    },
+    {
+      "row": 66,
+      "it": "Poi arrivarono i capolavori di Bernardo Bertolucci e di Ettore Scola",
+      "screen_text": "Bernardo Bertolucci · Ettore Scola",
+      "start": 365.6,
+      "end": 369.8
+    },
+    {
+      "row": 67,
+      "it": "Passare dal grande cinema d'autore a una commedia di Natale senza mai sembrare fuori posto è un privilegio di poche",
+      "screen_text": "Dal grande cinema d'autore a una commedia di Natale: un privilegio di poche.",
+      "start": 370.4,
+      "end": 377.8
+    },
+    {
+      "row": 68,
+      "it": "Il pubblico della televisione l'ha amata accanto a Gigi Proietti ne Il maresciallo Rocca",
+      "screen_text": "Il maresciallo Rocca · con Gigi Proietti",
+      "start": 378.6,
+      "end": 383.8
+    },
+    {
+      "row": 69,
+      "it": "Nel 2005 Venezia le consegnò il Leone d'oro alla carriera",
+      "screen_text": "Venezia · 2005 · Leone d'oro alla carriera",
+      "start": 384.1,
+      "end": 387.7
+    },
+    {
+      "row": 70,
+      "it": "Cinque anni dopo passò dietro la macchina da presa e diresse la figlia Amanda in Christine Cristina",
+      "screen_text": "2010 · regista · Christine Cristina",
+      "start": 388.3,
+      "end": 394.1
+    },
+    {
+      "row": 71,
+      "it": "Nel 2016 madre e figlia tornarono insieme a teatro",
+      "screen_text": "2016 · Il bagno",
+      "start": 394.8,
+      "end": 398.8
+    },
+    {
+      "row": 72,
+      "it": "Con Il bagno Amanda sorrideva vedendo la madre più emozionata di lei prima del sipario",
+      "screen_text": "Stefania e Amanda Sandrelli",
+      "start": 399.1,
+      "end": 405.1
+    },
+    {
+      "row": 73,
+      "it": "E Stefania parlando della figlia la definì così lei è il mio faro",
+      "screen_text": "«Lei è il mio faro.» — Stefania Sandrelli",
+      "start": 405.3,
+      "end": 410.4
+    },
+    {
+      "row": 74,
+      "it": "Dopo gli applausi la gioia più grande era cenare insieme e ridere lontano dai riflettori",
+      "screen_text": "",
+      "start": 410.7,
+      "end": 416.4
+    },
+    {
+      "row": 75,
+      "it": "Nel 2026 è tornata al cinema come Sandra in Un tranquillo funerale di famiglia",
+      "screen_text": "OGGI · 2026",
+      "start": 416.7,
+      "end": 422.6
+    },
+    {
+      "row": 76,
+      "it": "Parlando di quel ruolo ha detto non dimenticavo mai la possibilità di ridere",
+      "screen_text": "«Non dimenticavo mai la possibilità di ridere.»",
+      "start": 423.2,
+      "end": 427.8
+    },
+    {
+      "row": 77,
+      "it": "E mentre Ivana cercava invano qualcuno con cui pattinare a un altro villeggiante di Cortina la neve arrivava dritta in faccia",
+      "screen_text": "",
+      "start": 428.2,
+      "end": 435.9
+    },
+    {
+      "row": 78,
+      "it": "Quindi quella reazione di Mario Brega non era scritta nel copione ma i fratelli Vanzina capirono subito che andava tenuta",
+      "screen_text": "La palla di neve · fuori copione",
+      "start": 436.8,
+      "end": 444.8
+    },
+    {
+      "row": 79,
+      "it": "Il suo Arturo Marchetti era un macellaio di viale Marconi",
+      "screen_text": "NEL RUOLO DI · ARTURO MARCHETTI · Mario Brega",
+      "start": 445.2,
+      "end": 448.7
+    },
+    {
+      "row": 80,
+      "it": "A Roma catapultato tra i negozi eleganti delle Dolomiti",
+      "screen_text": "",
+      "start": 448.9,
+      "end": 452.7
+    },
+    {
+      "row": 81,
+      "it": "Provando una tenuta da sci davanti al figlio gli domandava fiero che ne dici te piace",
+      "screen_text": "«Che ne dici, te piace?» — Arturo Marchetti",
+      "start": 453.0,
+      "end": 458.4
+    },
+    {
+      "row": 82,
+      "it": "In quella domanda c'era tutta una Roma popolare che non si lascia intimidire dal lusso",
+      "screen_text": "Una Roma popolare che non si lascia intimidire dal lusso.",
+      "start": 459.2,
+      "end": 463.8
+    },
+    {
+      "row": 83,
+      "it": "Nato a Roma nel 1923 con il nome di Florestano",
+      "screen_text": "1923 · Roma · Florestano Brega",
+      "start": 464.3,
+      "end": 468.2
+    },
+    {
+      "row": 84,
+      "it": "Brega conquistò Pietro Germi a un provino per L'uomo di paglia",
+      "screen_text": "1958 · L'uomo di paglia · Pietro Germi",
+      "start": 468.4,
+      "end": 472.1
+    },
+    {
+      "row": 85,
+      "it": "Il regista gli chiese di dire la prima cosa che gli veniva in mente e lui rispose con una colorita imprecazione in romanesco",
+      "screen_text": "",
+      "start": 472.4,
+      "end": 479.6
+    },
+    {
+      "row": 86,
+      "it": "Poi Sergio Leone ne fece un volto celebre del western con la trilogia del dollaro",
+      "screen_text": "Trilogia del dollaro · 1964–1966",
+      "start": 480.0,
+      "end": 485.2
+    },
+    {
+      "row": 87,
+      "it": "Ma la sua seconda vita artistica nacque proprio a casa di Leone",
+      "screen_text": "Sergio Leone",
+      "start": 485.8,
+      "end": 489.2
+    },
+    {
+      "row": 88,
+      "it": "Carlo Verdone cercava il padre di Ruggero per Un sacco bello e non riusciva a trovarlo",
+      "screen_text": "Carlo Verdone",
+      "start": 489.8,
+      "end": 495.2
+    },
+    {
+      "row": 89,
+      "it": "A un tratto la porta si aprì ed entrò un omone con la camicia sbottonata appena tornato dai mercati generali",
+      "screen_text": "Un sacco bello · 1980",
+      "start": 495.6,
+      "end": 502.5
+    },
+    {
+      "row": 90,
+      "it": "Portava melanzane carciofi e arance e parlava ad alta voce all'amico regista",
+      "screen_text": "Roma · Mercati Generali",
+      "start": 502.9,
+      "end": 508.2
+    },
+    {
+      "row": 91,
+      "it": "Verdone non ebbe più dubbi il padre che cercava era appena entrato in salotto",
+      "screen_text": "",
+      "start": 508.5,
+      "end": 513.6
+    },
+    {
+      "row": 92,
+      "it": "Da quel sodalizio nacquero battute rimaste nella memoria come quella di Bianco, rosso e Verdone",
+      "screen_text": "1981 · Bianco, rosso e Verdone",
+      "start": 514.2,
+      "end": 520.5
+    },
+    {
+      "row": 93,
+      "it": "A Giovanò, stamane po' esse fero e po' esse piuma oggi è stata una piuma",
+      "screen_text": "«A Giovanò, sta mano po' esse fero e po' esse piuma. Oggi è stata 'na piuma»",
+      "start": 521.0,
+      "end": 527.1
+    },
+    {
+      "row": 94,
+      "it": "Mario Brega morì a Roma il 23 luglio 1994 a settantun'anni per un infarto",
+      "screen_text": "Mario Brega · 1923 – 1994",
+      "start": 527.6,
+      "end": 534.8
+    },
+    {
+      "row": 95,
+      "it": "Nel 2023 la sua città gli ha dedicato una targa in via Oderisi da Gubbio dove visse per oltre trent'anni",
+      "screen_text": "Roma · via Oderisi da Gubbio · 2023",
+      "start": 535.4,
+      "end": 542.6
+    },
+    {
+      "row": 96,
+      "it": "Quel giorno Verdone ricordò lui era così nella vita ha portato se stesso sul set",
+      "screen_text": "«Lui era così nella vita, ha portato se stesso sul set» — Carlo Verdone",
+      "start": 543.2,
+      "end": 548.8
+    },
+    {
+      "row": 97,
+      "it": "E la nipote Francesca disse che aveva un viso da burbero ma gli occhi da buono",
+      "screen_text": "«Aveva un viso da burbero ma gli occhi da buono» — la nipote Francesca",
+      "start": 549.4,
+      "end": 554.4
+    },
+    {
+      "row": 98,
+      "it": "L'anno dopo Cortina in Amarsi un po' Brega tornò a fare il padre di un ragazzo innamorato",
+      "screen_text": "1984 · Amarsi un po'",
+      "start": 555.8,
+      "end": 561.6
+    },
+    {
+      "row": 99,
+      "it": "E quel ragazzo ancora una volta era Claudio Amendola",
+      "screen_text": "NEL RUOLO DI · MARIO MARCHETTI · Claudio Amendola",
+      "start": 562.3,
+      "end": 566.0
+    },
+    {
+      "row": 100,
+      "it": "Davanti alla tuta da sci del padre il suo Mario rispondeva pronto ammazza me pari Niki Lauda",
+      "screen_text": "«Ammazza, me pari Niki Lauda.» — Mario Marchetti",
+      "start": 566.7,
+      "end": 573.4
+    },
+    {
+      "row": 101,
+      "it": "Nello stesso negozio abbracciava Luca l'amico della curva giallorossa",
+      "screen_text": "",
+      "start": 573.9,
+      "end": 578.1
+    },
+    {
+      "row": 102,
+      "it": "Ripensandoci nel 2023 Amendola ha ammesso senza giri di parole",
+      "screen_text": "2023",
+      "start": 578.6,
+      "end": 583.3
+    },
+    {
+      "row": 103,
+      "it": "Però io ero Mario quel ragazzetto là ero io",
+      "screen_text": "«Però io ero Mario, quel ragazzetto là ero io.»",
+      "start": 583.9,
+      "end": 586.8
+    },
+    {
+      "row": 104,
+      "it": "Figlio degli attori e doppiatori Ferruccio Amendola e Rita Savagnone in casa sentiva parlare un italiano impeccabile",
+      "screen_text": "Ferruccio Amendola · Rita Savagnone",
+      "start": 587.5,
+      "end": 594.9
+    },
+    {
+      "row": 105,
+      "it": "Il romanesco lo aveva imparato per strada tra i cortili di Monte Mario",
+      "screen_text": "Roma · Monte Mario",
+      "start": 595.4,
+      "end": 600.3
+    },
+    {
+      "row": 106,
+      "it": "Proprio quell'accento gli costò un'occasione da ragazzino quando la madre",
+      "screen_text": "",
+      "start": 600.6,
+      "end": 604.9
+    },
+    {
+      "row": 107,
+      "it": "Lo portò a un provino per La luna di Bernardo Bertolucci",
+      "screen_text": "Bernardo Bertolucci · La luna, 1979",
+      "start": 604.9,
+      "end": 608.4
+    },
+    {
+      "row": 108,
+      "it": "Dopo averlo ascoltato il regista domandò carino il bambino ma parla anche italiano",
+      "screen_text": "«Carino il bambino, ma parla anche italiano?» — Bernardo Bertolucci",
+      "start": 608.8,
+      "end": 614.5
+    },
+    {
+      "row": 109,
+      "it": "Quello che allora sembrava un ostacolo divenne la sua firma più autentica",
+      "screen_text": "Quello che sembrava un ostacolo divenne la sua firma più autentica.",
+      "start": 615.1,
+      "end": 619.0
+    },
+    {
+      "row": 110,
+      "it": "Marco Risi gli aprì la strada del dramma con Soldati e Mery per sempre seguirono Ultrà",
+      "screen_text": "1987 Soldati · 1989 Mery per sempre · 1991 Ultrà",
+      "start": 619.5,
+      "end": 625.8
+    },
+    {
+      "row": 111,
+      "it": "E nel millenovecentonovantatré il David di Donatello come attore non protagonista per un'altra vita",
+      "screen_text": "1993 · David di Donatello · Un'altra vita",
+      "start": 626.0,
+      "end": 632.1
+    },
+    {
+      "row": 112,
+      "it": "Poi arrivò la televisione con Giulio Cesaroni un padre di famiglia entrato in tantissime case italiane",
+      "screen_text": "I Cesaroni · Canale 5",
+      "start": 632.6,
+      "end": 639.0
+    },
+    {
+      "row": 113,
+      "it": "Nel 2026 è tornato in quei panni e ha diretto anche la nuova stagione su Canale 5",
+      "screen_text": "ALLORA | OGGI · 2026",
+      "start": 639.6,
+      "end": 645.2
+    },
+    {
+      "row": 114,
+      "it": "Alla domanda su quanto dovesse al film del millenovecentottantatré aveva risposto",
+      "screen_text": "",
+      "start": 645.8,
+      "end": 650.6
+    },
+    {
+      "row": 115,
+      "it": "Oggi dopo quarant'anni posso dire quasi tutto",
+      "screen_text": "«Oggi, dopo quarant'anni, posso dire: quasi tutto»",
+      "start": 651.2,
+      "end": 654.6
+    },
+    {
+      "row": 116,
+      "it": "A Cortina però al giovane Mario premeva una cosa sola poteva raccontare agli amici la notte passata con Samantha",
+      "screen_text": "",
+      "start": 655.3,
+      "end": 662.7
+    },
+    {
+      "row": 117,
+      "it": "Sì? Samantha: «Esagera!» la risposta di Samantha è rimasta nella memoria di tutti",
+      "screen_text": "«Esagera!» — Samantha",
+      "start": 663.0,
+      "end": 668.6
+    },
+    {
+      "row": 118,
+      "it": "La ragazza americana di Pittsburgh teneva a fare bella figura in viale Marconi",
+      "screen_text": "NEL RUOLO DI · SAMANTHA · Karina Huff",
+      "start": 669.4,
+      "end": 673.9
+    },
+    {
+      "row": 119,
+      "it": "A darle il volto però era una giovane inglese nata a Londra",
+      "screen_text": "Londra",
+      "start": 674.2,
+      "end": 678.0
+    },
+    {
+      "row": 120,
+      "it": "Karina Huff era arrivata in Italia a diciott'anni",
+      "screen_text": "18 anni · in Italia",
+      "start": 678.4,
+      "end": 681.8
+    },
+    {
+      "row": 121,
+      "it": "Per ballare in uno spettacolo con Renato Rascel poco dopo",
+      "screen_text": "Renato Rascel",
+      "start": 682.0,
+      "end": 686.4
+    },
+    {
+      "row": 122,
+      "it": "La televisione le offrì una vetrina grazie a Gianni",
+      "screen_text": "Gianni Boncompagni",
+      "start": 686.4,
+      "end": 689.3
+    },
+    {
+      "row": 123,
+      "it": "Boncompagni di lui diceva con gratitudine è stato lui a scoprirmi",
+      "screen_text": "«È stato lui a scoprirmi» — Karina Huff",
+      "start": 689.5,
+      "end": 694.6
+    },
+    {
+      "row": 124,
+      "it": "Prima di Cortina aveva già conquistato il pubblico come Susan in Sapore di mare",
+      "screen_text": "Sapore di mare · 1983 · Susan",
+      "start": 694.9,
+      "end": 700.1
+    },
+    {
+      "row": 125,
+      "it": "Accanto a Christian De Sica sulle nevi delle Dolomiti cambiò nazionalità ma portò sullo schermo la stessa freschezza",
+      "screen_text": "SUSAN → SAMANTHA",
+      "start": 700.6,
+      "end": 708.2
+    },
+    {
+      "row": 126,
+      "it": "Dalla fine degli anni Ottanta le proposte si fecero più rare",
+      "screen_text": "fine anni '80 · Londra",
+      "start": 708.9,
+      "end": 712.4
+    },
+    {
+      "row": 127,
+      "it": "Karina scelse di tornare a Londra con il figlio piccolo lontano dai riflettori costruì una nuova vita",
+      "screen_text": "",
+      "start": 712.8,
+      "end": 719.6
+    },
+    {
+      "row": 128,
+      "it": "E lo raccontava con fierezza ho cresciuto mio figlio Alessandro da sola facendo l'insegnante",
+      "screen_text": "«Ho cresciuto mio figlio Alessandro da sola, facendo l'insegnante»",
+      "start": 719.9,
+      "end": 725.8
+    },
+    {
+      "row": 129,
+      "it": "Qualche anno dopo poteva dire che Alessandro studiava economia all'università",
+      "screen_text": "Alessandro · università · economia",
+      "start": 726.2,
+      "end": 730.1
+    },
+    {
+      "row": 130,
+      "it": "Ricominciare lontano dal clamore senza rinnegare il passato richiede una forza silenziosa",
+      "screen_text": "Ricominciare lontano dal clamore richiede una forza silenziosa.",
+      "start": 730.7,
+      "end": 736.2
+    },
+    {
+      "row": 131,
+      "it": "Dell'Italia conservo sempre un ricordo luminoso il successo italiano è stato il più bello della mia vita",
+      "screen_text": "«Il successo italiano è stato il più bello della mia vita»",
+      "start": 738.4,
+      "end": 744.4
+    },
+    {
+      "row": 132,
+      "it": "Karina Huff è scomparsa a Londra nell'aprile del 2016 a 5cinque anni dopo aver affrontato un tumore al seno",
+      "screen_text": "Karina Huff · Londra, aprile 2016",
+      "start": 745.0,
+      "end": 752.9
+    },
+    {
+      "row": 133,
+      "it": "Carlo Vanzina la salutò così era solare e sempre positiva",
+      "screen_text": "«Era solare e sempre positiva.» — Carlo Vanzina",
+      "start": 753.2,
+      "end": 757.3
+    },
+    {
+      "row": 134,
+      "it": "E Christian De Sica aggiunse non la vedevo da tempo ma mi è molto dispiaciuto",
+      "screen_text": "«Non la vedevo da tempo ma mi è molto dispiaciuto…» — Christian De Sica",
+      "start": 757.7,
+      "end": 762.5
+    },
+    {
+      "row": 135,
+      "it": "Era una brava donna e una brava attrice grazie",
+      "screen_text": "«…era una brava donna e una brava attrice»",
+      "start": 763.2,
+      "end": 766.6
+    },
+    {
+      "row": 136,
+      "it": "Per incontrare il prossimo volto basta tornare per un istante",
+      "screen_text": "Sapore di mare · estate 1983",
+      "start": 768.0,
+      "end": 771.6
+    },
+    {
+      "row": 137,
+      "it": "Sulla spiaggia di Sapore di mare tra i giovani villeggianti di quell'estate",
+      "screen_text": "",
+      "start": 771.8,
+      "end": 776.0
+    },
+    {
+      "row": 138,
+      "it": "C'erano i due marchesini Pucci guardate bene uno di loro",
+      "screen_text": "I due marchesini Pucci",
+      "start": 776.2,
+      "end": 780.0
+    },
+    {
+      "row": 139,
+      "it": "È l'uomo che vi avevamo promesso all'inizio quello che avete incrociato per trent'anni su Rai 1",
+      "screen_text": "Su Rai 1 per trent'anni",
+      "start": 780.4,
+      "end": 786.2
+    },
+    {
+      "row": 140,
+      "it": "Si chiama Paolo Baroni e c'era anche lui nella vacanza di Cortina",
+      "screen_text": "NEL CAST DI VACANZE DI NATALE · Paolo Baroni",
+      "start": 786.9,
+      "end": 791.0
+    },
+    {
+      "row": 141,
+      "it": "Dal 1996 apre la porta agli ospiti di Bruno Vespa a Porta a Porta su Rai 1. Prima di salire sul set",
+      "screen_text": "Porta a Porta · Rai 1 · dal 1996",
+      "start": 791.6,
+      "end": 800.2
+    },
+    {
+      "row": 142,
+      "it": "Aveva fatto supplenze e studiato disegno di moda a Firenze",
+      "screen_text": "Firenze · disegno di moda",
+      "start": 800.6,
+      "end": 804.5
+    },
+    {
+      "row": 143,
+      "it": "Quando Federico Fellini preparava I clowns Paolo si presentò per lavorare ai costumi",
+      "screen_text": "Federico Fellini",
+      "start": 804.9,
+      "end": 810.2
+    },
+    {
+      "row": 144,
+      "it": "Ma il regista gli propose di fare il clown bianco",
+      "screen_text": "I clowns · 1970",
+      "start": 810.7,
+      "end": 813.6
+    },
+    {
+      "row": 145,
+      "it": "Fu poi sul set di Telefoni bianchi di Dino Risi che conobbe i Vanzina",
+      "screen_text": "1976 · Telefoni bianchi · Dino Risi",
+      "start": 814.0,
+      "end": 819.2
+    },
+    {
+      "row": 146,
+      "it": "E da lì arrivarono tante piccole parti nei loro film",
+      "screen_text": "",
+      "start": 819.5,
+      "end": 822.3
+    },
+    {
+      "row": 147,
+      "it": "In un momento senza lavoro nel cinema andò a un colloquio in televisione pensando quello che sarà sarà",
+      "screen_text": "«Quello che sarà, sarà» — Paolo Baroni",
+      "start": 823.0,
+      "end": 829.7
+    },
+    {
+      "row": 148,
+      "it": "Da allora a ogni fine stagione tra giugno e luglio tornava a casa senza alcuna promessa per l'autunno eppure puntuale arrivava una nuova chiamata",
+      "screen_text": "",
+      "start": 830.4,
+      "end": 840.6
+    },
+    {
+      "row": 149,
+      "it": "Nel gennaio del 2026 parlando dei film dei Vanzina ha sorriso mi riconoscono per quelle particine",
+      "screen_text": "«Mi riconoscono per quelle particine»",
+      "start": 841.3,
+      "end": 848.8
+    },
+    {
+      "row": 150,
+      "it": "Essere presenti nelle case di un intero paese con tanta discrezione è una forma rara di eleganza",
+      "screen_text": "Essere presenti con tanta discrezione è una forma rara di eleganza.",
+      "start": 849.3,
+      "end": 855.2
+    },
+    {
+      "row": 151,
+      "it": "3 se amate riscoprire le vite degli attori che hanno accompagnato le vostre serate iscrivetevi a Dopo i Titoli di Coda qui le loro storie si raccontano con calma e con rispetto",
+      "screen_text": "ISCRIVITI · Dopo i Titoli di Coda",
+      "start": 856.1,
+      "end": 867.4
+    },
+    {
+      "row": 152,
+      "it": "3 mentre Baroni accoglieva gli ospiti su Rai 1 durante la pubblicità",
+      "screen_text": "",
+      "start": 868.4,
+      "end": 872.7
+    },
+    {
+      "row": 153,
+      "it": "Un altro attore di Cortina apriva una porta ben diversa quella del paradiso",
+      "screen_text": "…quella del paradiso",
+      "start": 873.2,
+      "end": 878.6
+    },
+    {
+      "row": 154,
+      "it": "Quel San Pietro bonario degli spot Lavazza aveva il volto di Riccardo Garrone",
+      "screen_text": "Riccardo Garrone",
+      "start": 879.1,
+      "end": 884.0
+    },
+    {
+      "row": 155,
+      "it": "Nel millenovecentottantatré era il padre di Roberto seduto a una tavola imbandita di Natale",
+      "screen_text": "NEL RUOLO DI · GIOVANNI COVELLI · Riccardo Garrone",
+      "start": 884.4,
+      "end": 890.5
+    },
+    {
+      "row": 156,
+      "it": "Tutti aspettavano un brindisi solenne e lui chiudeva il momento con un sospiro di sollievo",
+      "screen_text": "",
+      "start": 890.9,
+      "end": 896.6
+    },
+    {
+      "row": 157,
+      "it": "E anche questo Natale se lo semo levato dalle palle",
+      "screen_text": "«E anche questo Natale... se lo semo levato dalle palle»",
+      "start": 897.2,
+      "end": 900.5
+    },
+    {
+      "row": 158,
+      "it": "Nato a Roma e formato all'accademia Silvio D'Amico",
+      "screen_text": "Roma · Accademia Silvio D'Amico",
+      "start": 901.4,
+      "end": 904.6
+    },
+    {
+      "row": 159,
+      "it": "Aveva attraversato decenni di grande cinema",
+      "screen_text": "La dolce vita · 1960",
+      "start": 904.9,
+      "end": 907.4
+    },
+    {
+      "row": 160,
+      "it": "Da Federico Fellini a Dino Risi fino al Calboni di Fantozzi subisce ancora",
+      "screen_text": "1983 · Fantozzi subisce ancora · Calboni",
+      "start": 907.8,
+      "end": 912.8
+    },
+    {
+      "row": 161,
+      "it": "Dagli anni 90 la televisione lo rese ancora più familiare prima con le pubblicità del caffè",
+      "screen_text": "anni '90",
+      "start": 913.3,
+      "end": 918.8
+    },
+    {
+      "row": 162,
+      "it": "Poi come nonno Nicola in Un medico in famiglia",
+      "screen_text": "Un medico in famiglia · nonno Nicola",
+      "start": 919.2,
+      "end": 921.8
+    },
+    {
+      "row": 163,
+      "it": "Bastava la sua voce pacata per trasformare una battuta in un classico",
+      "screen_text": "Bastava la sua voce pacata per trasformare una battuta in un classico.",
+      "start": 922.4,
+      "end": 926.3
+    },
+    {
+      "row": 164,
+      "it": "Riccardo Garrone è morto in un ospedale di Milano nel marzo del 2016",
+      "screen_text": "Riccardo Garrone · Milano, marzo 2016",
+      "start": 927.0,
+      "end": 931.8
+    },
+    {
+      "row": 165,
+      "it": "A 89 anni 7 anni più tardi Christian De Sica lo ha ricordato attraverso i gesti di quel padre",
+      "screen_text": "Christian De Sica ricorda…",
+      "start": 931.9,
+      "end": 938.7
+    },
+    {
+      "row": 166,
+      "it": "Sullo schermo leggeva il Corriere dello Sport guardava la boxe su Canale 5 e la moglie lo rimproverava",
+      "screen_text": "",
+      "start": 938.9,
+      "end": 946.2
+    },
+    {
+      "row": 167,
+      "it": "Un ritratto tenero che dice quanto quel compagno di set sia rimasto vivo",
+      "screen_text": "Un ritratto tenero.",
+      "start": 946.7,
+      "end": 951.4
+    },
+    {
+      "row": 168,
+      "it": "Quindi quel padre non vedeva l'ora che le feste finissero per chi interpretava suo figlio invece quel Natale cambiò ogni cosa",
+      "screen_text": "",
+      "start": 952.6,
+      "end": 960.0
+    },
+    {
+      "row": 169,
+      "it": "Eccoci eccoci alla promessa fatta all'inizio è Christian De Sica l'attore che deve a questa commedia la svolta decisiva",
+      "screen_text": "NEL RUOLO DI · ROBERTO COVELLI · Christian De Sica",
+      "start": 962.1,
+      "end": 969.3
+    },
+    {
+      "row": 170,
+      "it": "Lo ha scritto lui stesso nel 2023 questo film",
+      "screen_text": "2023",
+      "start": 969.7,
+      "end": 973.6
+    },
+    {
+      "row": 171,
+      "it": "Vacanze di Natale è la mia fortuna con questo io svolto",
+      "screen_text": "«Questo film, Vacanze di Natale, è la mia fortuna. Con questo io svolto.»",
+      "start": 974.2,
+      "end": 978.5
+    },
+    {
+      "row": 172,
+      "it": "Dal Felicino di Sapore di mare al Roberto Covelli di Cortina Christian aveva davanti una strada tutta da costruire",
+      "screen_text": "FELICINO → ROBERTO COVELLI",
+      "start": 979.4,
+      "end": 986.8
+    },
+    {
+      "row": 173,
+      "it": "Portava un cognome importante ma ha raccontato di aver avuto la fortuna di non soffrire mai di essere un figlio d'arte",
+      "screen_text": "Vittorio De Sica",
+      "start": 987.3,
+      "end": 994.6
+    },
+    {
+      "row": 174,
+      "it": "Dal padre Vittorio aveva imparato una regola precisa la comicità è una cosa seria",
+      "screen_text": "«La comicità è una cosa seria»",
+      "start": 995.0,
+      "end": 1000.6
+    },
+    {
+      "row": 175,
+      "it": "Nel 1984 alla Bocconi di Milano nacque un club di suoi ammiratori",
+      "screen_text": "Milano · 1984",
+      "start": 1001.5,
+      "end": 1006.9
+    },
+    {
+      "row": 176,
+      "it": "Christian corse a dirlo alla madre convinto di reggere finalmente il confronto con il padre",
+      "screen_text": "",
+      "start": 1007.3,
+      "end": 1012.1
+    },
+    {
+      "row": 177,
+      "it": "Lei chiese quanti fossero gli iscritti sentito il numero 150",
+      "screen_text": "150 iscritti",
+      "start": 1012.7,
+      "end": 1017.4
+    },
+    {
+      "row": 178,
+      "it": "Rispose scherzando che dovevano essere tutti degli stupidi in casa de sica l'ironia serviva a tenere i piedi per terra",
+      "screen_text": "In casa De Sica l'ironia serviva a tenere i piedi per terra.",
+      "start": 1017.7,
+      "end": 1025.1
+    },
+    {
+      "row": 179,
+      "it": "Dal 1990 la coppia con Massimo Boldi diventò un appuntamento fisso del Natale",
+      "screen_text": "con Massimo Boldi · dal 1990",
+      "start": 1025.7,
+      "end": 1031.3
+    },
+    {
+      "row": 180,
+      "it": "Premiato nel 2000 con un David speciale",
+      "screen_text": "2000 · David speciale",
+      "start": 1031.7,
+      "end": 1034.3
+    },
+    {
+      "row": 181,
+      "it": "I due si sono ritrovati nel 2018 con Amici come prima",
+      "screen_text": "2018 · Amici come prima",
+      "start": 1035.0,
+      "end": 1038.8
+    },
+    {
+      "row": 182,
+      "it": "Il 6 novembre 2026, parlando all'ANSA, Christian ha osservato",
+      "screen_text": "OGGI · ANSA, 6 novembre 2026",
+      "start": 1039.6,
+      "end": 1044.6
+    },
+    {
+      "row": 183,
+      "it": "Oggi i cinepanettoni non si possono più fare perché non si possono più dire certe cose la società è cambiata",
+      "screen_text": "«Oggi i cinepanettoni non si possono più fare, perché non si possono più dire certe cose.»",
+      "start": 1045.0,
+      "end": 1051.9
+    },
+    {
+      "row": 184,
+      "it": "Ma la riconoscenza resta intatta devo tutto a quei film",
+      "screen_text": "«Devo tutto a quei film» — Christian De Sica",
+      "start": 1052.4,
+      "end": 1056.0
+    },
+    {
+      "row": 185,
+      "it": "Christian custodisce ancora l'immagine del cinema Adriano dove gli spettatori cantavano le canzoni e ripetevano le battute",
+      "screen_text": "Roma · Cinema Adriano",
+      "start": 1057.0,
+      "end": 1064.8
+    },
+    {
+      "row": 186,
+      "it": "A memoria abbiamo seguito nove percorsi diversi tra chi continua a lavorare e chi vive nel nostro affetto",
+      "screen_text": "9 percorsi",
+      "start": 1065.4,
+      "end": 1070.9
+    },
+    {
+      "row": 187,
+      "it": "Una commedia resiste al tempo quando smette di appartenere solo allo schermo e diventa parte della nostra vita grazie",
+      "screen_text": "Una commedia resiste al tempo quando diventa parte della nostra vita.",
+      "start": 1071.3,
+      "end": 1079.0
+    },
+    {
+      "row": 188,
+      "it": "In quale anno avete visto per la prima volta Vacanze di Natale e con chi eravate scrivetelo nei commenti Vi leggeremo con piacere",
+      "screen_text": "In che anno l'avete visto per la prima volta? E con chi? · Scrivetelo nei commenti",
+      "start": 1079.8,
+      "end": 1087.9
+    },
+    {
+      "row": 189,
+      "it": "E se volete rivedere Guido Nicheli nei panni di Zampetti la storia dei ragazzi della terza C vi aspetta in un altro racconto di Dopo i Titoli di Coda",
+      "screen_text": "I ragazzi della 3ª C",
+      "start": 1088.4,
+      "end": 1098.1
     }
   ],
   "cast": [

@@ -111,7 +111,9 @@ def render(sb_path, out, start=0.0, end=None, stills=None, crf=18, draft=False):
     base = os.path.dirname(os.path.abspath(sb_path))
     design = load_design(sb, base)
     ctx = Ctx(os.path.join(base, sb.get("assets_dir", "assets")), design)
-    frame, scenes = make_frame_fn(sb, ctx)
+    streaming = sb.get("full_episode") and design.get("revision")==2 and not (start or draft or stills) and end is None
+    if not streaming:
+        frame, scenes = make_frame_fn(sb, ctx)
     end = min(end or sb["end"], sb["end"])
     if stills:
         os.makedirs(stills, exist_ok=True)
@@ -120,19 +122,23 @@ def render(sb_path, out, start=0.0, end=None, stills=None, crf=18, draft=False):
         ctx.events.clear(); ctx._seen.clear()
     os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
     tmp = out + ".video.mp4"
-    vf = ["-vf", "scale=1280:720"] if draft else []
-    pr = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
-                           "-r", str(FPS), "-i", "-", *vf, "-c:v", "libx264", "-preset", "veryfast" if draft else "medium",
-                           "-crf", str(23 if draft else crf), "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
-    for i in range(int(round(start * FPS)), int(round(end * FPS))):
-        ctx.now = i / FPS - start
-        img = frame(i / FPS)
-        if draft:
-            img = draft_overlay(img, i / FPS, sb["scenes"])
-        pr.stdin.write(img.tobytes())
-    pr.stdin.close()
-    if pr.wait():
-        raise SystemExit("ffmpeg lỗi khi ghi hình")
+    if streaming:
+        from .full_encode import encode
+        encode(sb, ctx, tmp, crf)
+    else:
+        vf = ["-vf", "scale=1280:720"] if draft else []
+        pr = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+                               "-r", str(FPS), "-i", "-", *vf, "-c:v", "libx264", "-preset", "veryfast" if draft else "medium",
+                               "-crf", str(23 if draft else crf), "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
+        for i in range(int(round(start * FPS)), int(round(end * FPS))):
+            ctx.now = i / FPS - start
+            img = frame(i / FPS)
+            if draft:
+                img = draft_overlay(img, i / FPS, sb["scenes"])
+            pr.stdin.write(img.tobytes())
+        pr.stdin.close()
+        if pr.wait():
+            raise SystemExit("ffmpeg lỗi khi ghi hình")
     dur = end - start
     sp = SFX.check_overlap(ctx.events)
     sfx_wav, mus_wav = out + ".sfx.wav", out + ".music.wav"
@@ -151,7 +157,10 @@ def render(sb_path, out, start=0.0, end=None, stills=None, crf=18, draft=False):
         last = "m1"
     else:
         print("Chưa có nhạc nền (storyboard.music) — dựng không nhạc.", file=sys.stderr)
-    mix += f";[{last}]alimiter=limit=0.85:level=false,afade=t=out:st={max(0, dur - 0.6)}:d=0.6[a]"
+    if streaming:
+        mix += f";[{last}]alimiter=limit=0.78:level=false:latency=true[a]"
+    else:
+        mix += f";[{last}]alimiter=limit=0.85:level=false,afade=t=out:st={max(0, dur - 0.6)}:d=0.6[a]"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", mix, "-map", "0:v", "-map", "[a]",
                     "-t", str(dur), "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out], check=True)
     for p in (tmp, sfx_wav, mus_wav):

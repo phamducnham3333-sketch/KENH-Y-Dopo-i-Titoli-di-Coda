@@ -393,3 +393,56 @@ def test_v12_bergamo_rome_and_water():
     assert mask.getpixel(italy_xy(41.9, 12.5)) == 217
     assert mask.getpixel(italy_xy(41.9, 11.7)) == 0
     assert mask.getpixel(italy_xy(42, 16)) == 0
+
+
+def test_vacanze_full_source_and_reuse():
+    import hashlib
+    from collections import Counter
+    from pathlib import Path
+    from engine.storyboard import image_refs, load
+    base=Path(ROOT)/"episodes/vacanze-di-natale"
+    sb=load(base/"storyboard.json")
+    rows=json.loads((base/"source.json").read_text())["rows"]
+    assert len(sb["scenes"])==len(rows)==189
+    digests=Counter()
+    previous=set()
+    empty=[]
+    for sc,row in zip(sb["scenes"],rows):
+        assert sc["text"]==row["screen_text"]
+        current={hashlib.sha256((base/"images"/r["image"]).read_bytes()).digest() for r in image_refs(sc)}
+        if not current:
+            empty.append(sc["row"])
+        assert not current & previous
+        previous=current
+        digests.update(current)
+        if current and sc["end"]-sc["start"]>7:
+            assert sc["push"] or sc["layout"] in ("memoriam","name_card")
+    assert max(digests.values())==2
+    assert empty==[18,44,46,47,49,50,82,109,110,129,150,151,163,167,177,178,187,188,189]
+    assert [s['row'] for s in sb['scenes'] if s['layout']=='memoriam']==[54,94,132,164]
+    assert all(s["closing"]==sb["end"]-20 for s in sb["scenes"][-3:])
+
+
+def test_vacanze_full_map_and_baroni():
+    from engine.vacanze import italy_xy, map_frame
+    from engine.storyboard import load
+    x,y=italy_xy(45.70,9.67)
+    assert 320<y<380 and x==816
+    im=map_frame({"map":"bergamo","text":"Bergamo · 1934"})(1,3.5)
+    assert im.getpixel((x+19,y))==(245,184,46)
+    sc=load(os.path.join(ROOT,'episodes/vacanze-di-natale/storyboard.json'))['scenes'][139]
+    assert sc["people"]==["Paolo Baroni"]
+    assert sc["crop"][0]>.5 and sc["crop"][1]>=73/720
+
+
+def test_full_encoder_static_frames_have_distinct_times(tmp_path):
+    import av
+    from engine.full_encode import encode
+    path=str(tmp_path/"sample.mp4")
+    ctx=Ctx("",{"version":3})
+    scenes=[dict(row=i+1,start=i/2,end=(i+1)/2,revision=2,shots=[],text="Prova",
+                 layout="note",flash=bool(i)) for i in range(2)]
+    encode({"scenes":scenes},ctx,path,18)
+    with av.open(path) as f:
+        times=[frame.time for frame in f.decode(video=0)]
+    assert times==pytest.approx([i/30 for i in range(30)])

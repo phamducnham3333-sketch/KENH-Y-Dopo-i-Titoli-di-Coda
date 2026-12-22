@@ -1,4 +1,4 @@
-"""Vacanze di Natale v12, phần 1. Chạy từ thư mục bất kỳ."""
+"""Vacanze di Natale v12, toàn tập. Chạy từ thư mục bất kỳ."""
 
 import csv
 import json
@@ -44,7 +44,34 @@ crops = {
     "39": (122, 15, 688, 628),
     "41": (618, 84, 1260, 526),
 }
+crops.update(
+    {
+        "107": (0, 52, 800, 537),
+        "57": (705, 23, 1740, 1056),
+        "99": (175, 10, 559, 406),
+        "101": (115, 0, 615, 325),
+        "112": (0, 38, 800, 493),
+        "118": (111, 0, 600, 350),
+        "140": (745, 76, 1237, 609),
+        "155": (328, 0, 904, 735),
+        "158": (136, 0, 471, 427),
+        "169": (0, 0, 615, 600),
+        "170": (239, 0, 1070, 595),
+        "71": (611, 0, 1278, 720),
+        "24": (0, 158, 510, 502),
+    }
+)
 layouts = {
+    **dict.fromkeys([57, 79, 99, 118, 140, 155, 169], "name_card"),
+    **dict.fromkeys([94, 132, 164], "memoriam"),
+    **dict.fromkeys([82, 109, 150, 163, 167, 178, 187], "note"),
+    110: "timeline",
+    113: "split",
+    129: "study",
+    151: "subscribe",
+    177: "counter",
+    188: "question",
+    189: "end_screen",
     1: "ensemble",
     2: "flip",
     12: "split",
@@ -76,7 +103,7 @@ for key, time, it, vi, desc, kind, status, url, label, note in sheet:
         continue
     key = str(key)
     n = int(re.match(r"\d+", key)[0])
-    if n > 55:
+    if n > 189:
         break
     if time:
         start, stop = map(seconds, time.split(" – "))
@@ -93,10 +120,14 @@ for key, time, it, vi, desc, kind, status, url, label, note in sheet:
         scenes.append(sc)
         chapter = False
     assert n == sc["row"]
+    if n == 177:
+        sc.update(target=150, label="iscritti")
     if kind == "ĐỒ HOẠ":
         sc["graphic"] = desc
         continue
-    _, caption, path, page, link = files[{"31": "55", "1c": "83"}.get(key, key)]
+    _, caption, path, page, link = files[
+        {"31": "55", "1c": "83", "161": "152"}.get(key, key)
+    ]
     credits[key] = dict(caption=caption, page=page, url=link)
     people = [p for p in cast if p in desc]
     ref = dict(
@@ -133,18 +164,67 @@ for key, time, it, vi, desc, kind, status, url, label, note in sheet:
         )
     if key == "41":
         ref.update(mode="KHUNG", bounds=[1284, 884])
+    if n in (71, 112, 161, 168, 56, 127, 102, 128):
+        ref.update(mode="KHUNG", bounds=[1700, 970])
     if n == 1:
         ref["role"] = cast[people[0]]["role"]
-    if n in (19, 39, 54):
+    if sc["layout"] in ("name_card", "memoriam"):
+        if n > 55:
+            ref["contain"] = True
+        if n == 140:
+            ref["note"] = "Người đeo kính bên phải theo xác nhận của chủ kênh."
         sc.update({k: v for k, v in ref.items() if k not in ("row", "note")})
         sc.update(name=people[0], solo=True, role=cast[people[0]]["role"])
     else:
         sc["shots"].append(ref)
-assert len(scenes) == 55 and len(credits) == 59
-for sc, nxt in zip(scenes, scenes[1:] + [dict(start=308.6)]):
+assert len(scenes) == 189 and len(credits) == 181
+for sc, nxt in zip(scenes, scenes[1:] + [dict(start=1098.475)]):
     sc["end"] = nxt["start"]
     n = sc["row"]
     sc["push"] = n in (5, 8, 10, 14, 15, 17, 21, 22, 26, 31, 34, 35, 36, 38, 45, 52, 55)
+    if n > 55:
+        dur = sc["end"] - sc["start"]
+        sc["push"] = sc["layout"] == "shots" and (
+            dur > 7
+            or n
+            in (
+                58,
+                62,
+                64,
+                68,
+                70,
+                74,
+                81,
+                88,
+                92,
+                98,
+                106,
+                111,
+                114,
+                119,
+                123,
+                128,
+                134,
+                137,
+                144,
+                152,
+                156,
+                159,
+                165,
+                171,
+                176,
+                179,
+                182,
+            )
+        )
+        if (
+            sc["push"]
+            and sc["shots"][0]["mode"] == "TRAN"
+            and int(sizes[sc["shots"][0]["image"]]["rong_goc"]) < 1332
+        ):
+            sc["shots"][0].update(mode="KHUNG", bounds=[1700, 970])
+        if n in (85,):
+            sc["whole_push"] = True
     sc["revision"] = 2
     if n in (12, 42):
         sc.update(push=True, whole_push=True)
@@ -164,6 +244,8 @@ for sc, nxt in zip(scenes, scenes[1:] + [dict(start=308.6)]):
         42: 4.633,
         52: 2.2,
     }.get(n, 0)
+    if n in (187, 188, 189):
+        sc["closing"] = 1098.475 - 20
     if n == 22:
         sc["end"] = 121.6
     if n == 23:
@@ -187,9 +269,10 @@ for filename, data in {
         assets_dir="images",
         design="design.json",
         source="source.json",
-        end=308.6,
+        end=1098.475,
+        full_episode=True,
         scenes=scenes,
-        note="Chủ kênh yêu cầu nháp chỉ giọng và hiệu ứng, chưa chọn nhạc.",
+        note="Chủ kênh tự thêm nhạc sau, chỉ dùng voice và hiệu ứng.",
     ),
 }.items():
     (base / (filename + ".json")).write_text(

@@ -57,6 +57,16 @@ def write(im, xy, text, size, weight=0, color=WHITE, anchor="mt"):
         x += draw.textlength(part, font=font)
 
 
+def wrap(text, size, weight, limit):
+    if metrics(text, size, weight)[2] <= limit:
+        return [text]
+    words = text.split()
+    opts = [(" ".join(words[:i]), " ".join(words[i:])) for i in range(1, len(words))]
+    return min(
+        opts, key=lambda pair: max(metrics(line, size, weight)[2] for line in pair)
+    )
+
+
 def band(im, text, right=False, point=None, accent=False):
     if not text:
         return
@@ -68,6 +78,11 @@ def band(im, text, right=False, point=None, accent=False):
             items.append(("— " + by, 36, 0, CREAM))
     else:
         items = [(text, 44, 0, WHITE)]
+    items = [
+        (line, s, w, c)
+        for txt, s, w, c in items
+        for line in wrap(txt, s, w, 1400 if quote else 1660)
+    ]
     bounds = [metrics(line, s, w) for line, s, w, c in items]
     width = max(r - l for l, t, r, b in bounds)
     if quote and width > 1400:
@@ -168,7 +183,19 @@ def still(ctx, sc):
     layer = None if full else blur(pic)
     row = sc["row"]
     # Keep the forehead in the visible area on portraits close to the upper edge.
-    cy = {15: 0.02, 17: 0, 32: 0.30, 33: 0.65, 36: 0, 37: 0.12, 55: 0}.get(row, 0.5)
+    cy = {
+        15: 0.02,
+        17: 0,
+        32: 0.30,
+        33: 0.65,
+        36: 0,
+        37: 0.12,
+        55: 0,
+        59: 0,
+        134: 0,
+        141: 0,
+        143: 0.45,
+    }.get(row, 0.5)
     moving = sc["push"]
     if moving and not full:
         shrink = min(
@@ -213,10 +240,18 @@ def card(ctx, sc):
     base = background().copy()
     if sc["layout"] == "memoriam":
         name, years = sc["text"].split(" · ")
-        base.paste(ImageOps.expand(pic.resize((580, 870)), 4, WHITE), (1096, 101))
-        write(base, (125, 415), name, 104, 800, WHITE, "lt")
+        if sc["row"] == 54:
+            pic = pic.resize((580, 870))
+        else:
+            factor = min(2, 870 / pic.width, 910 / pic.height)
+            pic = pic.resize(tuple(round(q * factor) for q in pic.size))
+        base.paste(
+            ImageOps.expand(pic, 4, WHITE),
+            (1386 - pic.width // 2, 536 - pic.height // 2),
+        )
+        write(base, (125, 415), name, 104 if sc["row"] == 54 else 79, 800, WHITE, "lt")
         ImageDraw.Draw(base).rectangle((130, 565, 310, 574), GOLD)
-        write(base, (125, 618), years, 78, 700, CREAM, "lt")
+        write(base, (125, 618), years, 78 if sc["row"] == 54 else 55, 700, CREAM, "lt")
         return lambda t: base
     if sc.get("contain"):
         panel = ImageOps.fit(blur(pic), (998, H))
@@ -252,6 +287,13 @@ def card(ctx, sc):
             write(im, (x, 521), last, 88, 900, GOLD, "lt")
             ImageDraw.Draw(im).rectangle((x, 641, x + 185, 648), GOLD)
             write(im, (x, 687), name, 56, 700, WHITE, "lt")
+            return im
+        if metrics(role, 88, 900)[2] > 790:
+            first, last = role.split(" ", 1)
+            write(im, (x, 426), first, 88, 900, GOLD, "lt")
+            write(im, (x, 523), last, 88, 900, GOLD, "lt")
+            ImageDraw.Draw(im).rectangle((x, 638, x + 185, 645), GOLD)
+            write(im, (x, 688), name, 56, 700, WHITE, "lt")
             return im
         write(im, (x, 441), role, 88, 900, GOLD, "lt")
         ImageDraw.Draw(im).rectangle((x, 573, x + 185, 580), GOLD)
@@ -307,7 +349,7 @@ def split(ctx, sc):
 
 
 def italy_xy(lat, lon):
-    return round(960 + (lon - 12.5) * 58.5), round(540 + (41.65 - lat) * 78)
+    return round(960 + (lon - 12.5) * 51), round(345 + (45.70 - lat) * 68)
 
 
 def map_frame(sc):
@@ -343,14 +385,19 @@ def map_frame(sc):
             draw.ellipse((x - 6, y - 6, x + 6, y + 6), GOLD)
         for x, y in [start, end] if key == "route" and progress > 0.98 else [start]:
             p = t % 1
-            r = 14 + p * 38
+            radius = 24 if italy else 12
+            r = radius + 2 + p * 38
             draw.ellipse(
                 (x - r, y - r, x + r, y + r),
                 outline=(245, 184, 46, round(255 * (1 - p))),
                 width=4,
             )
-            draw.ellipse((x - 12, y - 12, x + 12, y + 12), GOLD, INK, 3)
-        x, y = {"bergamo": (334, 179), "rio": (809, 744), "route": (1040, 252)}[key]
+            draw.ellipse((x - radius, y - radius, x + radius, y + radius), GOLD, INK, 3)
+        x, y = {
+            "bergamo": (start[0] + 42, start[1] - 34),
+            "rio": (809, 744),
+            "route": (1040, 252),
+        }[key]
         if key != "route" or progress > 0.90:
             band(im, sc["text"], point=(x, y), accent=True)
         return im
@@ -419,7 +466,22 @@ def bell(sc):
 
 def build(ctx, sc, opening):
     lay = sc["layout"]
-    if lay in ("ensemble", "flip"):
+    if sc.get("closing") or lay in ("timeline", "study", "subscribe", "counter"):
+        render = graphic(ctx, sc)
+    elif sc["row"] == 113:
+        pair = background().copy()
+        for i, (r, label) in enumerate(zip(sc["shots"], sc["text"].split(" | "))):
+            src = photo(ctx, r)
+            panel = ImageOps.fit(blur(src), (960, H))
+            v = ImageOps.contain(src, (926, 828))
+            panel.paste(
+                ImageOps.expand(v, 4, WHITE), (476 - v.width // 2, 443 - v.height // 2)
+            )
+            pair.paste(panel, (960 * i, 0))
+            band(pair, label, point=(96 + i * 960, 909), accent=True)
+        ImageDraw.Draw(pair).rectangle((955, 0, 964, 1079), GOLD)
+        render = lambda t: pair
+    elif lay in ("ensemble", "flip"):
         render = grid(ctx, sc, opening)
     elif lay in ("name_card", "memoriam"):
         render = card(ctx, sc)
@@ -445,7 +507,8 @@ def build(ctx, sc, opening):
     elif lay == "note":
         fade = 1.45 if sc["row"] == 47 else 0.65
         note = background().copy()
-        write(note, (960, 540), sc["text"], 56, -1, WHITE, "mm")
+        fade = max(fade, sc["end"] - sc["start"] - 6.9)
+        paragraph(note, sc["text"], 540, 56, -1)
         render = lambda t: (
             Image.blend(background(), note, ease_flip(t / fade)) if t < fade else note
         )
@@ -467,6 +530,95 @@ def build(ctx, sc, opening):
     def frame(t, duration):
         if sc.get("flash") and round(t * 30) < 2:
             return Image.new("RGB", (W, H), "white")
-        return render(t)
+        im = render(t)
+        if lay in ("name_card", "memoriam") and duration > 7 and t < 1.4:
+            return Image.blend(background(), im, ease_flip(t / 1.4))
+        return im
+
+    return frame
+
+
+def paragraph(im, text, y, size, weight, color=WHITE):
+    lines = wrap(text, size, weight, 1640)
+    for i, line in enumerate(lines):
+        write(
+            im,
+            (960, y + int((i - (len(lines) - 1) / 2) * size * 1.5)),
+            line,
+            size,
+            weight,
+            color,
+            "mm",
+        )
+
+
+def graphic(ctx, sc):
+    lay, text = sc["layout"], sc["text"]
+    duration = sc["end"] - sc["start"]
+    cache = {}
+
+    def frame(t):
+        phase = min(2, int(t / duration * 3))
+        closing = sc.get("closing", float("inf")) <= sc["start"] + t
+        if lay == "counter":
+            ctx.sfx(("count", sc["row"]), "tick", t)
+        key = (
+            phase if lay == "timeline" else 0,
+            closing,
+            lay == "subscribe" and t >= duration / 2,
+        )
+        dynamic = (lay == "counter" and t <= 1.68) or (lay == "subscribe" and t < 0.65)
+        if not dynamic and key in cache:
+            return cache[key]
+        im = background().copy()
+        d = ImageDraw.Draw(im)
+        if lay == "timeline":
+            d.line((325, 545, 1595, 545), CREAM, 5)
+            for i, title in enumerate(text.split(" · ")):
+                year, film = title.split(" ", 1)
+                x = 325 + 635 * i
+                color = GOLD if phase == i else CREAM
+                r = 20 if phase == i else 11
+                d.ellipse((x - r, 545 - r, x + r, 545 + r), color)
+                write(im, (x, 420), year, 97, 900, color, "mm")
+                write(im, (x, 651), film, 55, 700, WHITE, "mm")
+        elif lay == "counter":
+            number = round(sc["target"] * ease_flip(min(1, t / 1.65)))
+            write(im, (960, 458), str(number), 258, 900, GOLD, "mm")
+            write(im, (960, 694), sc["label"], 70, 0, WHITE, "mm")
+        elif lay == "subscribe":
+            ctx.sfx(("subscribe", sc["row"]), "whoosh", t - 0.1)
+            button, title = text.split(" · ")
+            write(im, (960, 404), title, 92, 900, WHITE, "mm")
+            x = 960 - int(40 * (1 - ease(t / 0.5)))
+            d.rounded_rectangle(
+                (x - 251, 559, x + 251, 705), 24, GOLD if t < duration / 2 else WHITE
+            )
+            write(im, (x, 632), button, 67, 0, INK, "mm")
+        elif lay == "study":
+            name, stage, topic = text.split(" · ")
+            write(im, (960, 395), name, 105, 800, WHITE, "mm")
+            d.rectangle((821, 532, 1099, 539), GOLD)
+            write(im, (960, 646), stage + " · " + topic, 68, 0, CREAM, "mm")
+        else:
+            if closing:
+                # Persistent slots for the linked episode and channel subscribe button.
+                d.rounded_rectangle((183, 551, 919, 965), 16, INK, CREAM, 4)
+                d.polygon([(510, 700), (510, 816), (610, 758)], GOLD)
+                d.ellipse((1290, 570, 1540, 820), INK, GOLD, 6)
+                write(im, (1415, 762), "+", 136, 0, GOLD, "mb")
+                write(im, (1415, 902), "ISCRIVITI", 56, 0, WHITE, "mm")
+            if lay == "question":
+                question, call = text.split(" · ")
+                paragraph(im, question, 205, 68, 800)
+                write(im, (960, 403), call, 53, 0, GOLD, "mm")
+            elif lay == "end_screen":
+                write(im, (960, 275), text, 103, 900, WHITE, "mm")
+                d.rectangle((805, 405, 1115, 413), GOLD)
+            else:
+                paragraph(im, text, 260 if closing else 540, 56, -1)
+        if not dynamic:
+            cache[key] = im
+        return im
 
     return frame
