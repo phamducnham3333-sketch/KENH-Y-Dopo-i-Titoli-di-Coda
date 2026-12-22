@@ -56,23 +56,24 @@
           "role": "Ivana"
         },
         {
-          "image": "2c.jpg",
+          "image": "83.jpg",
           "row": "1c",
           "people": [
             "Mario Brega"
           ],
           "others": [],
-          "note": "Brega theo mẫu A, giữ nguyên qua cảnh 2",
+          "note": "Ảnh Brega trẻ giữ nguyên qua cảnh 2",
+          "contain": true,
           "mode": "KHUNG",
           "bounds": [
-            897,
-            970
+            1222,
+            954
           ],
           "crop": [
-            0.014705882352941176,
-            0.12360939431396786,
-            0.8836898395721925,
-            0.6761433868974042
+            0.0,
+            0.0,
+            1.0,
+            1.0
           ],
           "role": "Arturo Marchetti"
         },
@@ -237,7 +238,7 @@
           ]
         }
       ],
-      "note": "Mở đầu, nhịp 2 · Chữ: VACANZE DI NATALE · 1983 · Số liệu/năm giữ đúng cột chữ v11, có thể không đọc thành tiếng.",
+      "note": "Mở đầu, nhịp 2 · Chữ: VACANZE DI NATALE · 1983 · Số liệu/năm giữ đúng cột chữ v12, có thể không đọc thành tiếng.",
       "end": 10.6,
       "push": false,
       "revision": 2,
@@ -392,7 +393,7 @@
           ]
         }
       ],
-      "note": "Ảnh phim có Baroni, khoanh mờ quanh mặt ông · Chữ: Cortina · 1983 · Số liệu/năm giữ đúng cột chữ v11, có thể không đọc thành tiếng.",
+      "note": "Ảnh phim có Baroni, khoanh mờ quanh mặt ông · Chữ: Cortina · 1983 · Số liệu/năm giữ đúng cột chữ v12, có thể không đọc thành tiếng.",
       "end": 36.4,
       "push": false,
       "revision": 2,
@@ -486,7 +487,7 @@
           ]
         }
       ],
-      "note": "Ảnh hậu trường · Chữ: Cortina d'Ampezzo · mùa thu 1983 · Số liệu/năm giữ đúng cột chữ v11, có thể không đọc thành tiếng.",
+      "note": "Ảnh hậu trường · Chữ: Cortina d'Ampezzo · mùa thu 1983 · Số liệu/năm giữ đúng cột chữ v12, có thể không đọc thành tiếng.",
       "end": 51.7,
       "push": true,
       "revision": 2,
@@ -626,7 +627,7 @@
           ]
         }
       ],
-      "note": "Ảnh phim, số liệu trên ô đặc · Chữ: ≈ 3 TỶ LIA · HẠNG 9 · Số liệu/năm giữ đúng cột chữ v11, có thể không đọc thành tiếng.",
+      "note": "Ảnh phim, số liệu trên ô đặc · Chữ: ≈ 3 TỶ LIA · HẠNG 9 · Số liệu/năm giữ đúng cột chữ v12, có thể không đọc thành tiếng.",
       "end": 75.8,
       "push": true,
       "revision": 2,
@@ -720,7 +721,7 @@
           ]
         }
       ],
-      "note": "Ảnh Calà ở buổi kỷ niệm 40 năm · Chữ: 2023 · bản phục chế, chiếu lại ở rạp · Số liệu/năm giữ đúng cột chữ v11, có thể không đọc thành tiếng.",
+      "note": "Ảnh Calà ở buổi kỷ niệm 40 năm · Chữ: 2023 · bản phục chế, chiếu lại ở rạp · Số liệu/năm giữ đúng cột chữ v12, có thể không đọc thành tiếng.",
       "end": 95.6,
       "push": true,
       "revision": 2,
@@ -765,11 +766,13 @@
         1080
       ],
       "crop": [
-        0.10260416666666666,
-        0.0,
-        0.3625,
-        0.4186046511627907
+        0.2635416666666667,
+        0.15038759689922482,
+        0.37447916666666664,
+        0.5147286821705427
       ],
+      "contain": true,
+      "portrait_dx": -54,
       "name": "Jerry Calà",
       "solo": true,
       "role": "Billo",
@@ -928,7 +931,7 @@
           ]
         }
       ],
-      "note": "Ảnh nhóm, mốc thời gian trên ô đặc · Chữ: cuối thập niên 70 · nhóm Gatti di Vicolo Miracoli · Non Stop · Số liệu/năm giữ đúng cột chữ v11, có thể không đọc thành tiếng.",
+      "note": "Ảnh nhóm, mốc thời gian trên ô đặc · Chữ: cuối thập niên 70 · nhóm Gatti di Vicolo Miracoli · Non Stop · Số liệu/năm giữ đúng cột chữ v12, có thể không đọc thành tiếng.",
       "end": 130.6,
       "push": false,
       "revision": 2,
@@ -1114,7 +1117,7 @@
           ]
         }
       ],
-      "note": "Ảnh 773×515: khung, hiển thị tối đa 1455×970, nền hai bên = chính ảnh làm mờ, tối · Chữ: Berlin · 1993 · Số liệu/năm giữ đúng cột chữ v11, có thể không đọc thành tiếng.",
+      "note": "Ảnh 773×515: khung, hiển thị tối đa 1455×970, nền hai bên = chính ảnh làm mờ, tối · Chữ: Berlin · 1993 · Số liệu/năm giữ đúng cột chữ v12, có thể không đọc thành tiếng.",
       "end": 165.4,
       "push": false,
       "revision": 2,
@@ -1213,7 +1216,7 @@
           ]
         }
       ],
-      "note": "Ảnh lớn, tràn khung · Chữ: tháng 3/2023 · Số liệu/năm giữ đúng cột chữ v11, có thể không đọc thành tiếng.",
+      "note": "Ảnh lớn, tràn khung · Chữ: tháng 3/2023 · Số liệu/năm giữ đúng cột chữ v12, có thể không đọc thành tiếng.",
       "end": 179.6,
       "push": false,
       "revision": 2,
@@ -1244,7 +1247,7 @@
           ]
         }
       ],
-      "note": "Ảnh Calà ở Cortina 12/2023 (khác ảnh cảnh 15) · Chữ: Cortina · tháng 12/2023 · 40 năm · Số liệu/năm giữ đúng cột chữ v11, có thể không đọc thành tiếng.",
+      "note": "Ảnh Calà ở Cortina 12/2023 (khác ảnh cảnh 15) · Chữ: Cortina · tháng 12/2023 · 40 năm · Số liệu/năm giữ đúng cột chữ v12, có thể không đọc thành tiếng.",
       "end": 186.1,
       "push": true,
       "revision": 2,
@@ -1275,7 +1278,7 @@
           ]
         }
       ],
-      "note": "Ảnh tràn khung hôm nay · Chữ: HÔM NAY · 2026 · Số liệu/năm giữ đúng cột chữ v11, có thể không đọc thành tiếng.",
+      "note": "Ảnh tràn khung hôm nay · Chữ: HÔM NAY · 2026 · Số liệu/năm giữ đúng cột chữ v12, có thể không đọc thành tiếng.",
       "end": 192.3,
       "push": true,
       "revision": 2,
@@ -1795,7 +1798,7 @@
       "text": "Guido Nicheli · 1934 – 2007",
       "flash": false,
       "shots": [],
-      "note": "Tưởng niệm · Chữ: Guido Nicheli · 1934 – 2007 · Số liệu/năm giữ đúng cột chữ v11, có thể không đọc thành tiếng.",
+      "note": "Tưởng niệm · Chữ: Guido Nicheli · 1934 – 2007 · Số liệu/năm giữ đúng cột chữ v12, có thể không đọc thành tiếng.",
       "image": "54.webp",
       "people": [
         "Guido Nicheli"

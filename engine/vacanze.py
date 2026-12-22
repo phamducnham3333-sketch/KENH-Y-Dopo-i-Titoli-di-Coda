@@ -6,6 +6,7 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageOps
 import numpy as np
 from .v3 import background, brand, style, WHITE, CREAM, GOLD, INK, photo, ease_flip
 from .brand import W, H, ease
+from .glyphs import runs
 
 
 @lru_cache
@@ -29,10 +30,31 @@ def marker(im, n):
     )
 
 
+def segments(text, size, weight):
+    return runs(text, [typeface(size, weight), typeface(size, 700), typeface(size, 0)])
+
+
+def metrics(text, size, weight):
+    parts = segments(text, size, weight)
+    if len(parts) == 1:
+        return parts[0][0].getbbox(text, features=["lnum"])
+    boxes = [f.getbbox(s, anchor="ls", features=["lnum"]) for f, s in parts]
+    width = sum(f.getlength(s, features=["lnum"]) for f, s in parts)
+    return (0, min(b[1] for b in boxes), round(width), max(b[3] for b in boxes))
+
+
 def write(im, xy, text, size, weight=0, color=WHITE, anchor="mt"):
-    ImageDraw.Draw(im).text(
-        xy, text, font=typeface(size, weight), anchor=anchor, fill=color
-    )
+    parts = segments(text, size, weight)
+    draw = ImageDraw.Draw(im)
+    if len(parts) == 1:
+        draw.text(xy, text, font=parts[0][0], anchor=anchor, fill=color)
+        return
+    l, t, r, b = metrics(text, size, weight)
+    x = xy[0] - {"l": 0, "m": r / 2, "r": r}[anchor[0]]
+    y = xy[1] - {"t": t, "m": (t + b) / 2, "s": 0}[anchor[1]]
+    for font, part in parts:
+        draw.text((x, y), part, font=font, anchor="ls", fill=color)
+        x += draw.textlength(part, font=font)
 
 
 def band(im, text, right=False, point=None, accent=False):
@@ -40,13 +62,13 @@ def band(im, text, right=False, point=None, accent=False):
         return
     quote = text.startswith("«")
     if quote:
-        line, by = text.split(" — ")
-        items = [(line, 48, -1, WHITE), ("— " + by, 36, 0, CREAM)]
+        line, _, by = text.partition(" — ")
+        items = [(line, 48, -1, WHITE)]
+        if by:
+            items.append(("— " + by, 36, 0, CREAM))
     else:
         items = [(text, 44, 0, WHITE)]
-    bounds = [
-        typeface(s, w).getbbox(line, features=["lnum"]) for line, s, w, c in items
-    ]
+    bounds = [metrics(line, s, w) for line, s, w, c in items]
     width = max(r - l for l, t, r, b in bounds)
     if quote and width > 1400:
         raise ValueError(text)
@@ -71,7 +93,16 @@ def grid(ctx, sc, opening):
         ImageDraw.Draw(base).rectangle((x - 4, y - 4, x + 483, y + 333), WHITE)
 
         def tile(ref):
-            return photo(ctx, ref).resize((480, 330), Image.Resampling.LANCZOS)
+            src = photo(ctx, ref)
+            if ref.get("contain"):
+                panel = ImageOps.fit(blur(src), (480, 330))
+                portrait = ImageOps.contain(src, (480, 330), Image.Resampling.LANCZOS)
+                panel.paste(
+                    portrait,
+                    ((480 - portrait.width) // 2, (330 - portrait.height) // 2),
+                )
+                return panel
+            return src.resize((480, 330), Image.Resampling.LANCZOS)
 
         old = tile(r)
         base.paste(old, (x, y))
@@ -187,14 +218,41 @@ def card(ctx, sc):
         ImageDraw.Draw(base).rectangle((130, 565, 310, 574), GOLD)
         write(base, (125, 618), years, 78, 700, CREAM, "lt")
         return lambda t: base
-    base.paste(ImageOps.fit(pic, (998, H)), (922, 0))
-    heading, role, name = sc["text"].split(" · ")
+    if sc.get("contain"):
+        panel = ImageOps.fit(blur(pic), (998, H))
+        factor = min(2, 982 / pic.width, 968 / pic.height)
+        portrait = pic.resize(
+            tuple(round(d * factor) for d in pic.size), Image.Resampling.LANCZOS
+        )
+        panel.paste(
+            ImageOps.expand(portrait, 4, WHITE),
+            (
+                (998 - portrait.width) // 2 - 4 + sc.get("portrait_dx", 0),
+                (H - portrait.height) // 2 - 4,
+            ),
+        )
+    else:
+        panel = ImageOps.fit(pic, (998, H))
+    base.paste(panel, (922, 0))
+    parts = sc["text"].split(" · ")
+    heading, role, name = (
+        parts if len(parts) == 3 else (*parts[0].split(" DI ", 1), parts[1])
+    )
+    if len(parts) == 2:
+        heading += " DI"
 
     def frame(t):
         ctx.sfx(("card", sc["row"]), "whoosh", t - 0.1)
         im = base.copy()
         x = 106 - round(40 * (1 - ease(t / 0.5)))
         write(im, (x, 354), heading, 44, 0, CREAM, "lt")
+        if len(parts) == 2:
+            first, last = role.rsplit(" DI ", 1)
+            write(im, (x, 424), first + " DI", 88, 900, GOLD, "lt")
+            write(im, (x, 521), last, 88, 900, GOLD, "lt")
+            ImageDraw.Draw(im).rectangle((x, 641, x + 185, 648), GOLD)
+            write(im, (x, 687), name, 56, 700, WHITE, "lt")
+            return im
         write(im, (x, 441), role, 88, 900, GOLD, "lt")
         ImageDraw.Draw(im).rectangle((x, 573, x + 185, 580), GOLD)
         write(im, (x, 636), name, 56, 700, WHITE, "lt")
@@ -248,6 +306,10 @@ def split(ctx, sc):
     return frame
 
 
+def italy_xy(lat, lon):
+    return round(960 + (lon - 12.5) * 58.5), round(540 + (41.65 - lat) * 78)
+
+
 def map_frame(sc):
     key = sc["map"]
     italy = key == "bergamo"
@@ -260,7 +322,7 @@ def map_frame(sc):
     start = (771, 710)
     end = (1008, 354)
     if italy:
-        start = (771, 237)
+        start = italy_xy(45.70, 9.67)
 
     def frame(t, dur):
         im = base.copy()
@@ -288,7 +350,7 @@ def map_frame(sc):
                 width=4,
             )
             draw.ellipse((x - 12, y - 12, x + 12, y + 12), GOLD, INK, 3)
-        x, y = {"bergamo": (315, 186), "rio": (809, 744), "route": (1040, 252)}[key]
+        x, y = {"bergamo": (334, 179), "rio": (809, 744), "route": (1040, 252)}[key]
         if key != "route" or progress > 0.90:
             band(im, sc["text"], point=(x, y), accent=True)
         return im

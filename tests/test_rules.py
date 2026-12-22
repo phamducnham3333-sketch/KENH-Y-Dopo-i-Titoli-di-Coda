@@ -357,3 +357,39 @@ def test_vacanze_whole_photo_push_keeps_all_edges():
     assert early.getbbox()[1] > late.getbbox()[1] > 0
     assert late.getbbox()[2] < late.width and late.getbbox()[3] < late.height
     assert late.getpixel((late.width // 2, late.height // 2)) == (255, 0, 0, 255)
+
+
+def test_v12_all_screen_text_has_glyphs():
+    from openpyxl import load_workbook
+    from engine.vacanze import segments
+    from engine.glyphs import cmap
+    book = load_workbook(os.path.join(ROOT, 'episodes/vacanze-di-natale/phan_canh_v12.xlsx'),
+                         read_only=True, data_only=True)
+    rows = iter(book['1. Phân cảnh'].values)
+    header = next(rows)
+    label = header.index('Chữ trên màn hình')
+    scenes, arrows = set(), set()
+    for row in rows:
+        if not row[0]:
+            continue
+        key = int(str(row[0]).rstrip('abcdef'))
+        scenes.add(key)
+        text = row[label] or ''
+        if '→' in text:
+            arrows.add(key)
+        for weight in (0, -1, 400, 700, 900):
+            parts = segments(text, 44, weight)
+            assert ''.join(s for _, s in parts) == text
+            assert all(ord(c) in cmap(f.path) for f, run in parts for c in run)
+    book.close()
+    assert scenes == set(range(1, 190))
+    assert arrows == {23, 46, 125, 172}
+
+
+def test_v12_bergamo_rome_and_water():
+    from engine.vacanze import italy_xy, brand
+    mask = Image.open(brand / 'italy-land.png')
+    assert mask.getpixel(italy_xy(45.7, 9.67)) == 217
+    assert mask.getpixel(italy_xy(41.9, 12.5)) == 217
+    assert mask.getpixel(italy_xy(41.9, 11.7)) == 0
+    assert mask.getpixel(italy_xy(42, 16)) == 0

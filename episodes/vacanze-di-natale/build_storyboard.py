@@ -1,4 +1,4 @@
-"""Vacanze di Natale v11, phần 1. Chạy từ thư mục bất kỳ."""
+"""Vacanze di Natale v12, phần 1. Chạy từ thư mục bất kỳ."""
 
 import csv
 import json
@@ -7,7 +7,7 @@ from pathlib import Path
 from openpyxl import load_workbook
 
 base = Path(__file__).parent
-book = load_workbook(base / "phan_canh_v11.xlsx", data_only=True)
+book = load_workbook(base / "phan_canh_v12.xlsx", data_only=True)
 sheet = iter(book["1. Phân cảnh"].values)
 assert next(sheet) == (
     "#",
@@ -28,11 +28,11 @@ cast = {
 }
 files = {r[0]: r for r in list(csv.reader((base / "images/sources.csv").open()))[1:]}
 
-sizes = {r["anh"]: r for r in csv.DictReader((base / "co_anh_phan1.csv").open())}
+sizes = {r["anh"]: r for r in csv.DictReader((base / "co_anh.csv").open())}
 crops = {
     "1a": (360, 103, 1560, 928),
     "1b": (372, 54, 663, 254),
-    "2c": (11, 100, 661, 547),
+    "83": (0, 0, 611, 477),
     "1d": (33, 0, 408, 257),
     "1e": (95, 47, 432, 279),
     "1f": (0, 18, 417, 305),
@@ -40,7 +40,7 @@ crops = {
     "2b": (767, 53, 1471, 537),
     "2d": (0, 0, 528, 363),
     "2e": (200, 0, 1000, 550),
-    "19": (197, 0, 696, 540),
+    "19": (506, 194, 719, 664),
     "39": (122, 15, 688, 628),
     "41": (618, 84, 1260, 526),
 }
@@ -96,7 +96,7 @@ for key, time, it, vi, desc, kind, status, url, label, note in sheet:
     if kind == "ĐỒ HOẠ":
         sc["graphic"] = desc
         continue
-    _, caption, path, page, link = files[{"31": "55", "1c": "2c"}.get(key, key)]
+    _, caption, path, page, link = files[{"31": "55", "1c": "83"}.get(key, key)]
     credits[key] = dict(caption=caption, page=page, url=link)
     people = [p for p in cast if p in desc]
     ref = dict(
@@ -109,8 +109,10 @@ for key, time, it, vi, desc, kind, status, url, label, note in sheet:
     if key == "2c":
         continue
     if key == "1c":
-        key = "2c"
-        ref.update(image="2c.jpg", note="Brega theo mẫu A, giữ nguyên qua cảnh 2")
+        key = "83"
+        ref.update(
+            image="83.jpg", contain=True, note="Ảnh Brega trẻ giữ nguyên qua cảnh 2"
+        )
     spec = sizes[ref["image"]]
     ref["mode"] = spec["kieu"]
     ref["bounds"] = [
@@ -120,6 +122,8 @@ for key, time, it, vi, desc, kind, status, url, label, note in sheet:
         ref["crop"] = [
             v / int(spec[k]) for v, k in zip(crops[key], ["rong_goc", "cao_goc"] * 2)
         ]
+    if key == "19":
+        ref.update(contain=True, portrait_dx=-54)
     if key == "31":
         ref.update(
             mode="KHUNG",
@@ -172,7 +176,7 @@ for sc, nxt in zip(scenes, scenes[1:] + [dict(start=308.6)]):
         sc["caption_at"] = 5.766
     if n in (2, 7, 10, 14, 17, 24, 30, 33, 34, 35, 54):
         sc["note"] += (
-            " · Số liệu/năm giữ đúng cột chữ v11, có thể không đọc thành tiếng."
+            " · Số liệu/năm giữ đúng cột chữ v12, có thể không đọc thành tiếng."
         )
 for filename, data in {
     "source": dict(rows=rows, cast=list(cast.values())),
