@@ -2,13 +2,19 @@
 
 [Bảng xem nhanh 189 cảnh](bang-189-canh.jpg) · [Mười khung đã duyệt](khung-duyet/)
 
+## Đối chiếu với bản 035846c
+
+- [Cảnh 106](canh-106.jpg) giữ nguyên ảnh và watermark. Wikimedia Commons trả HTTP 403 nên chưa tải được ảnh tự do thay thế.
+- [Cảnh 117](canh-117.jpg) giữ nguyên. [Cảnh 118](canh-118.jpg) dùng phần bên phải của ảnh 130, từ (504, 5) đến (883, 454), đặt trong khung viền trên nền mờ.
+- Hai bản giữ nguyên 51.493 gói âm thanh và 32.811 gói hình ngoài thẻ Samantha. Thẻ chiếm 144 khung, từ 11:09.4 đến điểm chuyển cảnh 11:14.2, gồm khoảng nghỉ sau lời đọc.
+
 ## Tải và ghép video
 
 GitHub từ chối nhận tệp đính kèm Release. Hai phần dưới đây giữ nguyên toàn bộ dữ liệu của MP4 Full HD. Mình đã tải lại và so sánh bản ghép với bản xuất, khớp từng byte.
 
-- [Full HD phần aa, 90.000.000 byte](https://github.com/phamducnham3333-sketch/KENH-Y-Dopo-i-Titoli-di-Coda/raw/a3a0a3c3eaddd661cb6de389975f985b8f211d93/ban-nhap/vacanze-full/vacanze-di-natale-full.mp4.part-aa)
-- [Full HD phần ab, 73.903.654 byte](https://github.com/phamducnham3333-sketch/KENH-Y-Dopo-i-Titoli-di-Coda/raw/a3a0a3c3eaddd661cb6de389975f985b8f211d93/ban-nhap/vacanze-full/vacanze-di-natale-full.mp4.part-ab)
-- [Bản xem nhanh 720p, một file MP4](https://github.com/phamducnham3333-sketch/KENH-Y-Dopo-i-Titoli-di-Coda/raw/ban-nhap/vacanze-full/ban-nhap/vacanze-full/vacanze-di-natale-full-720p.mp4)
+- [Full HD phần aa, 90.000.000 byte](https://github.com/phamducnham3333-sketch/KENH-Y-Dopo-i-Titoli-di-Coda/raw/80bde5add3bb8f194871f1a45565ad463da94a32/ban-nhap/vacanze-full/vacanze-di-natale-full.mp4.part-aa)
+- [Full HD phần ab, 73.795.588 byte](https://github.com/phamducnham3333-sketch/KENH-Y-Dopo-i-Titoli-di-Coda/raw/80bde5add3bb8f194871f1a45565ad463da94a32/ban-nhap/vacanze-full/vacanze-di-natale-full.mp4.part-ab)
+- [Bản xem nhanh 720p, một file MP4](https://github.com/phamducnham3333-sketch/KENH-Y-Dopo-i-Titoli-di-Coda/raw/80bde5add3bb8f194871f1a45565ad463da94a32/ban-nhap/vacanze-full/vacanze-di-natale-full-720p.mp4)
 
 Tải hai phần về cùng thư mục, giữ nguyên tên. Mở cửa sổ lệnh trong thư mục đó và chạy lệnh tương ứng. Mỗi phần riêng lẻ chưa phải là một video hoàn chỉnh.
 
@@ -32,7 +38,7 @@ cat vacanze-di-natale-full.mp4.part-aa vacanze-di-natale-full.mp4.part-ab > vaca
 - Mở đầu dùng ảnh 83 của Brega và giữ nguyên hai ô Brega, Garrone qua nhịp lật. Thẻ 19 giữ phần tóc ở mép như đã duyệt. Cảnh 31 sử dụng ảnh màu từ 55.
 - Cảnh 44 dùng phép chiếu lùi xa để thấy trọn nước Ý. Bergamo ở 45,70° Bắc, 9,67° Đông, tương ứng điểm (816, 345). Bán kính chấm vàng tăng từ 12 lên 24 px. Nhãn nằm bên phải chấm. Phép thử xác nhận Bergamo và Roma nằm trên đất liền, hai điểm kiểm tra ngoài khơi nằm trên biển.
 - Cảnh 140 dùng phần ảnh từ (745, 76) đến (1237, 609). Chỉ giữ người đeo kính ở bên phải theo xác nhận của chủ kênh. Vùng cắt bỏ quảng cáo ở mép trên và giữ đầu, vai trên nền mờ.
-- Cắt logo ở 101, dòng tên ở 118 và quảng cáo ở 41. Đã điều chỉnh vùng ảnh ở 24, 71, 107, 112 và 170 để giảm chữ và logo trên ảnh nguồn. Giữ nguyên bìa tiếng Ý ở 84 và bảng tên đường ở 95 vì đó là nội dung của ảnh.
+- Cắt logo ở 101 và quảng cáo ở 41. Đã điều chỉnh vùng ảnh ở 24, 71, 107, 112 và 170 để giảm chữ và logo trên ảnh nguồn. Giữ nguyên bìa tiếng Ý ở 84 và bảng tên đường ở 95 vì đó là nội dung của ảnh.
 - Tưởng niệm một lần cho mỗi người ở 54 (Guido Nicheli), 94 (Mario Brega), 132 (Karina Huff) và 164 (Riccardo Garrone). Những ảnh tư liệu vốn đơn sắc được giữ nguyên, không chuyển ảnh màu của người còn sống sang đen trắng.
 - Các cảnh 110, 151, 177, 188 và 189 lần lượt có dòng thời gian ba mốc, nút đăng ký, số đếm tới 150, câu hỏi và phần giới thiệu tập kế tiếp. Vùng video và đăng ký là hình minh họa để chủ kênh gắn phần tử tương tác trong YouTube Studio.
 
@@ -56,4 +62,4 @@ cat vacanze-di-natale-full.mp4.part-aa vacanze-di-natale-full.mp4.part-ab > vaca
 - 38 bài kiểm thử qua, gồm kiểm tra đủ glyph cho cột chữ, thời gian khung, số lần dùng ảnh, bốn thẻ tưởng niệm, bản đồ và vùng cắt cảnh 140.
 - QA video 0 lỗi. H.264 1920 × 1080, 30 fps, 32.955 khung. Hình dài 18:18.500, một luồng AAC dài 18:18.475. Chênh 25 ms do làm tròn lên khung hình đầy đủ. Đỉnh âm −1,7 dBFS. Không phát hiện đoạn đen quá 0,5 giây hay hiệu ứng chồng nhau.
 - Đọc lại các khung trước và sau 12 lần chuyển chương trong MP4. Mỗi lần có đúng hai khung trắng. Màn kết nằm trên 600 khung cuối.
-- Dung lượng 163.903.654 byte. SHA-256 của video đầy đủ là `ef648cb6dde62c6a0400b80a19c00c6028e6b6294a098724fe590c9395574ce5`.
+- Dung lượng 163.795.588 byte. SHA-256 của video đầy đủ là `5acceaaa51bb7d6cda2e78714a00f04f5dc65e5f5e83042ff74922083b26e72c`.
