@@ -30,9 +30,10 @@ def focus(pic):
 
 TEXT = {7: "1983", 30: "", 98: "", 102: "", 113: "ANNI '90 | OGGI · 2026", 144: "", 145: "",
         159: "", 160: "", 161: "anni 2000", 181: ""}
-SWAP = {117: "135.jpg", 166: "156.jpg"}
+SWAP = {117: "135.jpg", 166: "156.jpg", 98: "89.jpg"}  # 98: ảnh 79 dọc quá hẹp, mất cằm
+CROP = {24: [0, 0, 1, 0.80]}  # bìa báo: giữ đủ đầu cả nhóm
 EDGE = {4: [6/820, 0, 1, 1], 48: None, 65: None}
-FY = {98: 0.30}
+FY = {}
 EXTRA = {"4.jpg": (0.02, 0.01, 0, 0)}  # vệt trắng mảnh còn sót ở mép trái/trên
 CONTAIN = {68}
 TALL = {170}  # mặt quá to: chia hai bên
@@ -44,6 +45,8 @@ for sc in sb["scenes"]:
         sc["text"] = TEXT[r]
     if r in SWAP:
         sc["shots"][0] = {"image": SWAP[r], "mode": "TRAN", "people": sc["shots"][0].get("people", [])}
+    if r in CROP:
+        sc["shots"][0]["crop"] = CROP[r]
     if r == 188:
         sc.update(layout="shots", text="In che anno l'avete visto? E con chi?", title=True,
                   shots=[{"image": "3.jpg", "mode": "KHUNG", "people": []}])
