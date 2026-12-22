@@ -346,3 +346,14 @@ def test_vacanze_grid_preserves_non_flipping_tiles():
         xy = (120 + 600 * (i % 3), 140 + 465 * (i // 3))
         assert start.getpixel(xy) == (255, 0, 0)
         assert end.getpixel(xy) == ((255, 0, 0) if i in (2, 4) else (0, 128, 0))
+
+
+def test_vacanze_whole_photo_push_keeps_all_edges():
+    from engine.vacanze import grow_frame
+    pic = Image.new("RGB", (653, 357), "red")
+    early = grow_frame(pic, (1306, 714), 0)
+    late = grow_frame(pic, (1306, 714), 1)
+    assert early.getbbox()[0] > late.getbbox()[0] > 0
+    assert early.getbbox()[1] > late.getbbox()[1] > 0
+    assert late.getbbox()[2] < late.width and late.getbbox()[3] < late.height
+    assert late.getpixel((late.width // 2, late.height // 2)) == (255, 0, 0, 255)

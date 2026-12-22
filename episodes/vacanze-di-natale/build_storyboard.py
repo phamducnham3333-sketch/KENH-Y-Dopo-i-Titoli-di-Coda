@@ -142,6 +142,8 @@ for sc, nxt in zip(scenes, scenes[1:] + [dict(start=308.6)]):
     n = sc["row"]
     sc["push"] = n in (5, 8, 10, 14, 15, 17, 21, 22, 26, 31, 34, 35, 36, 38, 45, 52, 55)
     sc["revision"] = 2
+    if n in (12, 42):
+        sc.update(push=True, whole_push=True)
     if n in (44, 49, 50):
         sc["map"] = {44: "bergamo", 49: "rio", 50: "route"}[n]
     sc["location"] = n in (7, 10, 23, 30, 34)

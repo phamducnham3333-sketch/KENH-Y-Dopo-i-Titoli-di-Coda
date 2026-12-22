@@ -203,22 +203,49 @@ def card(ctx, sc):
     return frame
 
 
+def grow_frame(pic, size, progress):
+    """Scale the whole bordered print around its center without cropping it."""
+    w, h = size
+    plate = ImageOps.expand(
+        pic.resize(size, Image.Resampling.LANCZOS), 4, WHITE
+    ).convert("RGBA")
+    # Transparent margin protects the antialiased outside edge.
+    plate = ImageOps.expand(plate, 4, (0, 0, 0, 0))
+    scale = 1.04 / (1 + 0.04 * ease_flip(progress))
+    return plate.transform(
+        plate.size,
+        Image.Transform.AFFINE,
+        (
+            scale,
+            0,
+            plate.width * (1 - scale) / 2,
+            0,
+            scale,
+            plate.height * (1 - scale) / 2,
+        ),
+        Image.Resampling.BICUBIC,
+    )
+
+
 def split(ctx, sc):
     a, b = [photo(ctx, r) for r in sc["shots"]]
     plate = blur(a)
     plate.paste(blur(b).crop((960, 0, W, H)), (960, 0))
-    for x, pic in [(480, a), (1440, b)]:
-        size = tuple(
-            round(d * min(2, 910 / pic.width, 800 / pic.height)) for d in pic.size
-        )
-        plate.paste(
-            ImageOps.expand(pic.resize(size), 4, WHITE),
-            (x - size[0] // 2 - 4, 500 - size[1] // 2 - 4),
-        )
+    right = ImageOps.expand(b.resize(size_for(b, sc["shots"][1])), 4, WHITE)
     ImageDraw.Draw(plate).rectangle((955, 0, 964, H), GOLD)
-    for i, label in enumerate(sc["text"].split(" | ")):
-        band(plate, label, point=(96 + 960 * i, 910), accent=True)
-    return plate
+    labels = sc["text"].split(" | ")
+    band(plate, labels[0], point=(96, 910), accent=True)
+
+    def frame(t):
+        im = plate.copy()
+        left = grow_frame(a, (910, 569), t / (sc["end"] - sc["start"]))
+        im.paste(left, (480 - left.width // 2, 500 - left.height // 2), left)
+        if t >= sc["caption_at"]:
+            im.paste(right, (1440 - right.width // 2, 500 - right.height // 2))
+            band(im, labels[1], point=(1056, 910), accent=True)
+        return im
+
+    return frame
 
 
 def map_frame(sc):
@@ -335,20 +362,30 @@ def build(ctx, sc, opening):
     elif lay in ("name_card", "memoriam"):
         render = card(ctx, sc)
     elif lay == "split":
-        pair = split(ctx, sc)
-        first = pair.copy()
-        first.paste(blur(photo(ctx, sc["shots"][1])).crop((965, 0, W, H)), (965, 0))
-        render = lambda t: pair if t >= sc["caption_at"] else first
+        render = split(ctx, sc)
+    elif sc.get("whole_push"):
+        ref = sc["shots"][0]
+        pic = photo(ctx, ref)
+        base = blur(pic)
+
+        def render(t):
+            im = base.copy()
+            layer = grow_frame(pic, size_for(pic, ref), t / (sc["end"] - sc["start"]))
+            im.paste(layer, ((W - layer.width) // 2, (H - layer.height) // 2), layer)
+            if t >= sc["caption_at"]:
+                band(im, sc["text"])
+            return im
     elif lay == "bell":
         render = bell(sc)
     elif lay == "map":
         draw = map_frame(sc)
         render = lambda t: draw(t, sc["end"] - sc["start"])
     elif lay == "note":
+        fade = 1.45 if sc["row"] == 47 else 0.65
         note = background().copy()
         write(note, (960, 540), sc["text"], 56, -1, WHITE, "mm")
         render = lambda t: (
-            Image.blend(background(), note, ease(t / 0.65)) if t < 0.65 else note
+            Image.blend(background(), note, ease_flip(t / fade)) if t < fade else note
         )
     else:
         view = still(ctx, sc)
