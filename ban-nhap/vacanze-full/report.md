@@ -2,6 +2,29 @@
 
 [Bảng xem nhanh 189 cảnh](bang-189-canh.jpg) · [Mười khung đã duyệt](khung-duyet/)
 
+## Tải và ghép video
+
+GitHub từ chối nhận tệp đính kèm Release. Hai phần dưới đây giữ nguyên toàn bộ dữ liệu của MP4 Full HD. Mình đã tải lại và so sánh bản ghép với bản xuất, khớp từng byte.
+
+- [Full HD phần aa, 90.000.000 byte](https://github.com/phamducnham3333-sketch/KENH-Y-Dopo-i-Titoli-di-Coda/raw/a3a0a3c3eaddd661cb6de389975f985b8f211d93/ban-nhap/vacanze-full/vacanze-di-natale-full.mp4.part-aa)
+- [Full HD phần ab, 73.903.654 byte](https://github.com/phamducnham3333-sketch/KENH-Y-Dopo-i-Titoli-di-Coda/raw/a3a0a3c3eaddd661cb6de389975f985b8f211d93/ban-nhap/vacanze-full/vacanze-di-natale-full.mp4.part-ab)
+- [Bản xem nhanh 720p, một file MP4](https://github.com/phamducnham3333-sketch/KENH-Y-Dopo-i-Titoli-di-Coda/raw/ban-nhap/vacanze-full/ban-nhap/vacanze-full/vacanze-di-natale-full-720p.mp4)
+
+Tải hai phần về cùng thư mục, giữ nguyên tên. Mở cửa sổ lệnh trong thư mục đó và chạy lệnh tương ứng. Mỗi phần riêng lẻ chưa phải là một video hoàn chỉnh.
+
+**Windows, Command Prompt (cmd.exe)**
+
+```bat
+copy /b vacanze-di-natale-full.mp4.part-aa + vacanze-di-natale-full.mp4.part-ab vacanze-di-natale-full.mp4
+```
+
+**macOS hoặc Linux, Terminal**
+
+```sh
+cat vacanze-di-natale-full.mp4.part-aa vacanze-di-natale-full.mp4.part-ab > vacanze-di-natale-full.mp4
+```
+
+
 ## Nội dung bản giao
 
 - Dựng từ bảng v12, tiếp nối commit `000b5fd`. Giữ bố cục ảnh, dải chữ và nền mờ của bản nháp lần 2. Bản xuất không có số cảnh. Bảng xem nhanh ghi số và thời điểm bên dưới mỗi ảnh.
@@ -34,4 +57,3 @@
 - QA video 0 lỗi. H.264 1920 × 1080, 30 fps, 32.955 khung. Hình dài 18:18.500, một luồng AAC dài 18:18.475. Chênh 25 ms do làm tròn lên khung hình đầy đủ. Đỉnh âm −1,7 dBFS. Không phát hiện đoạn đen quá 0,5 giây hay hiệu ứng chồng nhau.
 - Đọc lại các khung trước và sau 12 lần chuyển chương trong MP4. Mỗi lần có đúng hai khung trắng. Màn kết nằm trên 600 khung cuối.
 - Dung lượng 163.903.654 byte. SHA-256 của video đầy đủ là `ef648cb6dde62c6a0400b80a19c00c6028e6b6294a098724fe590c9395574ce5`.
-- Đã xem đủ 189 khung giữa trích từ MP4. Không thấy ô vuông thay dấu mũi tên, dải chữ che mặt chính hay màn chỉ có chữ ngoài các dòng đồ họa ở các khung này. Bảng không thể hiện hết mọi chuyển động, chẳng hạn mũi tên ở cảnh 46 chỉ hiện sau khi đảo chữ.
