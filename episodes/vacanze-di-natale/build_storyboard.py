@@ -155,6 +155,8 @@ for key, time, it, vi, desc, kind, status, url, label, note in sheet:
         ]
     if key == "19":
         ref.update(contain=True, portrait_dx=-54)
+    if key == "106":
+        ref.update(cover_limit=2.08, cover_y=0.18)
     if key == "31":
         ref.update(
             mode="KHUNG",

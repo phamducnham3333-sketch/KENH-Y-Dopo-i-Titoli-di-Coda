@@ -154,7 +154,7 @@ def blur(pic):
 def size_for(pic, ref):
     w, h = pic.size
     if ref["mode"] == "TRAN":
-        if max(W / w, H / h) > 1.5:
+        if max(W / w, H / h) > ref.get("cover_limit", 1.5):
             raise ValueError(ref["image"])
         return W, H
     a, b = ref["bounds"]
@@ -196,13 +196,14 @@ def still(ctx, sc):
         141: 0,
         143: 0.45,
     }.get(row, 0.5)
+    cy = ref.get("cover_y", cy)
     moving = sc["push"]
     if moving and not full:
         shrink = min(
             1, 2 * pic.width / (size[0] * 1.04), 2 * pic.height / (size[1] * 1.04)
         )
         size = tuple(int(d * shrink) for d in size)
-    if full and moving and max(W / pic.width, H / pic.height) * 1.04 > 1.5:
+    if full and moving and max(W / pic.width, H / pic.height) * 1.04 > ref.get("cover_limit", 1.5):
         raise ValueError(row)
 
     def frame(p):

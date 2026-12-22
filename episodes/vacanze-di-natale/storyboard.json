@@ -3442,9 +3442,11 @@
           "note": "Địa danh",
           "mode": "KHUNG",
           "bounds": [
-            1455,
+            1700,
             970
-          ]
+          ],
+          "cover_limit": 2.08,
+          "cover_y": 0.18
         }
       ],
       "note": "Địa danh",
