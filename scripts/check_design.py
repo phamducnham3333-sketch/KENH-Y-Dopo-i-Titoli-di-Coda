@@ -21,7 +21,10 @@ def check(path, others=None):
     errs = []
     if sorted(d.get("motion_order", CYCLE)) != sorted(CYCLE):
         errs.append("motion_order phải là hoán vị của 6 kiểu chuyển động đã duyệt")
-    if not 0.25 <= d.get("crossfade_sec", 0.3) <= 0.6:
+    if d.get("version") == 3:
+        if d.get("crossfade_sec") != 0:
+            errs.append("v3 cần cắt thẳng")
+    elif not 0.25 <= d.get("crossfade_sec", 0.3) <= 0.6:
         errs.append("crossfade_sec ngoài khoảng 0.25–0.6 s")
     if others is None:
         files = [f for f in glob.glob(os.path.join(ROOT, "episodes", "*", "design.json")) if os.path.abspath(f) != os.path.abspath(path)]

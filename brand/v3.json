@@ -1,0 +1,5 @@
+{
+  "ink": "#161513", "main": "#FFF8E7", "secondary": "#E8DEC8", "accent": "#F5B82E",
+  "fonts": {"label":"AtkinsonHyperlegible-Bold.ttf", "title":"Merriweather-VF.ttf", "italic":"Merriweather-Italic-VF.ttf"},
+  "brightness": 0.55
+}

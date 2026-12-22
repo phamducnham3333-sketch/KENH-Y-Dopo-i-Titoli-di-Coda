@@ -222,3 +222,127 @@ def test_tag_label_never_covers_framed_poster(tmp_path):
     # lúc mới gõ vài chữ, hộp chưa dài tới mép phải của câu đầy đủ
     early = np.asarray(f(0.9, 6)).astype(int)
     assert early[1080 - 160, 1150].sum() < 400 or abs(early[1080 - 160, 1150] - late[1080 - 160, 1150]).sum() > 30
+
+
+def test_v3_concrete_fonts():
+    from engine import v3
+    assert v3.background().size == (1920, 1080)
+    assert v3.GOLD == '#F5B82E' and v3.INK == '#161513'
+    assert v3.font(44, 'label').getname()[0] == 'Atkinson Hyperlegible'
+    assert 'Merriweather' in v3.font(104, 'title').getname()[0]
+    with pytest.raises(ValueError):
+        v3.font(43, 'title')
+
+
+def test_v3_chapter_flash_exactly_two_frames_and_no_dissolve():
+    from engine.render import make_frame_fn
+    scenes = [dict(start=i, end=i+1, row=i+1, layout='note', text='Due parole',
+                   flash=bool(i), shots=[]) for i in range(2)]
+    frame, _ = make_frame_fn({'scenes': scenes}, Ctx('', {'version': 3}))
+    for i in range(2):
+        assert frame(1+i/30).getextrema() == ((255, 255),)*3
+    assert frame(1+2/30).tobytes() == frame(0).tobytes()
+
+
+def test_v3_poster_and_small_images_do_not_fill_or_move():
+    from engine import v3
+    ctx = Ctx('', {'version': 3})
+    for layout, width in [('shots', 999), ('poster', 1600)]:
+        ctx._img['sample'] = Image.new('RGB', (width, 600), 'red')
+        sc = dict(layout=layout, text='', shots=[{'image': 'sample'}])
+        frame = v3.build(ctx, sc, [])
+        assert frame(0, 6).getpixel((0, 0)) == v3.background().getpixel((0, 0))
+        assert frame(0, 6).tobytes() == frame(5, 6).tobytes()
+
+
+def test_v3_zero_crossfade_only(tmp_path):
+    import check_design
+    path = tmp_path / 'design.json'
+    for version, fade, valid in [(3, 0, True), (3, .3, False), (2, 0, False)]:
+        path.write_text(json.dumps(dict(version=version, crossfade_sec=fade)))
+        assert bool(check_design.check(path, [])) != valid
+
+
+def test_qa_720_only_for_draft(tmp_path, monkeypatch):
+    import qa_check
+    video = str(tmp_path / 'test.mp4')
+    (tmp_path / 'test.mp4.sfx.json').write_text('{"audible":[]}')
+    streams = [dict(codec_type='video', codec_name='h264', width=1280, height=720, r_frame_rate='30/1'),
+               dict(codec_type='audio', codec_name='aac')]
+    monkeypatch.setattr(qa_check, 'probe', lambda p: dict(streams=streams, format={'duration': 1}))
+    monkeypatch.setattr(qa_check, 'black_spans', lambda p: [])
+    monkeypatch.setattr(qa_check, 'peak_db', lambda p: -2)
+    assert qa_check.check(video, draft=True) == []
+    assert '1920×1080' in qa_check.check(video)[0]
+    streams.append(streams[-1])
+    assert qa_check.check(video, draft=True)
+
+
+def test_v3_card_uses_one_sound_and_solid_panel():
+    from engine import v3
+    ctx = Ctx('', {'version': 3})
+    ctx._img['solo'] = Image.new('RGB', (1280, 720), 'green')
+    sc = dict(layout='name_card', row=1, text='NEL RUOLO DI · BILLO · Jerry Calà',
+              image='solo', shots=[])
+    frame = v3.build(ctx, sc, [])
+    for t in (0.1, 0.3, 1):
+        ctx.now = t
+        im = frame(t, 4)
+    assert [e['kind'] for e in ctx.events] == ['whoosh']
+    assert im.getpixel((922, 500)) == (0, 128, 0)
+    assert im.getpixel((921, 500)) != (0, 128, 0)
+    assert im.getpixel((66, 470)) == (22, 21, 19)
+
+
+def test_vacanze_csv_limits_and_full_frame_guard():
+    from engine.vacanze import size_for
+    sample = Image.new("RGB", (447, 447))
+    assert size_for(sample, dict(mode="KHUNG", bounds=[894, 894])) == (894, 894)
+    with pytest.raises(ValueError):
+        size_for(sample, dict(mode="TRAN", image="43.jpg"))
+    assert size_for(Image.new("RGB", (1280, 720)), dict(mode="TRAN")) == (1920, 1080)
+
+
+def test_vacanze_caption_and_number_are_separate():
+    from engine.vacanze import band, marker
+    im = Image.new("RGB", (1920, 1080), "white")
+    band(im, "Berlino · 1993", accent=True)
+    assert im.getpixel((96, 983)) == (245, 184, 46)
+    assert im.getpixel((96, 984)) == (255, 255, 255)
+    assert im.getpixel((95, 983)) == (255, 255, 255)
+    before = np.asarray(im)
+    marker(im, 55)
+    y, x = np.where(np.any(before != np.asarray(im), axis=2))
+    assert x.min() > 1800 and y.max() < 100
+
+
+def test_vacanze_no_blank_tail_or_photo_overzoom():
+    from engine.vacanze import build, zoom_box
+    ctx = Ctx("")
+    ctx._img["test"] = Image.new("RGB", (800, 450), "red")
+    ref = dict(image="test", mode="KHUNG", bounds=[1600, 900])
+    sc = dict(layout="shots", row=35, shots=[ref], start=0, end=6,
+              caption_at=3, text="OGGI · 2026", push=True, location=False)
+    frame = build(ctx, sc, [])
+    for t in (0, 3, 5.99):
+        im = frame(t, 6)
+        assert im.getpixel((960, 540)) == (255, 0, 0)
+        assert im.getpixel((0, 0)) == (114, 0, 0)
+    crop = zoom_box(ctx.image("test"), (1538, 865), 1.04)
+    assert 1538 / (crop[2] - crop[0]) <= 2
+    assert sum(crop[::2]) == pytest.approx(800)
+
+
+def test_vacanze_grid_preserves_non_flipping_tiles():
+    from engine.vacanze import grid
+    ctx = Ctx("")
+    ctx._img["old"] = Image.new("RGB", (480, 330), "red")
+    ctx._img["new"] = Image.new("RGB", (480, 330), "green")
+    old = [dict(image="old", people=[str(i)], role="Ruolo") for i in range(6)]
+    new = [dict(image="new", people=[str(i)]) for i in (0, 1, 3, 5)]
+    frame = grid(ctx, dict(layout="flip", shots=new, text="1983"), old)
+    start, end = frame(0), frame(5.5)
+    for i in range(6):
+        xy = (120 + 600 * (i % 3), 140 + 465 * (i // 3))
+        assert start.getpixel(xy) == (255, 0, 0)
+        assert end.getpixel(xy) == ((255, 0, 0) if i in (2, 4) else (0, 128, 0))

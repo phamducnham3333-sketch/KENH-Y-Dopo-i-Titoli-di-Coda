@@ -22,6 +22,14 @@ from .storyboard import load
 
 
 def make_frame_fn(sb, ctx):
+    if ctx.design.get("version") == 3:
+        from .v3 import build as build_v3
+        opening = sb["scenes"][0]["shots"]
+        scenes = [(s["start"], s["end"], build_v3(ctx, s, opening)) for s in sb["scenes"]]
+        def cut(t):
+            a, b, fn = next((r for r in scenes if r[0] <= t < r[1]), scenes[-1])
+            return fn(t-a, b-a).copy()
+        return cut, scenes
     scenes = [(s["start"], s["end"], build(ctx, s)) for s in sb["scenes"]]
     xf = MOTION["scene_crossfade_sec"]
 
@@ -80,6 +88,14 @@ def draft_overlay(img, t, scenes_sb):
     """Bản nháp: ghi số dòng bảng phân cảnh + thời gian ở góc dưới phải (chỉ để soát, không có ở bản cuối)."""
     from PIL import ImageDraw, ImageFont
     sc = next((s for s in scenes_sb if s["start"] <= t < s["end"]), scenes_sb[-1])
+    if sc.get("revision") == 2:
+        from .vacanze import marker
+        marker(img, sc["row"])
+        return img
+    if scenes_sb[0]["layout"] == "ensemble":
+        from .v3 import box, GOLD
+        box(img, str(sc["row"]), W-54, H-42, 44, 92, "label", GOLD, pad=10)
+        return img
     r = sc.get("rows", [sc.get("row"), sc.get("row")])
     txt = f"dòng {r[0]}" + (f"–{r[1]}" if r[1] != r[0] else "") + f"  {int(t // 60)}:{t % 60:04.1f}  {sc['layout']}"
     f = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 34)

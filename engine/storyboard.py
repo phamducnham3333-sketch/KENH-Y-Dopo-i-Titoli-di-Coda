@@ -2,6 +2,8 @@
 import json
 
 REQUIRED = {
+    "ensemble": ["shots"], "flip": ["shots"], "split": ["shots", "text"],
+    "poster": ["shots"], "map": ["text"], "note": ["text"], "bell": ["text"],
     "shots": ["shots"],
     "portrait_text": ["image", "text"],
     "counter": ["target", "label"],

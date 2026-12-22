@@ -1,8 +1,8 @@
 """Kiểm tra file video SAU khi dựng.
 
-    python scripts/qa_check.py out/<tập>.mp4 [--storyboard episodes/<tập>/storyboard.json]
+    python scripts/qa_check.py out/<tập>.mp4 [--storyboard episodes/<tập>/storyboard.json] [--draft]
 
-Kiểm: 1920×1080, 30 fps, h264 + aac, thời lượng khớp storyboard, đỉnh âm ≤ -1 dBFS, không có đoạn đen > 0.5s,
+Kiểm: 1920×1080 (nháp 1280×720), 30 fps, h264 + aac, thời lượng khớp storyboard, đỉnh âm ≤ -1 dBFS, không có đoạn đen > 0.5s,
 hiệu ứng âm thanh không đè nhau (đọc file <video>.sfx.json do engine ghi), tên file đúng quy tắc kênh.
 """
 import json
@@ -33,20 +33,23 @@ def black_spans(path):
     return re.findall(r"black_start:([\d.]+) black_end:([\d.]+)", err)
 
 
-def check(path, sb_path=None):
+def check(path, sb_path=None, draft=False):
     errs = []
     info = probe(path)
     v = next((s for s in info["streams"] if s["codec_type"] == "video"), None)
     a = next((s for s in info["streams"] if s["codec_type"] == "audio"), None)
     if not v:
         return ["không có hình"]
-    if (v["width"], v["height"]) != (1920, 1080):
-        errs.append(f"độ phân giải {v['width']}×{v['height']} (cần 1920×1080)")
+    expected = (1280, 720) if draft else (1920, 1080)
+    if (v["width"], v["height"]) != expected:
+        errs.append(f"độ phân giải {v['width']}×{v['height']} (cần {expected[0]}×{expected[1]})")
     num, den = map(int, v["r_frame_rate"].split("/"))
     if abs(num / den - 30) > 0.01:
         errs.append(f"fps {num / den:.2f} (cần 30)")
     if v["codec_name"] != "h264":
         errs.append(f"codec hình {v['codec_name']} (cần h264)")
+    if sum(s["codec_type"] == "audio" for s in info["streams"]) > 1:
+        errs.append("video có nhiều hơn một luồng âm thanh")
     if not a:
         errs.append("không có tiếng")
     elif a["codec_name"] != "aac":
@@ -78,7 +81,7 @@ def check(path, sb_path=None):
 def main():
     path = sys.argv[1]
     sb = sys.argv[sys.argv.index("--storyboard") + 1] if "--storyboard" in sys.argv else None
-    errs = check(path, sb)
+    errs = check(path, sb, "--draft" in sys.argv)
     for e in errs:
         print("ERROR", e)
     print(f"QA: {len(errs)} lỗi")

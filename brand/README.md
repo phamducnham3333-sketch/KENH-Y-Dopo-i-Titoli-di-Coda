@@ -58,3 +58,17 @@ Chữ thường, không dấu, nối bằng gạch ngang: `elisa-di-rivombrosa-c
 
 - File nhạc Precious Memories (chủ kênh gửi).
 - Bố cục end screen 20 s (phải gửi ảnh duyệt trước khi dựng tập đầy đủ).
+
+## Quy chuẩn v3
+
+Các tập có `"version": 3` trong design.json dùng bảng màu và font ở
+[v3.json](v3.json), theo [quy chuẩn 19/12](../docs/quy-chuan-v3/QUY_CHUAN_DUNG_KENH_Y.md).
+Font từ Google Fonts [Merriweather](https://github.com/google/fonts/tree/main/ofl/merriweather)
+và [Atkinson Hyperlegible](https://github.com/google/fonts/tree/main/ofl/atkinsonhyperlegible),
+kèm OFL trong fonts/. Dữ liệu bản đồ [Natural Earth, Admin 0, 1:110m](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_admin_0_countries.geojson)
+thuộc phạm vi công cộng. File natural-earth-110m.json giữ vành ngoài từng đa giác
+với cờ đánh dấu Ý và tọa độ kinh độ, vĩ độ làm tròn đến 0,01°.
+
+Hai mặt nạ đất liền `italy-land.png` và `world-land.png` của bản Vacanze v2
+được vẽ từ [Natural Earth 1:50m Land](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_land.geojson)
+(phạm vi công cộng), không có đường biên giới. Độ đục phần đất là 217/255.
