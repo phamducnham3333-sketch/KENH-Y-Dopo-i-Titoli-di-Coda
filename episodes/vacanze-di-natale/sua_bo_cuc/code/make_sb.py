@@ -32,9 +32,10 @@ TEXT = {7: "1983", 30: "", 98: "", 102: "", 113: "ANNI '90 | OGGI · 2026", 144:
         159: "", 160: "", 161: "anni 2000", 181: ""}
 SWAP = {117: "135.jpg", 166: "156.jpg"}
 EDGE = {4: [6/820, 0, 1, 1], 48: None, 65: None}
-FY = {98: 0.38}
+FY = {98: 0.30}
 EXTRA = {"4.jpg": (0.02, 0.01, 0, 0)}  # vệt trắng mảnh còn sót ở mép trái/trên
-CONTAIN = {68, 111, 170}
+CONTAIN = {68}
+TALL = {170}  # mặt quá to: chia hai bên
 
 for sc in sb["scenes"]:
     r = sc["row"]
@@ -91,6 +92,8 @@ for sc in sb["scenes"]:
             ref["fit"] = "cover"
         elif r in CONTAIN:
             ref["fit"] = "contain"
+        elif r in TALL:
+            ref["fit"] = "tall"
         else:
             ref["fit"] = "cover" if ar >= 1.15 else "tall"
 # Đổi bên ảnh/chữ xen kẽ ở các cảnh nửa chữ nửa ảnh (thẻ vai, tưởng niệm luôn ảnh phải)

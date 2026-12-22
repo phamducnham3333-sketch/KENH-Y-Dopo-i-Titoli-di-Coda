@@ -19,9 +19,15 @@ def window(pic, ref, size, z=1.0, place_x=None):
     faces = [(a * w, b * h, c * w, d * h) for a, b, c, d in ref.get("faces", [])]
     x0 = fx - (place_x if place_x is not None else 0.5) * ww
     if faces:
-        # ưu tiên giữ trọn đầu: mép trên khung cách đỉnh đầu cao nhất một khoảng nhỏ
-        top = min(f[1] - 0.55 * f[3] for f in faces)
-        y0 = top - 0.06 * wh
+        # giữ từ tóc tới cằm của mặt lớn nhất; không đủ chỗ thì lấy mắt làm tâm (bỏ bớt tóc)
+        big = max(faces, key=lambda f: f[3])
+        hair = min(f[1] - 0.35 * f[3] for f in faces)
+        chin = big[1] + 1.2 * big[3]
+        if chin - hair <= wh:
+            y0 = max(chin - wh, hair - 0.06 * wh)
+            y0 = min(y0, hair)
+        else:
+            y0 = big[1] + 0.5 * big[3] - 0.5 * wh
         l = min(f[0] - 0.25 * f[2] for f in faces); r = max(f[0] + 1.25 * f[2] for f in faces)
         if r - l <= ww and place_x is None:
             x0 = min(max(x0, r - ww), l)
@@ -150,17 +156,21 @@ def draw_label(im, text, x, y):
         V.write(im, (x + GOLD_BAR + 4 + pad, y + pad + round(size * 1.3) * (i + 0.5)), r, size, 0, WHITE, "lm")
 
 
-def place_label(im, sc, faces):
-    """Kiểu 3/14: nhãn trên ô đặc, vạch vàng; chỗ đầu tiên không chạm đầu người."""
-    text = sc["text"]
-    rows, bw, bh, pad, size = label_box(text)
+def label_spot(sc, faces):
+    rows, bw, bh, pad, size = label_box(sc["text"])
     heads = heads_of(faces)
     named = {"bl": (96, H - 96 - bh), "br": (W - 96 - bw, H - 96 - bh), "tl": (96, 80), "tr": (W - 96 - bw, 80)}
     cands = list(named.values())
     if sc["row"] in LABEL_AT:
         cands = [named[LABEL_AT[sc["row"]]]]
     x, y = min(cands, key=lambda c: (hits((c[0], c[1], c[0] + bw, c[1] + bh), heads), cands.index(c)))
-    draw_label(im, text, x, y)
+    return x, y, hits((x, y, x + bw, y + bh), heads)
+
+
+def place_label(im, sc, faces):
+    """Kiểu 3/14: nhãn trên ô đặc, vạch vàng; chỗ đầu tiên không chạm đầu người."""
+    x, y, _ = label_spot(sc, faces)
+    draw_label(im, sc["text"], x, y)
 
 
 def quote_box(text):
@@ -190,7 +200,7 @@ def draw_quote_bottom(im, text):
         y += s * 1.22
 
 
-QUOTE_SIDE = {134}       # câu nói buộc chia hai bên (đã xem ảnh)
+QUOTE_SIDE = {134, 24, 31, 95}   # chữ buộc chia hai bên (đã xem ảnh)       # câu nói buộc chia hai bên (đã xem ảnh)
 QUOTE_BOTTOM = set()     # câu nói buộc để dưới
 LABEL_AT = {31: "tl", 104: "br"}
 NUMBER = {4: [("Che cosa è", 112, 800, WHITE), ("accaduto agli", 112, 800, WHITE), ("attori?", 112, 800, GOLD)],
@@ -253,9 +263,17 @@ def still(ctx, sc):
             box = window(pic, ref, (W, H), z, place_x)
             im = pic.resize((W, H), Image.Resampling.BICUBIC, box=box)
             return im, face_boxes(ref, box, (W, H), pic=pic), None
-    if text.startswith("«") and sc["row"] not in QUOTE_BOTTOM:
-        _, faces, _ = frame(0.5)
-        if sc["row"] in QUOTE_SIDE or hits(quote_bottom_rect(text), heads_of(faces)) > 0:
+    if text and sc["row"] not in QUOTE_BOTTOM:
+        if sc["row"] in QUOTE_SIDE:
+            return a1_view(pic, ref, sc, side, 1000)
+        bad = False
+        for p in (0.0, 0.5, 1.0):
+            _, faces, _ = frame(p)
+            if text.startswith("«"):
+                bad |= hits(quote_bottom_rect(text), heads_of(faces)) > 0
+            else:
+                bad |= label_spot(sc, faces)[2] > 0
+        if bad:
             return a1_view(pic, ref, sc, side, 1000)
     return frame
 
