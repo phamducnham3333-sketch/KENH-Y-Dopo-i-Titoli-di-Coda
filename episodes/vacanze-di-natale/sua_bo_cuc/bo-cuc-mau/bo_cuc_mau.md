@@ -16,9 +16,14 @@ Mọi khung 1920×1080, ảnh thật Vacanze di Natale, nền bê tông tối c�
 | 10 | Số liệu | Doanh thu, xếp hạng, con số: số to màu vàng bên trái, ảnh phim bên phải | Pháp vẽ cột số liệu mọc lên trên nền bordeaux |
 | 11 | Dải mốc năm | 3–5 phim/năm liên tiếp, mốc đang nói màu vàng | Pháp không có dải thời gian |
 | 12 | Ghi chú người kể | Nhận xét riêng của kênh, chữ nghiêng to trên nền tối | Pháp không có cảnh ghi chú của người kể |
-| 13 | Tưởng niệm | Chỉ người đã mất: tên, năm sinh – năm mất, ảnh giữ màu | Pháp chuyển ảnh dần sang đen trắng; ở đây không đổi màu ảnh |
+| 13 | Tưởng niệm | Chỉ người đã mất: tên, năm sinh – năm mất, ảnh đen trắng ngay từ đầu cảnh (chủ kênh chốt 22/12/2026) | Pháp chuyển ảnh dần từ màu sang đen trắng trong 1 giây; ở đây đen trắng ngay, nền bê tông |
 | 14 | Ảnh nhóm nhiều người | Ảnh có từ 3 người: khung giữ đủ các đầu, nhãn đặt chỗ không có mặt | Pháp zoom ra với ảnh nhóm; ở đây đứng yên |
 | 15 | Bản đồ nơi sinh | Nói nơi sinh hoặc nơi chuyển đến | Pháp không dùng bản đồ |
 | 16 | Khung cuối: hỏi người xem | Cuối video: câu hỏi cho phần bình luận, không có ô video hay nút giả | Pháp dùng màn hình kết thúc có ô video trên nền bordeaux |
 
 Luật chung: chữ không bao giờ đè lên đầu hay mặt; ảnh không thu nhỏ giữa nền mờ; không mép trắng, không dải thừa ở mép.
+
+Khi áp vào video (chủ kênh duyệt 22/12/2026):
+- Các kiểu nửa chữ nửa ảnh (4, 8, 9, 10, 16) đổi bên trái/phải xen kẽ; thẻ vai (2) và tưởng niệm (13) luôn ảnh bên phải, cảnh nửa chữ nửa ảnh kế tiếp sẽ đổi sang ảnh trái.
+- Câu nói: để dưới cằm nếu ô chữ không chạm đầu ai; chạm thì chuyển sang chia hai bên.
+- Ảnh người đã mất chỉ đen trắng ở cảnh tưởng niệm; ảnh phim và ảnh lúc còn sống ở cảnh khác giữ màu. Người còn sống không bao giờ đen trắng.

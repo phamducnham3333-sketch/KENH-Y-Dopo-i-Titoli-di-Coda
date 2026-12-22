@@ -3,7 +3,7 @@ cover: phủ kín; tall: cao hết khung, chữ to bên cạnh; contain: to hế
 Cảnh 1–2 (lưới mở đầu) và đồ hoạ giữ nguyên của engine.vacanze."""
 from PIL import Image, ImageDraw, ImageOps
 from . import vacanze as V
-from .v3 import WHITE, CREAM, GOLD, background, photo, ease_flip
+from .v3 import WHITE, CREAM, GOLD, INK, background, photo, ease_flip
 from .brand import W, H
 
 _orig_build = V.build
@@ -16,8 +16,19 @@ def window(pic, ref, size, z=1.0, place_x=None):
     ww, wh = (w, w / ar) if w / h < ar else (h * ar, h)
     ww, wh = ww / z, wh / z
     fx, fy = ref.get("fx", 0.5) * w, ref.get("fy", 0.4) * h
+    faces = [(a * w, b * h, c * w, d * h) for a, b, c, d in ref.get("faces", [])]
     x0 = fx - (place_x if place_x is not None else 0.5) * ww
-    y0 = fy - 0.45 * wh
+    if faces:
+        # ưu tiên giữ trọn đầu: mép trên khung cách đỉnh đầu cao nhất một khoảng nhỏ
+        top = min(f[1] - 0.55 * f[3] for f in faces)
+        y0 = top - 0.06 * wh
+        l = min(f[0] - 0.25 * f[2] for f in faces); r = max(f[0] + 1.25 * f[2] for f in faces)
+        if r - l <= ww and place_x is None:
+            x0 = min(max(x0, r - ww), l)
+    elif "fy" in ref and ref.get("fy_manual"):
+        y0 = fy - 0.5 * wh
+    else:
+        y0 = 0.12 * (h - wh)
     x0 = min(max(0, x0), w - ww)
     y0 = min(max(0, y0), h - wh)
     return (x0, y0, x0 + ww, y0 + wh)
@@ -39,39 +50,66 @@ def face_boxes(ref, box, size, offset=(0, 0), pic=None):
     return out
 
 
-def side_text(im, text, x0, x1):
-    """Chữ to ở khoảng trống bên cạnh ảnh cao hết khung."""
-    if not text:
-        return
-    limit = x1 - x0 - 120
+GOLD_BAR = 9
+
+
+def balanced(text, size, weight, limit, max_rows=4):
+    """Ngắt dòng cân, không để một từ lẻ ở dòng cuối."""
+    rows = wrap_all(text, size, weight, limit)
+    if len(rows) == 2:
+        rows = list(V.wrap(text, size, weight, limit))
+    elif len(rows) > 2 and len(rows[-1].split()) == 1 and len(rows[-2].split()) > 2:
+        a = rows[-2].split()
+        rows[-2], rows[-1] = " ".join(a[:-1]), a[-1] + " " + rows[-1]
+    return rows
+
+
+def side_lines(text, limit):
+    """Chữ cho cột A1. Trả [(chữ, cỡ, nét, màu)]."""
     if text.startswith("«"):
         line, _, by = text.partition(" — ")
-        size = 64
-        while size > 48 and len(wrap_all(line, size, -1, limit)) > 3:
+        size = 88
+        while size > 56 and len(balanced(line, size, -1, limit)) > 4:
             size -= 4
-        lines = [(l, size, -1, WHITE) for l in wrap_all(line, size, -1, limit)]
+        rows = balanced(line, size, -1, limit)
+        out = [(r, size, -1, WHITE) for r in rows]
         if by:
-            lines.append(("— " + by, 44, 0, CREAM))
-    else:
-        if " · " in text and V.metrics(text, 84, 900)[2] > limit:
-            parts = text.split(" · ")
-            size = 84
-            while size > 52 and max(V.metrics(l, size, 900)[2] for l in parts) > limit:
-                size -= 4
-            lines = [(l, size, 900, WHITE) for l in parts]
-            total = sum(q * 1.25 for _, q, _, _ in lines); y = H / 2 - total / 2
-            for l, q, wt, c in lines:
-                V.write(im, ((x0 + x1) / 2, y), l, q, wt, c, "mt"); y += q * 1.25
-            return
-        size = 84
-        while size > 52 and max(V.metrics(l, size, 900)[2] for l in wrap_all(text, size, 900, limit)) > limit:
-            size -= 4
-        lines = [(l, size, 900, WHITE) for l in wrap_all(text, size, 900, limit)]
-    total = sum(s * 1.25 for _, s, _, _ in lines)
+            out.append(("— " + by, 48, 0, GOLD))
+        return out
+    parts = [q for q in text.split(" · ") if q]
+    if len(parts) > 1:
+        for z in range(112, 79, -4):
+            if max(V.metrics(q, z, 800)[2] for q in parts) <= limit:
+                return [(q, z, 800, GOLD if i == len(parts) - 1 else WHITE) for i, q in enumerate(parts)]
+    size = 112
+    def rows_at(z):
+        out = []
+        for q in parts:
+            out += balanced(q, z, 800, limit)
+        return out
+    while size > 64 and (len(rows_at(size)) > max(len(parts), 3) or len(rows_at(size)) > 4
+                         or max(V.metrics(r, size, 800)[2] for r in rows_at(size)) > limit):
+        size -= 4
+    rows = rows_at(size)
+    if len(rows) == 1:
+        return [(rows[0], size, 800, WHITE), ("__bar__", 40, 0, GOLD)]
+    return [(r, size, 800, GOLD if i == len(rows) - 1 else WHITE) for i, r in enumerate(rows)]
+
+
+def side_text(im, text, x0, x1, lines=None):
+    """Kiểu A1: chữ to căn trái trên nền bê tông tối."""
+    if not text and not lines:
+        return
+    left = x0 + 110
+    lines = lines or side_lines(text, x1 - left - 90)
+    total = sum(s * 1.22 + (14 if w == 0 else 0) for _, s, w, _ in lines)
     y = H / 2 - total / 2
-    for l, s, wt, c in lines:
-        V.write(im, ((x0 + x1) / 2, y), l, s, wt, c, "mt")
-        y += s * 1.25
+    for t, s, w, c in lines:
+        if t == "__bar__":
+            ImageDraw.Draw(im).rectangle((left + 4, y + 18, left + 184, y + 27), GOLD)
+        else:
+            V.write(im, (left, y), t, s, w, c, "lt")
+        y += s * 1.22 + (14 if w == 0 else 0)
 
 
 def wrap_all(text, size, weight, limit):
@@ -85,20 +123,103 @@ def wrap_all(text, size, weight, limit):
     return lines + [cur]
 
 
-def band_clear(im, sc, faces):
-    """Dải chữ dưới đáy như cũ; nếu chạm mặt thì đưa lên mép trên."""
+def heads_of(faces):
+    """Vùng đầu: từ tóc tới cằm (face_boxes đã kéo xuống 1.45 chiều cao mặt)."""
+    return [(f[0] - 0.2 * (f[2] - f[0]), f[1] - 0.45 * (f[3] - f[1]), f[2] + 0.2 * (f[2] - f[0]), f[3]) for f in faces]
+
+
+def hits(rect, heads):
+    x0, y0, x1, y1 = rect
+    return sum(max(0, min(x1, f[2]) - max(x0, f[0])) * max(0, min(y1, f[3]) - max(y0, f[1])) for f in heads)
+
+
+def label_box(text, size=52):
+    rows = [text] if V.metrics(text, size, 0)[2] <= 1500 else list(V.wrap(text, size, 0, 1500))
+    pad = 24
+    bw = max(V.metrics(r, size, 0)[2] for r in rows) + 2 * pad + GOLD_BAR + 4
+    bh = round(size * 1.3) * len(rows) + 2 * pad
+    return rows, bw, bh, pad, size
+
+
+def draw_label(im, text, x, y):
+    rows, bw, bh, pad, size = label_box(text)
+    d = ImageDraw.Draw(im)
+    d.rectangle((x, y, x + bw, y + bh), INK)
+    d.rectangle((x, y, x + GOLD_BAR, y + bh), GOLD)
+    for i, r in enumerate(rows):
+        V.write(im, (x + GOLD_BAR + 4 + pad, y + pad + round(size * 1.3) * (i + 0.5)), r, size, 0, WHITE, "lm")
+
+
+def place_label(im, sc, faces):
+    """Kiểu 3/14: nhãn trên ô đặc, vạch vàng; chỗ đầu tiên không chạm đầu người."""
     text = sc["text"]
-    if not text:
-        return
-    test = Image.new("RGB", (W, H), (0, 0, 0))
-    V.band(test, text, right=sc["row"] in (33,), accent=sc["location"])
-    bb = test.getbbox()
-    hit = bb and any(not (f[2] < bb[0] or f[0] > bb[2] or f[3] < bb[1] or f[1] > bb[3]) for f in faces)
-    if hit:
-        h = bb[3] - bb[1]
-        V.band(im, text, point=(bb[0], 96), accent=sc["location"])
-    else:
-        V.band(im, text, right=sc["row"] in (33,), accent=sc["location"])
+    rows, bw, bh, pad, size = label_box(text)
+    heads = heads_of(faces)
+    named = {"bl": (96, H - 96 - bh), "br": (W - 96 - bw, H - 96 - bh), "tl": (96, 80), "tr": (W - 96 - bw, 80)}
+    cands = list(named.values())
+    if sc["row"] in LABEL_AT:
+        cands = [named[LABEL_AT[sc["row"]]]]
+    x, y = min(cands, key=lambda c: (hits((c[0], c[1], c[0] + bw, c[1] + bh), heads), cands.index(c)))
+    draw_label(im, text, x, y)
+
+
+def quote_box(text):
+    line, _, by = text.partition(" — ")
+    size = 60
+    rows = [line] if V.metrics(line, size, -1)[2] <= 1500 else list(V.wrap(line, size, -1, 1500))
+    items = [(r, size, -1, WHITE) for r in rows] + ([("— " + by, 44, 0, GOLD)] if by else [])
+    h = round(sum(s * 1.22 for _, s, _, _ in items)) + 56
+    w = max(V.metrics(t, s, wt)[2] for t, s, wt, _ in items) + 80
+    return items, w, h
+
+
+def quote_bottom_rect(text):
+    items, w, h = quote_box(text)
+    y0 = H - 70 - h
+    return ((W - w) / 2, y0, (W + w) / 2, y0 + h)
+
+
+def draw_quote_bottom(im, text):
+    """Kiểu 7: câu nói trên ô đặc ở đáy, dưới cằm."""
+    items, w, h = quote_box(text)
+    x0, y0, x1, y1 = quote_bottom_rect(text)
+    ImageDraw.Draw(im).rectangle((x0, y0, x1, y1), INK)
+    y = y0 + 28
+    for t, s, wt, c in items:
+        V.write(im, (W / 2, y), t, s, wt, c, "mt")
+        y += s * 1.22
+
+
+QUOTE_SIDE = {134}       # câu nói buộc chia hai bên (đã xem ảnh)
+QUOTE_BOTTOM = set()     # câu nói buộc để dưới
+LABEL_AT = {31: "tl", 104: "br"}
+NUMBER = {4: [("Che cosa è", 112, 800, WHITE), ("accaduto agli", 112, 800, WHITE), ("attori?", 112, 800, GOLD)],
+          188: [("In che anno", 112, 800, WHITE), ("l'avete visto?", 112, 800, WHITE), ("E con chi?", 112, 800, GOLD)],
+          14: [("≈ 3 miliardi", 120, 900, GOLD), ("di lire", 96, 800, WHITE), ("9° POSTO", 60, 0, CREAM)]}
+
+
+def a1_view(pic, ref, sc, side, width=None):
+    """Kiểu 4/8/9/10/16: ảnh cao hết khung sát một mép, chữ to bên kia trên nền bê tông."""
+    w = width or min(1000, max(860, round(pic.width * H / pic.height)))
+    size = (w, H)
+    x = W - w if side == "right" else 0
+    plate = background().copy()
+    moving = sc.get("push")
+
+    def frame(p):
+        z = 1 + 0.04 * ease_flip(p) if moving else 1
+        box = window(pic, ref, size, z)
+        im = plate.copy()
+        im.paste(pic.resize(size, Image.Resampling.BICUBIC, box=box), (x, 0))
+        faces = face_boxes(ref, box, size, (x, 0), pic=pic)
+        if sc.get("highlight") and faces:
+            f = faces[0]
+            cx, cy = (f[0] + f[2]) / 2, (f[1] + f[3]) / 2 - 0.22 * (f[3] - f[1])
+            rx, ry = 0.62 * (f[2] - f[0]), 0.72 * (f[3] - f[1])
+            ImageDraw.Draw(im, "RGBA").ellipse((cx - rx, cy - ry, cx + rx, cy + ry),
+                                               outline=(245, 184, 46, 200), width=6)
+        return im, faces, ((0, x) if side == "right" else (w, W))
+    return frame
 
 
 def still(ctx, sc):
@@ -107,15 +228,16 @@ def still(ctx, sc):
     fit = ref.get("fit", "cover")
     moving = sc.get("push")
     place_x = sc.get("place_x")
-    if fit == "cover":
-        def frame(p):
-            z = 1 + 0.04 * ease_flip(p) if moving else 1
-            box = window(pic, ref, (W, H), z, place_x)
-            im = pic.resize((W, H), Image.Resampling.BICUBIC, box=box)
-            return im, face_boxes(ref, box, (W, H), pic=pic), None
-        return frame
-    bg = V.blur(pic)
+    side = sc.get("photo_side", "right")
+    text = sc["text"]
+    if sc["row"] == 14:
+        return a1_view(pic, ref, sc, side, 940)
+    if fit == "tall" and not text:
+        fit = "cover"
+    if fit == "tall":
+        return a1_view(pic, ref, sc, side)
     if fit == "contain":
+        bg = V.blur(pic)
         k = min(W / pic.width, H / pic.height)
         size = (round(pic.width * k), round(pic.height * k))
         def frame(p):
@@ -125,26 +247,16 @@ def still(ctx, sc):
             x, y = (W - size[0]) // 2, (H - size[1]) // 2
             im.paste(pic.resize(size, Image.Resampling.BICUBIC, box=box), (x, y))
             return im, face_boxes(ref, box, size, (x, y), pic=pic), None
-        return frame
-    # tall: cao hết khung; có chữ thì ảnh sát phải, chữ bên trái
-    k = H / pic.height
-    size = (min(W - 700, round(pic.width * k)), H)
-    has_text = bool(sc["text"])
-    x = W - size[0] - 40 if has_text else (W - size[0]) // 2
-
-    def frame(p):
-        z = 1 + 0.04 * ease_flip(p) if moving else 1
-        box = window(pic, ref, size, z)
-        im = bg.copy()
-        im.paste(pic.resize(size, Image.Resampling.BICUBIC, box=box), (x, 0))
-        faces = face_boxes(ref, box, size, (x, 0), pic=pic)
-        if sc.get("highlight") and faces:
-            f = faces[0]
-            cx, cy = (f[0] + f[2]) / 2, (f[1] + f[3]) / 2 - 0.22 * (f[3] - f[1])
-            rx, ry = 0.62 * (f[2] - f[0]), 0.72 * (f[3] - f[1])
-            ImageDraw.Draw(im, "RGBA").ellipse((cx - rx, cy - ry, cx + rx, cy + ry),
-                                               outline=(245, 184, 46, 200), width=6)
-        return im, faces, (0, x) if has_text else None
+    else:
+        def frame(p):
+            z = 1 + 0.04 * ease_flip(p) if moving else 1
+            box = window(pic, ref, (W, H), z, place_x)
+            im = pic.resize((W, H), Image.Resampling.BICUBIC, box=box)
+            return im, face_boxes(ref, box, (W, H), pic=pic), None
+    if text.startswith("«") and sc["row"] not in QUOTE_BOTTOM:
+        _, faces, _ = frame(0.5)
+        if sc["row"] in QUOTE_SIDE or hits(quote_bottom_rect(text), heads_of(faces)) > 0:
+            return a1_view(pic, ref, sc, side, 1000)
     return frame
 
 
@@ -153,15 +265,20 @@ def shots(ctx, sc):
     cache = {}
 
     def render(t):
-        show = t >= sc["caption_at"]
+        show = t >= sc["caption_at"] or sc.get("_side")
         if show in cache:
             return cache[show]
         im, faces, side = view(t / (sc["end"] - sc["start"]))
+        if side and not sc.get("_side"):
+            sc["_side"] = True
+            show = True
         if show and sc["text"]:
             if side:
-                side_text(im, sc["text"], *side)
+                side_text(im, sc["text"], *side, lines=NUMBER.get(sc["row"]))
+            elif sc["text"].startswith("«"):
+                draw_quote_bottom(im, sc["text"])
             else:
-                band_clear(im, sc, faces)
+                place_label(im, sc, faces)
         if not sc.get("push"):
             cache[show] = im
         return im
@@ -169,47 +286,61 @@ def shots(ctx, sc):
 
 
 def split(ctx, sc):
-    plate = Image.new("RGB", (W, H))
-    halves = []
-    for i, ref in enumerate(sc["shots"]):
+    """Kiểu 5/6: hai ảnh riêng, khung kem, cách xa, chữ dưới mỗi ảnh."""
+    plate = background().copy()
+    fw, fh, gap, border, top = 800, 760, 90, 6, 110
+    x = (W - 2 * fw - gap) // 2
+    d = ImageDraw.Draw(plate)
+    slots = []
+    for ref in sc["shots"][:2]:
         pic = photo(ctx, ref)
-        halves.append(cover(pic, ref, (960, H)))
-    labels = sc["text"].split(" | ")
+        d.rectangle((x - border, top - border, x + fw + border, top + fh + border), WHITE)
+        plate.paste(cover(pic, ref, (fw, fh)), (x, top))
+        slots.append(x)
+        x += fw + gap
     full = plate.copy()
-    for i, h in enumerate(halves):
-        full.paste(h, (960 * i, 0))
-    ImageDraw.Draw(full).rectangle((955, 0, 964, H), GOLD)
-    V.band(full, labels[0], point=(96, 910), accent=True)
-    if len(labels) > 1 and labels[1]:
-        V.band(full, labels[1], point=(1056, 910), accent=True)
-    first = plate.copy()
-    first.paste(halves[0], (0, 0))
-    first.paste(V.blur(photo(ctx, sc["shots"][1])).crop((960, 0, W, H)), (960, 0))
-    ImageDraw.Draw(first).rectangle((955, 0, 964, H), GOLD)
-    V.band(first, labels[0], point=(96, 910), accent=True)
-    return lambda t: full if t >= sc["caption_at"] else first
+    for x0, lab in zip(slots, sc["text"].split(" | ")):
+        big, _, small = lab.partition(" · ")
+        if small.strip().isdigit():
+            big, small = lab, ""
+        V.write(full, (x0 + fw / 2, top + fh + 34), big, 64, 800, GOLD, "mt")
+        if small:
+            V.write(full, (x0 + fw / 2, top + fh + 120), small, 48, 0, CREAM, "mt")
+    return lambda t: full if t >= sc["caption_at"] else plate
 
 
 def card(ctx, sc):
-    pic = photo(ctx, sc)
-    if sc["layout"] == "memoriam":
-        base = background().copy()
-        base.paste(cover(pic, sc, (960, H)), (960, 0))
-        name, years = sc["text"].split(" · ")
-        size = 104 if V.metrics(name, 104, 800)[2] <= 760 else 79
-        V.write(base, (110, 415), name, size, 800, WHITE, "lt")
-        ImageDraw.Draw(base).rectangle((115, 565, 295, 574), GOLD)
-        V.write(base, (110, 618), years, 78 if size == 104 else 55, 700, CREAM, "lt")
-        return lambda t: base
-    sc2 = dict(sc, contain=False)
-    fn = V.card.__wrapped__(ctx, sc2, pic) if hasattr(V.card, "__wrapped__") else None
-    return fn
+    """Kiểu 13: tưởng niệm, ảnh đen trắng ngay từ đầu cảnh."""
+    pic = ImageOps.autocontrast(ImageOps.grayscale(photo(ctx, sc)), cutoff=1).convert("RGB")
+    base = background().copy()
+    base.paste(cover(pic, sc, (960, H)), (960, 0))
+    name, years = sc["text"].split(" · ")
+    size = 104 if V.metrics(name, 104, 800)[2] <= 760 else 79
+    V.write(base, (110, 415), name, size, 800, WHITE, "lt")
+    ImageDraw.Draw(base).rectangle((115, 565, 295, 574), GOLD)
+    V.write(base, (110, 618), years, 78 if size == 104 else 55, 700, CREAM, "lt")
+    return lambda t: base
+
+
+def note(sc):
+    """Kiểu 12: ghi chú người kể, chữ nghiêng to trên nền bê tông."""
+    im = background().copy()
+    size = 92
+    rows = balanced(sc["text"], size, -1, 1400)
+    while len(rows) > 3 and size > 64:
+        size -= 6; rows = balanced(sc["text"], size, -1, 1400)
+    y = (H - len(rows) * size * 1.3) / 2 + 20
+    ImageDraw.Draw(im).rectangle((W / 2 - 60, y - 70, W / 2 + 60, y - 62), GOLD)
+    for r in rows:
+        V.write(im, (W / 2, y), r, size, -1, WHITE, "mt")
+        y += size * 1.3
+    return lambda t: im
 
 
 def build(ctx, sc, opening):
     lay = sc["layout"]
     r = sc["row"]
-    if r in (1, 2) or lay not in ("shots", "poster", "split", "name_card", "memoriam"):
+    if r in (1, 2) or lay not in ("shots", "poster", "split", "name_card", "memoriam", "note"):
         return _orig_build(ctx, sc, opening)
     if lay in ("name_card",):
         # thẻ vai: dùng thẻ cũ nhưng ảnh phủ kín nửa phải, đặt theo mặt
@@ -223,6 +354,8 @@ def build(ctx, sc, opening):
             render = V.card(ctx, dict(sc, contain=False))
         finally:
             ImageOps.fit = orig_fit
+    elif lay == "note":
+        render = note(sc)
     elif lay == "memoriam":
         render = card(ctx, sc)
     elif lay == "split":
