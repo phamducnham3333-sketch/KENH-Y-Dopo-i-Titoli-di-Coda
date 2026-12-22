@@ -2,19 +2,19 @@
 
 [Bảng xem nhanh 189 cảnh](bang-189-canh.jpg) · [Mười khung đã duyệt](khung-duyet/)
 
-## Đối chiếu với bản 035846c
+## Đối chiếu với bản 80bde5a
 
-- [Cảnh 106](canh-106.jpg) giữ nguyên ảnh và watermark. Wikimedia Commons trả HTTP 403 nên chưa tải được ảnh tự do thay thế.
-- [Cảnh 117](canh-117.jpg) giữ nguyên. [Cảnh 118](canh-118.jpg) dùng phần bên phải của ảnh 130, từ (504, 5) đến (883, 454), đặt trong khung viền trên nền mờ.
-- Hai bản giữ nguyên 51.493 gói âm thanh và 32.811 gói hình ngoài thẻ Samantha. Thẻ chiếm 144 khung, từ 11:09.4 đến điểm chuyển cảnh 11:14.2, gồm khoảng nghỉ sau lời đọc.
+- [Cảnh 105](canh-105.jpg) · [Cảnh 106](canh-106.jpg) · [Cảnh 107](canh-107.jpg)
+- Chỉ mã hóa lại 129 khung của cảnh 106 từ 10:00.6 đến 10:04.9. Ảnh Monte-Mario-Roma-2012.JPG do chủ kênh cung cấp phủ kín khung 16:9, đẩy nhẹ 4%. Giữ mái vòm bên phải, cắt bớt cỏ phía dưới.
+- Cả hai bản giữ nguyên 51.493 gói âm thanh và 32.826 gói hình ngoài cảnh 106.
 
 ## Tải và ghép video
 
 GitHub từ chối nhận tệp đính kèm Release. Hai phần dưới đây giữ nguyên toàn bộ dữ liệu của MP4 Full HD. Mình đã tải lại và so sánh bản ghép với bản xuất, khớp từng byte.
 
-- [Full HD phần aa, 90.000.000 byte](https://github.com/phamducnham3333-sketch/KENH-Y-Dopo-i-Titoli-di-Coda/raw/80bde5add3bb8f194871f1a45565ad463da94a32/ban-nhap/vacanze-full/vacanze-di-natale-full.mp4.part-aa)
-- [Full HD phần ab, 73.795.588 byte](https://github.com/phamducnham3333-sketch/KENH-Y-Dopo-i-Titoli-di-Coda/raw/80bde5add3bb8f194871f1a45565ad463da94a32/ban-nhap/vacanze-full/vacanze-di-natale-full.mp4.part-ab)
-- [Bản xem nhanh 720p, một file MP4](https://github.com/phamducnham3333-sketch/KENH-Y-Dopo-i-Titoli-di-Coda/raw/80bde5add3bb8f194871f1a45565ad463da94a32/ban-nhap/vacanze-full/vacanze-di-natale-full-720p.mp4)
+- [Full HD phần aa, 90.000.000 byte](https://github.com/phamducnham3333-sketch/KENH-Y-Dopo-i-Titoli-di-Coda/raw/8588a2a82129be95858c3438d152877c755bfd40/ban-nhap/vacanze-full/vacanze-di-natale-full.mp4.part-aa)
+- [Full HD phần ab, 73.341.559 byte](https://github.com/phamducnham3333-sketch/KENH-Y-Dopo-i-Titoli-di-Coda/raw/8588a2a82129be95858c3438d152877c755bfd40/ban-nhap/vacanze-full/vacanze-di-natale-full.mp4.part-ab)
+- [Bản xem nhanh 720p, một file MP4](https://github.com/phamducnham3333-sketch/KENH-Y-Dopo-i-Titoli-di-Coda/raw/8588a2a82129be95858c3438d152877c755bfd40/ban-nhap/vacanze-full/vacanze-di-natale-full-720p.mp4)
 
 Tải hai phần về cùng thư mục, giữ nguyên tên. Mở cửa sổ lệnh trong thư mục đó và chạy lệnh tương ứng. Mỗi phần riêng lẻ chưa phải là một video hoàn chỉnh.
 
@@ -62,4 +62,4 @@ cat vacanze-di-natale-full.mp4.part-aa vacanze-di-natale-full.mp4.part-ab > vaca
 - 38 bài kiểm thử qua, gồm kiểm tra đủ glyph cho cột chữ, thời gian khung, số lần dùng ảnh, bốn thẻ tưởng niệm, bản đồ và vùng cắt cảnh 140.
 - QA video 0 lỗi. H.264 1920 × 1080, 30 fps, 32.955 khung. Hình dài 18:18.500, một luồng AAC dài 18:18.475. Chênh 25 ms do làm tròn lên khung hình đầy đủ. Đỉnh âm −1,7 dBFS. Không phát hiện đoạn đen quá 0,5 giây hay hiệu ứng chồng nhau.
 - Đọc lại các khung trước và sau 12 lần chuyển chương trong MP4. Mỗi lần có đúng hai khung trắng. Màn kết nằm trên 600 khung cuối.
-- Dung lượng 163.795.588 byte. SHA-256 của video đầy đủ là `5acceaaa51bb7d6cda2e78714a00f04f5dc65e5f5e83042ff74922083b26e72c`.
+- Dung lượng 163.341.559 byte. SHA-256 của video đầy đủ là `2303ca4ad2510d4d5a8b04f2fb5faf421de128e2f8d322f3cae4dfddc845aabf`.
