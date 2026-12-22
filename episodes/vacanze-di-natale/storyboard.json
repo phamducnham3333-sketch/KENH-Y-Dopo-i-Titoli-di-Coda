@@ -3804,21 +3804,21 @@
       "flash": false,
       "shots": [],
       "note": "Thẻ diễn viên · Chữ: TRONG VAI · SAMANTHA · Karina Huff",
-      "image": "118.jpg",
+      "image": "130.jpg",
       "people": [
         "Karina Huff"
       ],
       "others": [],
       "mode": "KHUNG",
       "bounds": [
-        1600,
-        844
+        1700,
+        957
       ],
       "crop": [
-        0.13875,
-        0.0,
-        0.75,
-        0.8293838862559242
+        0.5707814269535674,
+        0.01006036217303823,
+        1.0,
+        0.9134808853118712
       ],
       "contain": true,
       "name": "Karina Huff",

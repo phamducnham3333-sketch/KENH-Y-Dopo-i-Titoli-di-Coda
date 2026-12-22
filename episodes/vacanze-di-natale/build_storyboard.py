@@ -51,7 +51,7 @@ crops.update(
         "99": (175, 10, 559, 406),
         "101": (115, 0, 615, 325),
         "112": (0, 38, 800, 493),
-        "118": (111, 0, 600, 350),
+        "118": (504, 5, 883, 454),
         "140": (745, 76, 1237, 609),
         "155": (328, 0, 904, 735),
         "158": (136, 0, 471, 427),
@@ -126,7 +126,7 @@ for key, time, it, vi, desc, kind, status, url, label, note in sheet:
         sc["graphic"] = desc
         continue
     _, caption, path, page, link = files[
-        {"31": "55", "1c": "83", "161": "152"}.get(key, key)
+        {"31": "55", "1c": "83", "161": "152", "118": "130"}.get(key, key)
     ]
     credits[key] = dict(caption=caption, page=page, url=link)
     people = [p for p in cast if p in desc]
