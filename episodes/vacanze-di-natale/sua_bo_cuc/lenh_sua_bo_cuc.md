@@ -1,8 +1,9 @@
 # Sửa bố cục toàn tập Vacanze di Natale: ảnh to, không viền
 
-Tiếp từ bản hiện tại trên nhánh `ban-nhap/vacanze-full` (commit 2c91d80). Đọc 2 file trên nhánh `claude/project-thread-eby3rf`, thư mục `episodes/vacanze-di-natale/sua_bo_cuc/`:
+Tiếp từ bản hiện tại trên nhánh `ban-nhap/vacanze-full` (commit 2c91d80). Đọc các file trên nhánh `claude/project-thread-eby3rf`, thư mục `episodes/vacanze-di-natale/sua_bo_cuc/`:
 - `bang_sua_189_canh.csv`: cách sửa từng cảnh (bố cục, file ảnh, độ phóng, chữ trên hình, ghi chú). Bảng này thắng mọi luật cũ.
 - `mau_bo_cuc_moi.jpg`: mẫu đã được chủ kênh duyệt. Cột trái là bản cũ (sai), cột phải là bố cục mới (đúng).
+- `mau_canh1_A.jpg`: mẫu mở đầu kiểu C của cảnh 1–2 (giữ nguyên, không áp bố cục mới).
 
 ## 1. Bỏ luật cũ
 Bỏ hẳn (trừ cảnh 1 và 2): kiểu KHUNG, viền kem #FFF8E7, giới hạn 970 px hoặc 1700 px, luật "không phóng quá 2 lần". Không còn ảnh nhỏ nằm giữa nền mờ.
