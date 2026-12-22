@@ -1,0 +1,8226 @@
+{
+ "episode": "vacanze-di-natale",
+ "audio": "audio_local/voice.mp3",
+ "assets_dir": "images",
+ "design": "design.json",
+ "source": "source.json",
+ "end": 1098.475,
+ "full_episode": true,
+ "scenes": [
+  {
+   "row": 1,
+   "start": 0,
+   "layout": "ensemble",
+   "text": "43 ANNI DOPO",
+   "flash": false,
+   "shots": [
+    {
+     "image": "1a.jpg",
+     "row": "1a",
+     "people": [
+      "Jerry Calà"
+     ],
+     "others": [],
+     "note": "Mở đầu, nhịp 1 · Chữ: 43 NĂM SAU",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "crop": [
+      0.1875,
+      0.07984496124031008,
+      0.8125,
+      0.7193798449612403
+     ],
+     "role": "Billo"
+    },
+    {
+     "image": "1b.png",
+     "row": "1b",
+     "people": [
+      "Stefania Sandrelli"
+     ],
+     "others": [],
+     "note": "Ảnh 2/6 của cảnh này · Cắt vào cô gái duy nhất (Stefania Sandrelli)",
+     "mode": "KHUNG",
+     "bounds": [
+      1400,
+      736
+     ],
+     "crop": [
+      0.5314285714285715,
+      0.14673913043478262,
+      0.9471428571428572,
+      0.6902173913043478
+     ],
+     "role": "Ivana"
+    },
+    {
+     "image": "83.jpg",
+     "row": "1c",
+     "people": [
+      "Mario Brega"
+     ],
+     "others": [],
+     "note": "Ảnh Brega trẻ giữ nguyên qua cảnh 2",
+     "contain": true,
+     "mode": "KHUNG",
+     "bounds": [
+      1222,
+      954
+     ],
+     "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ],
+     "role": "Arturo Marchetti"
+    },
+    {
+     "image": "1d.jpg",
+     "row": "1d",
+     "people": [
+      "Claudio Amendola"
+     ],
+     "others": [],
+     "note": "Ảnh 4/6 của cảnh này",
+     "mode": "KHUNG",
+     "bounds": [
+      1050,
+      552
+     ],
+     "crop": [
+      0.06285714285714286,
+      0.0,
+      0.7771428571428571,
+      0.9311594202898551
+     ],
+     "role": "Mario Marchetti"
+    },
+    {
+     "image": "1e.png",
+     "row": "1e",
+     "people": [
+      "Riccardo Garrone"
+     ],
+     "others": [],
+     "note": "Ảnh 5/6 của cảnh này · Cắt vào người áo trắng đứng giữa (Riccardo Garrone)",
+     "mode": "KHUNG",
+     "bounds": [
+      1146,
+      860
+     ],
+     "crop": [
+      0.16579406631762653,
+      0.10930232558139535,
+      0.7539267015706806,
+      0.6488372093023256
+     ],
+     "role": "Giovanni Covelli"
+    },
+    {
+     "image": "1f.jpg",
+     "row": "1f",
+     "people": [
+      "Christian De Sica"
+     ],
+     "others": [],
+     "note": "Ảnh 6/6 của cảnh này · File trên repo đã cắt sẵn đầu và vai Christian De Sica, KHÔNG dùng ảnh gốc",
+     "mode": "KHUNG",
+     "bounds": [
+      960,
+      720
+     ],
+     "crop": [
+      0.0,
+      0.05,
+      0.86875,
+      0.8472222222222222
+     ],
+     "role": "Roberto Covelli"
+    }
+   ],
+   "note": "Mở đầu, nhịp 1 · Chữ: 43 NĂM SAU",
+   "end": 4.8,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 2,
+   "start": 4.8,
+   "layout": "flip",
+   "text": "VACANZE DI NATALE · 1983",
+   "flash": false,
+   "shots": [
+    {
+     "image": "2a.jpg",
+     "row": "2a",
+     "people": [
+      "Jerry Calà"
+     ],
+     "others": [],
+     "note": "Mở đầu, nhịp 2 · Chữ: VACANZE DI NATALE · 1983",
+     "mode": "KHUNG",
+     "bounds": [
+      1600,
+      900
+     ],
+     "crop": [
+      0.22875,
+      0.0,
+      0.82875,
+      0.7333333333333333
+     ]
+    },
+    {
+     "image": "2b.jpg",
+     "row": "2b",
+     "people": [
+      "Stefania Sandrelli"
+     ],
+     "others": [],
+     "note": "Ảnh 2/5 của cảnh này",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "crop": [
+      0.479375,
+      0.04967197750702906,
+      0.919375,
+      0.5032802249297095
+     ]
+    },
+    {
+     "image": "2d.jpg",
+     "row": "2d",
+     "people": [
+      "Claudio Amendola"
+     ],
+     "others": [],
+     "note": "Ảnh 4/5 của cảnh này",
+     "mode": "KHUNG",
+     "bounds": [
+      845,
+      970
+     ],
+     "crop": [
+      0.0,
+      0.0,
+      0.9777777777777777,
+      0.5854838709677419
+     ]
+    },
+    {
+     "image": "2e.jpg",
+     "row": "2e",
+     "people": [
+      "Christian De Sica"
+     ],
+     "others": [],
+     "note": "Ảnh 5/5 của cảnh này",
+     "mode": "KHUNG",
+     "bounds": [
+      1550,
+      970
+     ],
+     "crop": [
+      0.16420361247947454,
+      0.0,
+      0.8210180623973727,
+      0.7217847769028871
+     ]
+    }
+   ],
+   "note": "Mở đầu, nhịp 2 · Chữ: VACANZE DI NATALE · 1983 · Số liệu/năm giữ đúng cột chữ v12, có thể không đọc thành tiếng.",
+   "end": 10.6,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 3,
+   "start": 10.6,
+   "layout": "poster",
+   "text": "",
+   "flash": false,
+   "shots": [
+    {
+     "image": "3.jpg",
+     "row": "3",
+     "people": [
+      "Carlo Vanzina"
+     ],
+     "others": [],
+     "note": "Poster đặt giữa khung, nền bê tông · Đã tải poster bản nhỏ (200x285, file canh_003_vdn-cast_poster.jpg), cần bản to hơn",
+     "mode": "KHUNG",
+     "bounds": [
+      635,
+      970
+     ],
+     "fx": 0.512962962962963,
+     "fy": 0.34951515151515156,
+     "faces": [
+      [
+       0.5314814814814814,
+       0.21696969696969698,
+       0.11851851851851852,
+       0.07757575757575758
+      ],
+      [
+       0.30925925925925923,
+       0.18666666666666668,
+       0.1388888888888889,
+       0.09090909090909091
+      ],
+      [
+       0.03518518518518519,
+       0.44242424242424244,
+       0.13518518518518519,
+       0.08848484848484849
+      ],
+      [
+       0.8518518518518519,
+       0.32242424242424245,
+       0.1388888888888889,
+       0.09090909090909091
+      ]
+     ],
+     "fit": "tall"
+    }
+   ],
+   "note": "Poster đặt giữa khung, nền bê tông · Đã tải poster bản nhỏ (200x285, file canh_003_vdn-cast_poster.jpg), cần bản to hơn",
+   "end": 15.0,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 4,
+   "start": 15.0,
+   "layout": "shots",
+   "text": "Che cosa è accaduto agli attori?",
+   "flash": false,
+   "shots": [
+    {
+     "image": "4.jpg",
+     "row": "4",
+     "people": [],
+     "others": [
+      "Ảnh nhóm diễn viên Vacanze di Natale (1983)"
+     ],
+     "note": "Ảnh 820×900: khung, hiển thị tối đa 883×970, nền hai bên = chính ảnh làm mờ, tối · Chữ: Điều gì đã xảy đến với các diễn viên?",
+     "mode": "KHUNG",
+     "bounds": [
+      884,
+      970
+     ],
+     "crop": [
+      0.007317073170731708,
+      0,
+      1,
+      1
+     ],
+     "fx": 0.4950859950859951,
+     "fy": 0.2096111111111111,
+     "faces": [
+      [
+       0.2113022113022113,
+       0.056666666666666664,
+       0.23095823095823095,
+       0.2088888888888889
+      ],
+      [
+       0.5798525798525799,
+       0.12555555555555556,
+       0.19901719901719903,
+       0.18
+      ],
+      [
+       0.4864864864864865,
+       0.29,
+       0.14004914004914004,
+       0.12666666666666668
+      ]
+     ],
+     "fit": "tall"
+    }
+   ],
+   "note": "Ảnh 820×900: khung, hiển thị tối đa 883×970, nền hai bên = chính ảnh làm mờ, tối · Chữ: Điều gì đã xảy đến với các diễn viên?",
+   "end": 21.0,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": true,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 5,
+   "start": 21.0,
+   "layout": "shots",
+   "text": "",
+   "flash": false,
+   "shots": [
+    {
+     "image": "5.jpg",
+     "row": "5",
+     "people": [
+      "Christian De Sica"
+     ],
+     "others": [],
+     "note": "Vòng mở 1",
+     "mode": "KHUNG",
+     "bounds": [
+      1028,
+      970
+     ],
+     "fx": 0.4088541666666667,
+     "fy": 0.44105960264900657,
+     "faces": [
+      [
+       0.20625,
+       0.2693156732891832,
+       0.40520833333333334,
+       0.42935982339955847
+      ]
+     ],
+     "fit": "tall"
+    }
+   ],
+   "note": "Vòng mở 1",
+   "end": 28.0,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 6,
+   "start": 28.0,
+   "layout": "shots",
+   "text": "Su Rai 1 per trent'anni",
+   "flash": false,
+   "shots": [
+    {
+     "image": "6.jpg",
+     "row": "6",
+     "people": [
+      "Paolo Baroni"
+     ],
+     "others": [],
+     "note": "Vòng mở 2 · Chữ: Ba mươi năm trên Rai 1",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "fx": 0.3192857142857143,
+     "fy": 0.3524534686971235,
+     "faces": [
+      [
+       0.25523809523809526,
+       0.2614213197969543,
+       0.1280952380952381,
+       0.22758037225042302
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Vòng mở 2 · Chữ: Ba mươi năm trên Rai 1",
+   "end": 31.6,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 7,
+   "start": 31.6,
+   "layout": "shots",
+   "text": "1983",
+   "flash": false,
+   "shots": [
+    {
+     "image": "7.jpg",
+     "row": "7",
+     "people": [
+      "Paolo Baroni"
+     ],
+     "others": [],
+     "note": "Ảnh phim có Baroni, khoanh mờ quanh mặt ông · Chữ: Cortina · 1983",
+     "mode": "KHUNG",
+     "bounds": [
+      700,
+      768
+     ],
+     "fx": 0.5558857142857143,
+     "fy": 0.27266666666666667,
+     "faces": [
+      [
+       0.3328,
+       0.11,
+       0.44617142857142855,
+       0.4066666666666667
+      ]
+     ],
+     "fit": "tall"
+    }
+   ],
+   "note": "Ảnh phim có Baroni, khoanh mờ quanh mặt ông · Chữ: Cortina · 1983 · Số liệu/năm giữ đúng cột chữ v12, có thể không đọc thành tiếng.",
+   "end": 36.4,
+   "push": false,
+   "revision": 2,
+   "location": true,
+   "title": false,
+   "highlight": true,
+   "caption_at": 0
+  },
+  {
+   "row": 8,
+   "start": 36.4,
+   "layout": "shots",
+   "text": "Certi destini restano nascosti proprio sotto i nostri occhi.",
+   "flash": false,
+   "shots": [
+    {
+     "image": "8.jpg",
+     "row": "8",
+     "people": [],
+     "others": [
+      "Ảnh phim: sảnh khách sạn ở Cortina (Vacanze di Natale 1983)"
+     ],
+     "note": "Ghi chú người kể · Chữ: Có những số phận nằm khuất ngay trước mắt chúng ta.",
+     "mode": "KHUNG",
+     "bounds": [
+      1700,
+      915
+     ],
+     "fx": 0.57666015625,
+     "fy": 0.32599818511796735,
+     "faces": [
+      [
+       0.7275390625,
+       0.1996370235934664,
+       0.0576171875,
+       0.10707803992740472
+      ],
+      [
+       0.6142578125,
+       0.2631578947368421,
+       0.095703125,
+       0.17785843920145192
+      ],
+      [
+       0.3681640625,
+       0.26860254083484575,
+       0.103515625,
+       0.19237749546279492
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ghi chú người kể · Chữ: Có những số phận nằm khuất ngay trước mắt chúng ta.",
+   "end": 41.5,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 9,
+   "start": 41.5,
+   "layout": "shots",
+   "text": "Carlo ed Enrico Vanzina",
+   "flash": true,
+   "shots": [
+    {
+     "image": "9.jpg",
+     "row": "9",
+     "people": [
+      "Carlo Vanzina",
+      "Enrico Vanzina"
+     ],
+     "others": [],
+     "note": "Ảnh tràn khung · Chữ: Carlo và Enrico Vanzina",
+     "mode": "KHUNG",
+     "bounds": [
+      1459,
+      970
+     ],
+     "fx": 0.5,
+     "fy": 0.35,
+     "faces": [],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh tràn khung · Chữ: Carlo và Enrico Vanzina",
+   "end": 47.9,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": true,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 10,
+   "start": 47.9,
+   "layout": "shots",
+   "text": "Cortina d'Ampezzo · autunno 1983",
+   "flash": false,
+   "shots": [
+    {
+     "image": "10.jpg",
+     "row": "10",
+     "people": [],
+     "others": [
+      "Hậu trường quay Vacanze di Natale ở Cortina, 1983 (ảnh tư liệu)"
+     ],
+     "note": "Ảnh hậu trường · Chữ: Cortina d'Ampezzo · mùa thu 1983",
+     "mode": "KHUNG",
+     "bounds": [
+      1280,
+      960
+     ],
+     "fx": 0.6421875,
+     "fy": 0.47161458333333334,
+     "faces": [
+      [
+       0.590625,
+       0.20833333333333334,
+       0.059375,
+       0.07916666666666666
+      ],
+      [
+       0.453125,
+       0.25625,
+       0.0640625,
+       0.08541666666666667
+      ],
+      [
+       0.7421875,
+       0.20208333333333334,
+       0.0828125,
+       0.11041666666666666
+      ],
+      [
+       0.765625,
+       0.6791666666666667,
+       0.065625,
+       0.0875
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh hậu trường · Chữ: Cortina d'Ampezzo · mùa thu 1983 · Số liệu/năm giữ đúng cột chữ v12, có thể không đọc thành tiếng.",
+   "end": 51.7,
+   "push": true,
+   "revision": 2,
+   "location": true,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 11,
+   "start": 51.7,
+   "layout": "shots",
+   "text": "Neve finta: schiuma bianca e cotone",
+   "flash": false,
+   "shots": [
+    {
+     "image": "11.jpg",
+     "row": "11",
+     "people": [],
+     "others": [
+      "Ảnh phim: đường phố Cortina phủ tuyết (Vacanze di Natale 1983)"
+     ],
+     "note": "Ảnh phim tràn khung · Chữ: Tuyết giả: bọt trắng và bông",
+     "mode": "KHUNG",
+     "bounds": [
+      1293,
+      970
+     ],
+     "fx": 0.5967987804878049,
+     "fy": 0.5513211382113821,
+     "faces": [
+      [
+       0.4893292682926829,
+       0.19308943089430894,
+       0.07164634146341463,
+       0.09552845528455285
+      ],
+      [
+       0.6082317073170732,
+       0.16056910569105692,
+       0.07926829268292683,
+       0.10569105691056911
+      ],
+      [
+       0.586890243902439,
+       0.6483739837398373,
+       0.11585365853658537,
+       0.15447154471544716
+      ],
+      [
+       0.6158536585365854,
+       0.8434959349593496,
+       0.08841463414634146,
+       0.11788617886178862
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim tràn khung · Chữ: Tuyết giả: bọt trắng và bông",
+   "end": 56.1,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 12,
+   "start": 56.1,
+   "layout": "split",
+   "text": "I COVELLI · Milano | I MARCHETTI · Roma",
+   "flash": false,
+   "shots": [
+    {
+     "image": "12a.jpg",
+     "row": "12a",
+     "people": [
+      "Riccardo Garrone"
+     ],
+     "others": [],
+     "note": "Chia đôi, vạch vàng · Chữ: NHÀ COVELLI · Milano | NHÀ MARCHETTI · Roma",
+     "mode": "KHUNG",
+     "bounds": [
+      1553,
+      970
+     ],
+     "fx": 0.6075533661740559,
+     "fy": 0.43101182654402104,
+     "faces": [
+      [
+       0.6691297208538588,
+       0.12483574244415244,
+       0.090311986863711,
+       0.1445466491458607
+      ],
+      [
+       0.7733990147783252,
+       0.10775295663600526,
+       0.12561576354679804,
+       0.20105124835742444
+      ],
+      [
+       0.42857142857142855,
+       0.1471747700394218,
+       0.08538587848932677,
+       0.1366622864651774
+      ],
+      [
+       0.3160919540229885,
+       0.2706964520367937,
+       0.07060755336617405,
+       0.11300919842312747
+      ],
+      [
+       0.7495894909688013,
+       0.6176084099868594,
+       0.11247947454844007,
+       0.1800262812089356
+      ]
+     ],
+     "fit": "cover"
+    },
+    {
+     "image": "12b.jpg",
+     "row": "12b",
+     "people": [
+      "Mario Brega",
+      "Claudio Amendola"
+     ],
+     "others": [],
+     "note": "Ảnh 2/2 của cảnh này",
+     "mode": "KHUNG",
+     "bounds": [
+      394,
+      406
+     ],
+     "fx": 0.38212774957698814,
+     "fy": 0.4056666666666666,
+     "faces": [
+      [
+       0.10648054145516074,
+       0.19166666666666665,
+       0.5512944162436548,
+       0.535
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Chia đôi, vạch vàng · Chữ: NHÀ COVELLI · Milano | NHÀ MARCHETTI · Roma",
+   "end": 63.2,
+   "push": true,
+   "revision": 2,
+   "whole_push": true,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 3.4
+  },
+  {
+   "row": 13,
+   "start": 63.2,
+   "layout": "shots",
+   "text": "",
+   "flash": false,
+   "shots": [
+    {
+     "image": "13.jpg",
+     "row": "13",
+     "people": [
+      "Claudio Amendola"
+     ],
+     "others": [],
+     "note": "Ảnh phim tràn khung",
+     "mode": "KHUNG",
+     "bounds": [
+      1430,
+      806
+     ],
+     "fx": 0.5,
+     "fy": 0.35,
+     "faces": [],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim tràn khung",
+   "end": 68.7,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 14,
+   "start": 68.7,
+   "layout": "shots",
+   "text": "≈ 3 MILIARDI DI LIRE · 9° POSTO",
+   "flash": false,
+   "shots": [
+    {
+     "image": "14.jpg",
+     "row": "14",
+     "people": [],
+     "others": [
+      "Ảnh phim: nhóm thanh niên trên tuyết (Vacanze di Natale 1983)"
+     ],
+     "note": "Ảnh phim, số liệu trên ô đặc · Chữ: ≈ 3 TỶ LIA · HẠNG 9",
+     "mode": "KHUNG",
+     "bounds": [
+      1248,
+      672
+     ],
+     "fx": 0.592948717948718,
+     "fy": 0.32678571428571435,
+     "faces": [
+      [
+       0.46794871794871795,
+       0.25297619047619047,
+       0.09935897435897435,
+       0.18452380952380953
+      ],
+      [
+       0.6538461538461539,
+       0.2857142857142857,
+       0.0641025641025641,
+       0.11904761904761904
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim, số liệu trên ô đặc · Chữ: ≈ 3 TỶ LIA · HẠNG 9 · Số liệu/năm giữ đúng cột chữ v12, có thể không đọc thành tiếng.",
+   "end": 75.8,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 2.0
+  },
+  {
+   "row": 15,
+   "start": 75.8,
+   "layout": "shots",
+   "text": "«Spigliato e divertente» — Giovanni Grazzini",
+   "flash": false,
+   "shots": [
+    {
+     "image": "15.jpg",
+     "row": "15",
+     "people": [
+      "Karina Huff",
+      "Christian De Sica"
+     ],
+     "others": [],
+     "note": "Ảnh phim, câu trích trên ô đặc · Chữ: «Tự nhiên và vui nhộn» — Giovanni Grazzini",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "fx": 0.5293453724604966,
+     "fy": 0.3089368616527391,
+     "faces": [
+      [
+       0.7364559819413092,
+       0.07799442896935933,
+       0.20316027088036118,
+       0.3342618384401114
+      ],
+      [
+       0.1190744920993228,
+       0.39740018570102137,
+       0.1371331828442438,
+       0.22562674094707522
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim, câu trích trên ô đặc · Chữ: «Tự nhiên và vui nhộn» — Giovanni Grazzini",
+   "end": 83.5,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 3.566
+  },
+  {
+   "row": 16,
+   "start": 83.5,
+   "layout": "shots",
+   "text": "«Virtuoso del telecomando» — Alberto Crespi, l'Unità",
+   "flash": false,
+   "shots": [
+    {
+     "image": "16.jpg",
+     "row": "16",
+     "people": [],
+     "others": [
+      "Marco Urbinati (Luca Covelli) và Antonella Interlenghi (Serenella) – ảnh phim Vacanze di Natale 1983"
+     ],
+     "note": "Ảnh phim, câu trích trên ô đặc · Chữ: «Tay chơi điều khiển từ xa» — Alberto Crespi, l'Unità",
+     "mode": "KHUNG",
+     "bounds": [
+      1360,
+      720
+     ],
+     "fx": 0.5,
+     "fy": 0.35,
+     "faces": [],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim, câu trích trên ô đặc · Chữ: «Tay chơi điều khiển từ xa» — Alberto Crespi, l'Unità",
+   "end": 89.8,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 17,
+   "start": 89.8,
+   "layout": "shots",
+   "text": "2023 · restaurato, di nuovo in sala",
+   "flash": false,
+   "shots": [
+    {
+     "image": "17.jpg",
+     "row": "17",
+     "people": [
+      "Jerry Calà"
+     ],
+     "others": [],
+     "note": "Ảnh Calà ở buổi kỷ niệm 40 năm · Chữ: 2023 · bản phục chế, chiếu lại ở rạp",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "fx": 0.377,
+     "fy": 0.2136,
+     "faces": [
+      [
+       0.314,
+       0.138,
+       0.126,
+       0.189
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh Calà ở buổi kỷ niệm 40 năm · Chữ: 2023 · bản phục chế, chiếu lại ở rạp · Số liệu/năm giữ đúng cột chữ v12, có thể không đọc thành tiếng.",
+   "end": 95.6,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 18,
+   "start": 95.6,
+   "layout": "note",
+   "text": "Segno che quell'Italia ci somiglia ancora.",
+   "flash": false,
+   "shots": [],
+   "note": "Đồ hoạ tự dựng, không cần ảnh · Chữ: Dấu hiệu cho thấy nước Ý ngày ấy vẫn còn giống chúng ta.",
+   "graphic": "Đồ hoạ: câu người kể: chữ nghiêng Merriweather giữa nền bê tông, không ảnh",
+   "end": 100.0,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 19,
+   "start": 100.0,
+   "layout": "name_card",
+   "text": "NEL RUOLO DI · BILLO · Jerry Calà",
+   "flash": true,
+   "shots": [],
+   "note": "Thẻ diễn viên · Chữ: TRONG VAI · BILLO · Jerry Calà",
+   "image": "19.jpg",
+   "people": [
+    "Jerry Calà"
+   ],
+   "others": [],
+   "mode": "TRAN",
+   "bounds": [
+    1920,
+    1080
+   ],
+   "crop": [
+    0.2635416666666667,
+    0.15038759689922482,
+    0.37447916666666664,
+    0.5147286821705427
+   ],
+   "contain": true,
+   "portrait_dx": -54,
+   "name": "Jerry Calà",
+   "solo": true,
+   "role": "Billo",
+   "end": 104.5,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0,
+   "fx": 0.6141627543035993,
+   "fy": 0.353,
+   "faces": [
+    [
+     0.27949921752738655,
+     0.23166666666666666,
+     0.6693270735524256,
+     0.30333333333333334
+    ]
+   ],
+   "fit": "cover"
+  },
+  {
+   "row": 20,
+   "start": 104.5,
+   "layout": "shots",
+   "text": "«Non sono bello, piaccio…» — Billo",
+   "flash": false,
+   "shots": [
+    {
+     "image": "20.jpg",
+     "row": "20",
+     "people": [
+      "Jerry Calà"
+     ],
+     "others": [],
+     "note": "Ảnh phim, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Tôi không đẹp, nhưng tôi được thích…» — Billo",
+     "mode": "KHUNG",
+     "bounds": [
+      1700,
+      888
+     ],
+     "fx": 0.60791015625,
+     "fy": 0.12859813084112148,
+     "faces": [
+      [
+       0.5751953125,
+       0.07850467289719626,
+       0.0654296875,
+       0.1252336448598131
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Tôi không đẹp, nhưng tôi được thích…» — Billo",
+   "end": 108.3,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 21,
+   "start": 108.3,
+   "layout": "shots",
+   "text": "",
+   "flash": false,
+   "shots": [
+    {
+     "image": "21.jpg",
+     "row": "21",
+     "people": [
+      "Jerry Calà",
+      "Stefania Sandrelli"
+     ],
+     "others": [],
+     "note": "Ảnh phim tràn khung",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "fx": 0.33325,
+     "fy": 0.3832888888888889,
+     "faces": [
+      [
+       0.2075,
+       0.20444444444444446,
+       0.2515,
+       0.4471111111111111
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim tràn khung",
+   "end": 114.6,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 22,
+   "start": 114.6,
+   "layout": "shots",
+   "text": "Enrico Vanzina",
+   "flash": false,
+   "shots": [
+    {
+     "image": "22.jpg",
+     "row": "22",
+     "people": [
+      "Enrico Vanzina"
+     ],
+     "others": [],
+     "note": "Ảnh tràn khung · Chữ: Enrico Vanzina",
+     "mode": "KHUNG",
+     "bounds": [
+      764,
+      970
+     ],
+     "fx": 0.555,
+     "fy": 0.4391076115485564,
+     "faces": [
+      [
+       0.25166666666666665,
+       0.24803149606299213,
+       0.6066666666666667,
+       0.4776902887139108
+      ]
+     ],
+     "fit": "tall"
+    }
+   ],
+   "note": "Ảnh tràn khung · Chữ: Enrico Vanzina",
+   "end": 121.6,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": true,
+   "highlight": false,
+   "caption_at": 1
+  },
+  {
+   "row": 23,
+   "start": 121.6,
+   "layout": "shots",
+   "text": "Catania → Verona",
+   "flash": false,
+   "shots": [
+    {
+     "image": "23.jpg",
+     "row": "23",
+     "people": [
+      "Jerry Calà"
+     ],
+     "others": [],
+     "note": "Ảnh Calà trẻ · Chữ: Catania → Verona",
+     "mode": "KHUNG",
+     "bounds": [
+      1478,
+      830
+     ],
+     "fx": 0.4621109607577808,
+     "fy": 0.4,
+     "faces": [
+      [
+       0.2625169147496617,
+       0.11566265060240964,
+       0.39918809201623817,
+       0.7108433734939759
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh Calà trẻ · Chữ: Catania → Verona",
+   "end": 126.6,
+   "push": false,
+   "revision": 2,
+   "location": true,
+   "title": true,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 24,
+   "start": 126.6,
+   "layout": "shots",
+   "text": "fine anni '70 · I Gatti di Vicolo Miracoli · Non Stop",
+   "flash": false,
+   "shots": [
+    {
+     "image": "24.jpg",
+     "row": "24",
+     "people": [
+      "Jerry Calà"
+     ],
+     "others": [],
+     "note": "Ảnh nhóm, mốc thời gian trên ô đặc · Chữ: cuối thập niên 70 · nhóm Gatti di Vicolo Miracoli · Non Stop",
+     "mode": "KHUNG",
+     "bounds": [
+      717,
+      970
+     ],
+     "crop": [
+      0.0,
+      0.22865412445730826,
+      0.9980430528375733,
+      0.7264833574529667
+     ],
+     "fx": 0.5916666666666667,
+     "fy": 0.42233600583090375,
+     "faces": [
+      [
+       0.8,
+       0.25772594752186584,
+       0.175,
+       0.2602040816326531
+      ],
+      [
+       0.20833333333333334,
+       0.3816326530612245,
+       0.1733333333333333,
+       0.25772594752186584
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh nhóm, mốc thời gian trên ô đặc · Chữ: cuối thập niên 70 · nhóm Gatti di Vicolo Miracoli · Non Stop · Số liệu/năm giữ đúng cột chữ v12, có thể không đọc thành tiếng.",
+   "end": 130.6,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 25,
+   "start": 130.6,
+   "layout": "shots",
+   "text": "",
+   "flash": false,
+   "shots": [
+    {
+     "image": "25.jpg",
+     "row": "25",
+     "people": [
+      "Jerry Calà"
+     ],
+     "others": [],
+     "note": "Ảnh tràn khung",
+     "mode": "KHUNG",
+     "bounds": [
+      922,
+      970
+     ],
+     "fx": 0.5197901234567901,
+     "fy": 0.25533333333333336,
+     "faces": [
+      [
+       0.5154074074074074,
+       0.15166666666666667,
+       0.16654320987654322,
+       0.15833333333333335
+      ],
+      [
+       0.35762962962962963,
+       0.24000000000000005,
+       0.15953086419753087,
+       0.15166666666666667
+      ]
+     ],
+     "fit": "tall"
+    }
+   ],
+   "note": "Ảnh tràn khung",
+   "end": 135.1,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 26,
+   "start": 135.1,
+   "layout": "shots",
+   "text": "Una telefonata inattesa",
+   "flash": false,
+   "shots": [
+    {
+     "image": "26.jpg",
+     "row": "26",
+     "people": [
+      "Jerry Calà"
+     ],
+     "others": [],
+     "note": "Ảnh tràn khung · Chữ: Một cuộc điện thoại bất ngờ",
+     "mode": "KHUNG",
+     "bounds": [
+      1508,
+      970
+     ],
+     "fx": 0.487292817679558,
+     "fy": 0.19909793814432988,
+     "faces": [
+      [
+       0.5337016574585636,
+       0.07216494845360824,
+       0.19779005524861878,
+       0.3075601374570447
+      ],
+      [
+       0.2430939226519337,
+       0.24398625429553264,
+       0.10607734806629834,
+       0.16494845360824742
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh tràn khung · Chữ: Một cuộc điện thoại bất ngờ",
+   "end": 143.0,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 4.1
+  },
+  {
+   "row": 27,
+   "start": 143.0,
+   "layout": "shots",
+   "text": "Marco Ferreri",
+   "flash": false,
+   "shots": [
+    {
+     "image": "27.jpg",
+     "row": "27",
+     "people": [],
+     "others": [
+      "Marco Ferreri (đạo diễn) – chân dung"
+     ],
+     "note": "Ảnh tràn khung · Chữ: Marco Ferreri",
+     "mode": "KHUNG",
+     "bounds": [
+      660,
+      804
+     ],
+     "fx": 0.3979393939393939,
+     "fy": 0.2623333333333333,
+     "faces": [
+      [
+       0.24972727272727271,
+       0.165,
+       0.2964242424242424,
+       0.24333333333333332
+      ]
+     ],
+     "fit": "tall"
+    }
+   ],
+   "note": "Ảnh tràn khung · Chữ: Marco Ferreri",
+   "end": 148.9,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": true,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 28,
+   "start": 148.9,
+   "layout": "shots",
+   "text": "«Certamente maestro.» — Jerry Calà",
+   "flash": false,
+   "shots": [
+    {
+     "image": "28.jpg",
+     "row": "28",
+     "people": [
+      "Jerry Calà"
+     ],
+     "others": [],
+     "note": "Ảnh, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Chắc chắn rồi, thưa thầy.» — Jerry Calà",
+     "mode": "KHUNG",
+     "bounds": [
+      1453,
+      970
+     ],
+     "fx": 0.654375,
+     "fy": 0.3269662921348315,
+     "faces": [
+      [
+       0.56125,
+       0.2153558052434457,
+       0.18625,
+       0.27902621722846443
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Chắc chắn rồi, thưa thầy.» — Jerry Calà",
+   "end": 154.3,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 3.866
+  },
+  {
+   "row": 29,
+   "start": 154.3,
+   "layout": "poster",
+   "text": "1993 · Diario di un vizio",
+   "flash": false,
+   "shots": [
+    {
+     "image": "29.jpg",
+     "row": "29",
+     "people": [
+      "Jerry Calà"
+     ],
+     "others": [],
+     "note": "Poster đặt giữa khung, nền bê tông · Chữ: 1993 · Diario di un vizio · Đã tải poster bản nhỏ (192x264, file canh_029_cala-diario_poster.jpg), cần bản to hơn",
+     "mode": "KHUNG",
+     "bounds": [
+      1216,
+      672
+     ],
+     "fx": 0.4654605263157895,
+     "fy": 0.3630952380952381,
+     "faces": [
+      [
+       0.24342105263157895,
+       0.041666666666666664,
+       0.4440789473684211,
+       0.8035714285714286
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Poster đặt giữa khung, nền bê tông · Chữ: 1993 · Diario di un vizio · Đã tải poster bản nhỏ (192x264, file canh_029_cala-diario_poster.jpg), cần bản to hơn",
+   "end": 159.1,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 30,
+   "start": 159.1,
+   "layout": "shots",
+   "text": "",
+   "flash": false,
+   "shots": [
+    {
+     "image": "30.jpg",
+     "row": "30",
+     "people": [
+      "Jerry Calà"
+     ],
+     "others": [],
+     "note": "Ảnh 773×515: khung, hiển thị tối đa 1455×970, nền hai bên = chính ảnh làm mờ, tối · Chữ: Berlin · 1993",
+     "mode": "KHUNG",
+     "bounds": [
+      1456,
+      970
+     ],
+     "fx": 0.5,
+     "fy": 0.35,
+     "faces": [],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh 773×515: khung, hiển thị tối đa 1455×970, nền hai bên = chính ảnh làm mờ, tối · Chữ: Berlin · 1993 · Số liệu/năm giữ đúng cột chữ v12, có thể không đọc thành tiếng.",
+   "end": 165.4,
+   "push": false,
+   "revision": 2,
+   "location": true,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 31,
+   "start": 165.4,
+   "layout": "shots",
+   "text": "È raro che un comico sorprenda chi credeva di averlo già incasellato.",
+   "flash": false,
+   "shots": [
+    {
+     "image": "55.jpg",
+     "row": "31",
+     "people": [
+      "Jerry Calà"
+     ],
+     "others": [],
+     "note": "Ảnh màu 55 thay 31 đơn sắc.",
+     "mode": "KHUNG",
+     "bounds": [
+      1522,
+      970
+     ],
+     "crop": [
+      0.307,
+      0,
+      0.96,
+      1
+     ],
+     "fx": 0.5282026768642447,
+     "fy": 0.34216335540838855,
+     "faces": [
+      [
+       0.28680688336520077,
+       0.11920529801324503,
+       0.48279158699808794,
+       0.5573951434878587
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ghi chú người kể · Chữ: Hiếm khi một diễn viên hài làm bất ngờ những người tưởng đã xếp ông vào một khuôn.",
+   "end": 169.9,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 32,
+   "start": 169.9,
+   "layout": "shots",
+   "text": "Jerry Calà regista",
+   "flash": false,
+   "shots": [
+    {
+     "image": "32.jpg",
+     "row": "32",
+     "people": [
+      "Jerry Calà"
+     ],
+     "others": [],
+     "note": "Ảnh hậu trường · Chữ: Jerry Calà làm đạo diễn",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "fx": 0.496875,
+     "fy": 0.3013194444444444,
+     "faces": [
+      [
+       0.22760416666666666,
+       0.20625,
+       0.0796875,
+       0.10625
+      ],
+      [
+       0.6572916666666667,
+       0.26666666666666666,
+       0.10885416666666667,
+       0.1451388888888889
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh hậu trường · Chữ: Jerry Calà làm đạo diễn",
+   "end": 173.7,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": true,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 33,
+   "start": 173.7,
+   "layout": "shots",
+   "text": "marzo 2023",
+   "flash": false,
+   "shots": [
+    {
+     "image": "33.jpg",
+     "row": "33",
+     "people": [
+      "Jerry Calà"
+     ],
+     "others": [],
+     "note": "Ảnh lớn, tràn khung · Chữ: tháng 3/2023",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "fx": 0.1572265625,
+     "fy": 0.4670572916666667,
+     "faces": [
+      [
+       0.0166015625,
+       0.3170572916666667,
+       0.28125,
+       0.375
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh lớn, tràn khung · Chữ: tháng 3/2023 · Số liệu/năm giữ đúng cột chữ v12, có thể không đọc thành tiếng.",
+   "end": 179.6,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 34,
+   "start": 179.6,
+   "layout": "shots",
+   "text": "Cortina · dicembre 2023 · 40 anni",
+   "flash": false,
+   "shots": [
+    {
+     "image": "34.jpg",
+     "row": "34",
+     "people": [
+      "Jerry Calà"
+     ],
+     "others": [],
+     "note": "Ảnh Calà ở Cortina 12/2023 (khác ảnh cảnh 15) · Chữ: Cortina · tháng 12/2023 · 40 năm",
+     "mode": "KHUNG",
+     "bounds": [
+      1600,
+      900
+     ],
+     "fx": 0.481875,
+     "fy": 0.3448333333333334,
+     "faces": [
+      [
+       0.19375,
+       0.10666666666666667,
+       0.075,
+       0.13333333333333333
+      ],
+      [
+       0.30625,
+       0.18222222222222223,
+       0.08125,
+       0.14444444444444443
+      ],
+      [
+       0.60125,
+       0.2733333333333333,
+       0.06125,
+       0.10888888888888888
+      ],
+      [
+       0.87,
+       0.27555555555555555,
+       0.08125,
+       0.14444444444444443
+      ],
+      [
+       0.7225,
+       0.29777777777777775,
+       0.07,
+       0.12444444444444444
+      ],
+      [
+       0.405,
+       0.3111111111111111,
+       0.0725,
+       0.1288888888888889
+      ],
+      [
+       0.26625,
+       0.2866666666666667,
+       0.08875,
+       0.15777777777777777
+      ],
+      [
+       0.0125,
+       0.4022222222222222,
+       0.11125,
+       0.19777777777777777
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh Calà ở Cortina 12/2023 (khác ảnh cảnh 15) · Chữ: Cortina · tháng 12/2023 · 40 năm · Số liệu/năm giữ đúng cột chữ v12, có thể không đọc thành tiếng.",
+   "end": 186.1,
+   "push": true,
+   "revision": 2,
+   "location": true,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 35,
+   "start": 186.1,
+   "layout": "shots",
+   "text": "OGGI · 2026",
+   "flash": false,
+   "shots": [
+    {
+     "image": "35.jpg",
+     "row": "35",
+     "people": [
+      "Jerry Calà"
+     ],
+     "others": [],
+     "note": "Ảnh tràn khung hôm nay · Chữ: HÔM NAY · 2026",
+     "mode": "KHUNG",
+     "bounds": [
+      1600,
+      900
+     ],
+     "fx": 0.47125,
+     "fy": 0.28444444444444444,
+     "faces": [
+      [
+       0.35875,
+       0.12444444444444444,
+       0.225,
+       0.4
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh tràn khung hôm nay · Chữ: HÔM NAY · 2026 · Số liệu/năm giữ đúng cột chữ v12, có thể không đọc thành tiếng.",
+   "end": 192.3,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 36,
+   "start": 192.3,
+   "layout": "shots",
+   "text": "",
+   "flash": true,
+   "shots": [
+    {
+     "image": "36.jpg",
+     "row": "36",
+     "people": [
+      "Jerry Calà",
+      "Guido Nicheli"
+     ],
+     "others": [],
+     "note": "Ảnh phim tràn khung",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "fx": 0.3228125,
+     "fy": 0.30511111111111106,
+     "faces": [
+      [
+       0.241875,
+       0.19,
+       0.161875,
+       0.2877777777777778
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim tràn khung",
+   "end": 199.7,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 37,
+   "start": 199.7,
+   "layout": "shots",
+   "text": "Nella vita, invece…",
+   "flash": false,
+   "shots": [
+    {
+     "image": "37.jpg",
+     "row": "37",
+     "people": [
+      "Jerry Calà",
+      "Guido Nicheli"
+     ],
+     "others": [],
+     "note": "Ảnh chụp chung · Chữ: Còn ngoài đời thì…",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "fx": 0.349853515625,
+     "fy": 0.22857142857142856,
+     "faces": [
+      [
+       0.28515625,
+       0.1509157509157509,
+       0.12939453125,
+       0.19413919413919414
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh chụp chung · Chữ: Còn ngoài đời thì…",
+   "end": 203.2,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 38,
+   "start": 203.2,
+   "layout": "shots",
+   "text": "Vita Smeralda",
+   "flash": false,
+   "shots": [
+    {
+     "image": "38.jpg",
+     "row": "38",
+     "people": [
+      "Jerry Calà"
+     ],
+     "others": [],
+     "note": "Ảnh phim · Chữ: Vita Smeralda",
+     "mode": "KHUNG",
+     "bounds": [
+      651,
+      970
+     ],
+     "fx": 0.527001862197393,
+     "fy": 0.22706249999999997,
+     "faces": [
+      [
+       0.3202979515828678,
+       0.0875,
+       0.18808193668528864,
+       0.12625
+      ],
+      [
+       0.5325884543761639,
+       0.115,
+       0.2011173184357542,
+       0.135
+      ],
+      [
+       0.4338919925512104,
+       0.25125,
+       0.20670391061452514,
+       0.13875
+      ]
+     ],
+     "fit": "tall"
+    }
+   ],
+   "note": "Ảnh phim · Chữ: Vita Smeralda",
+   "end": 208.9,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 39,
+   "start": 208.9,
+   "layout": "name_card",
+   "text": "NEL RUOLO DI · DONATONE · Guido Nicheli",
+   "flash": false,
+   "shots": [],
+   "note": "Thẻ diễn viên · Chữ: TRONG VAI · DONATONE · Guido Nicheli",
+   "image": "39.jpg",
+   "people": [
+    "Guido Nicheli"
+   ],
+   "others": [],
+   "mode": "TRAN",
+   "bounds": [
+    1920,
+    1080
+   ],
+   "crop": [
+    0.0953125,
+    0.020833333333333332,
+    0.5375,
+    0.8722222222222222
+   ],
+   "name": "Guido Nicheli",
+   "solo": true,
+   "role": "Donatone",
+   "end": 215.3,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0,
+   "fx": 0.6528268551236749,
+   "fy": 0.15791190864600327,
+   "faces": [
+    [
+     0.49646643109540634,
+     0.04241435562805873,
+     0.3127208480565371,
+     0.28874388254486133
+    ]
+   ],
+   "fit": "cover"
+  },
+  {
+   "row": 40,
+   "start": 215.3,
+   "layout": "shots",
+   "text": "«Alboreto is nothing!» — Donatone",
+   "flash": false,
+   "shots": [
+    {
+     "image": "40.jpg",
+     "row": "40",
+     "people": [
+      "Guido Nicheli"
+     ],
+     "others": [],
+     "note": "Ảnh phim, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Alboreto chẳng là gì!» — Donatone",
+     "mode": "KHUNG",
+     "bounds": [
+      544,
+      970
+     ],
+     "fx": 0.6950149253731344,
+     "fy": 0.2386666666666667,
+     "faces": [
+      [
+       0.5643283582089552,
+       0.18000000000000002,
+       0.26137313432835824,
+       0.14666666666666667
+      ]
+     ],
+     "fit": "tall"
+    }
+   ],
+   "note": "Ảnh phim, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Alboreto chẳng là gì!» — Donatone",
+   "end": 220.0,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 2.966
+  },
+  {
+   "row": 41,
+   "start": 220.0,
+   "layout": "shots",
+   "text": "L'orologio: i Vanzina · «Alboreto»: Nicheli",
+   "flash": false,
+   "shots": [
+    {
+     "image": "41.jpg",
+     "row": "41",
+     "people": [
+      "Guido Nicheli"
+     ],
+     "others": [],
+     "note": "Ảnh phim tràn khung · Chữ: Đồng hồ: anh em Vanzina · «Alboreto»: Nicheli",
+     "mode": "KHUNG",
+     "bounds": [
+      1284,
+      884
+     ],
+     "crop": [
+      0.4828125,
+      0.11666666666666667,
+      0.984375,
+      0.7305555555555555
+     ],
+     "fx": 0.5584112149532711,
+     "fy": 0.24536199095022626,
+     "faces": [
+      [
+       0.5950155763239875,
+       0.13574660633484162,
+       0.1853582554517134,
+       0.2692307692307692
+      ],
+      [
+       0.3364485981308411,
+       0.3009049773755656,
+       0.08878504672897196,
+       0.12895927601809956
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim tràn khung · Chữ: Đồng hồ: anh em Vanzina · «Alboreto»: Nicheli",
+   "end": 226.5,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 42,
+   "start": 226.5,
+   "layout": "shots",
+   "text": "«Sole, whisky e sei in pole position.» — Donatone",
+   "flash": false,
+   "shots": [
+    {
+     "image": "42.jpg",
+     "row": "42",
+     "people": [
+      "Guido Nicheli"
+     ],
+     "others": [],
+     "note": "Ảnh phim, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Nắng, whisky, và anh đang ở pole position.» — Donatone",
+     "mode": "KHUNG",
+     "bounds": [
+      1306,
+      714
+     ],
+     "fx": 0.77947932618683,
+     "fy": 0.25546218487394956,
+     "faces": [
+      [
+       0.6967840735068913,
+       0.13445378151260504,
+       0.16539050535987748,
+       0.3025210084033613
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Nắng, whisky, và anh đang ở pole position.» — Donatone",
+   "end": 234.1,
+   "push": true,
+   "revision": 2,
+   "whole_push": true,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 4.633
+  },
+  {
+   "row": 43,
+   "start": 234.1,
+   "layout": "shots",
+   "text": "",
+   "flash": false,
+   "shots": [
+    {
+     "image": "43.jpg",
+     "row": "43",
+     "people": [
+      "Guido Nicheli"
+     ],
+     "others": [],
+     "note": "Ảnh 447×447: khung, hiển thị tối đa 894×894 (không phóng quá 2 lần), nền = chính ảnh làm mờ, tối",
+     "mode": "KHUNG",
+     "bounds": [
+      894,
+      894
+     ],
+     "fx": 0.10083333333333333,
+     "fy": 0.272625,
+     "faces": [
+      [
+       0.041666666666666664,
+       0.14666666666666667,
+       0.11666666666666667,
+       0.11666666666666667
+      ],
+      [
+       0.041666666666666664,
+       0.30333333333333334,
+       0.11833333333333332,
+       0.11833333333333332
+      ]
+     ],
+     "fit": "tall"
+    }
+   ],
+   "note": "Ảnh 447×447: khung, hiển thị tối đa 894×894 (không phóng quá 2 lần), nền = chính ảnh làm mờ, tối",
+   "end": 238.9,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 44,
+   "start": 238.9,
+   "layout": "map",
+   "text": "Bergamo · 1934",
+   "flash": false,
+   "shots": [],
+   "note": "Đồ hoạ tự dựng, không cần ảnh · Chữ: Bergamo · 1934",
+   "graphic": "Đồ hoạ: bản đồ Ý trên nền bê tông: chấm vàng ở Bergamo, chữ « Bergamo · 1934 »",
+   "end": 243.0,
+   "push": false,
+   "revision": 2,
+   "map": "bergamo",
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 45,
+   "start": 243.0,
+   "layout": "shots",
+   "text": "Prima del cinema · odontotecnico",
+   "flash": false,
+   "shots": [
+    {
+     "image": "45.jpg",
+     "row": "45",
+     "people": [
+      "Guido Nicheli"
+     ],
+     "others": [],
+     "note": "Ảnh tràn khung · Chữ: Trước khi đóng phim · thợ làm răng giả",
+     "mode": "KHUNG",
+     "bounds": [
+      894,
+      894
+     ],
+     "fx": 0.515,
+     "fy": 0.13033333333333333,
+     "faces": [
+      [
+       0.4666666666666667,
+       0.09166666666666667,
+       0.09666666666666666,
+       0.09666666666666666
+      ]
+     ],
+     "fit": "tall"
+    }
+   ],
+   "note": "Ảnh tràn khung · Chữ: Trước khi đóng phim · thợ làm răng giả",
+   "end": 247.9,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 46,
+   "start": 247.9,
+   "layout": "bell",
+   "text": "DOGUI → GUIDO",
+   "flash": false,
+   "shots": [],
+   "note": "Đồ hoạ tự dựng, không cần ảnh · Chữ: DOGUI → GUIDO",
+   "graphic": "Đồ hoạ: chuông cửa chữ DOGUI đảo thành GUIDO (giữ, vì là chuyện vui đặc trưng).",
+   "end": 254.9,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 47,
+   "start": 254.9,
+   "layout": "note",
+   "text": "Modi da gran signore e un'ironia tutta sua.",
+   "flash": false,
+   "shots": [],
+   "note": "Đồ hoạ tự dựng, không cần ảnh · Chữ: Phong thái quý ông và kiểu châm biếm rất riêng.",
+   "graphic": "Đồ hoạ: câu người kể: chữ nghiêng Merriweather giữa nền bê tông, không ảnh",
+   "end": 263.1,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 48,
+   "start": 263.1,
+   "layout": "shots",
+   "text": "Steno",
+   "flash": false,
+   "shots": [
+    {
+     "image": "48.jpg",
+     "row": "48",
+     "people": [],
+     "others": [
+      "Steno (Stefano Vanzina, đạo diễn) – chân dung"
+     ],
+     "note": "Ảnh tràn khung · Chữ: Steno",
+     "mode": "KHUNG",
+     "bounds": [
+      732,
+      970
+     ],
+     "crop": [
+      0,
+      0,
+      0.9710526315789474,
+      1
+     ],
+     "fx": 0.559620596205962,
+     "fy": 0.2446062210456651,
+     "faces": [
+      [
+       0.3748870822041554,
+       0.13633355393778954,
+       0.36946702800361336,
+       0.27068166776968894
+      ]
+     ],
+     "fit": "tall"
+    }
+   ],
+   "note": "Ảnh tràn khung · Chữ: Steno",
+   "end": 269.7,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": true,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 49,
+   "start": 269.7,
+   "layout": "map",
+   "text": "Rio de Janeiro",
+   "flash": false,
+   "shots": [],
+   "note": "Đồ hoạ tự dựng, không cần ảnh · Chữ: Rio de Janeiro",
+   "graphic": "Đồ hoạ: bản đồ thế giới: chấm vàng ở Rio de Janeiro",
+   "end": 272.9,
+   "push": false,
+   "revision": 2,
+   "map": "rio",
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 50,
+   "start": 272.9,
+   "layout": "map",
+   "text": "Porto Ercole",
+   "flash": false,
+   "shots": [],
+   "note": "Đồ hoạ tự dựng, không cần ảnh · Chữ: Porto Ercole",
+   "graphic": "Đồ hoạ: bản đồ: đường nối Rio de Janeiro → Porto Ercole (bờ biển Toscana)",
+   "end": 276.5,
+   "push": false,
+   "revision": 2,
+   "map": "route",
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 51,
+   "start": 276.5,
+   "layout": "shots",
+   "text": "Teo Teocoli · Renato Pozzetto",
+   "flash": false,
+   "shots": [
+    {
+     "image": "51.jpg",
+     "row": "51",
+     "people": [],
+     "others": [
+      "Renato Pozzetto và Teo Teocoli – ảnh chụp chung"
+     ],
+     "note": "Ảnh chụp chung · Chữ: Teo Teocoli · Renato Pozzetto",
+     "mode": "KHUNG",
+     "bounds": [
+      714,
+      970
+     ],
+     "fx": 0.37719298245614036,
+     "fy": 0.22168427230046947,
+     "faces": [
+      [
+       0.266347687400319,
+       0.09859154929577464,
+       0.12759170653907495,
+       0.09389671361502347
+      ],
+      [
+       0.3843700159489633,
+       0.289906103286385,
+       0.10366826156299841,
+       0.07629107981220658
+      ]
+     ],
+     "fit": "tall"
+    }
+   ],
+   "note": "Ảnh chụp chung · Chữ: Teo Teocoli · Renato Pozzetto",
+   "end": 280.6,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": true,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 52,
+   "start": 280.6,
+   "layout": "shots",
+   "text": "«Domani ti faccio lavorare.» — Steno",
+   "flash": false,
+   "shots": [
+    {
+     "image": "52.jpg",
+     "row": "52",
+     "people": [
+      "Guido Nicheli"
+     ],
+     "others": [],
+     "note": "Ảnh phim, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Mai tôi cho anh đi làm.» — Steno",
+     "mode": "KHUNG",
+     "bounds": [
+      1566,
+      782
+     ],
+     "fx": 0.5134099616858238,
+     "fy": 0.2740409207161125,
+     "faces": [
+      [
+       0.33077905491698595,
+       0.15089514066496162,
+       0.1136653895274585,
+       0.22762148337595908
+      ],
+      [
+       0.5900383141762452,
+       0.23273657289002558,
+       0.10600255427841634,
+       0.21227621483375958
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Mai tôi cho anh đi làm.» — Steno",
+   "end": 287.9,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 2.2
+  },
+  {
+   "row": 53,
+   "start": 287.9,
+   "layout": "poster",
+   "text": "I ragazzi della 3ª C · Zampetti",
+   "flash": false,
+   "shots": [
+    {
+     "image": "53.jpg",
+     "row": "53",
+     "people": [],
+     "others": [
+      "Poster phim truyền hình « I ragazzi della 3ª C » (1987)"
+     ],
+     "note": "Poster đặt giữa khung, nền bê tông · Chữ: I ragazzi della 3ª C · Zampetti",
+     "mode": "KHUNG",
+     "bounds": [
+      1014,
+      788
+     ],
+     "fx": 0.37,
+     "fy": 0.38475380710659896,
+     "faces": [
+      [
+       0.1983333333333333,
+       0.20803299492385788,
+       0.3433333333333333,
+       0.4418020304568528
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Poster đặt giữa khung, nền bê tông · Chữ: I ragazzi della 3ª C · Zampetti",
+   "end": 293.7,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 54,
+   "start": 293.7,
+   "layout": "memoriam",
+   "text": "Guido Nicheli · 1934 – 2007",
+   "flash": false,
+   "shots": [],
+   "note": "Tưởng niệm · Chữ: Guido Nicheli · 1934 – 2007 · Số liệu/năm giữ đúng cột chữ v12, có thể không đọc thành tiếng.",
+   "image": "54.webp",
+   "people": [
+    "Guido Nicheli"
+   ],
+   "others": [],
+   "mode": "KHUNG",
+   "bounds": [
+    600,
+    900
+   ],
+   "name": "Guido Nicheli",
+   "solo": true,
+   "role": "Donatone",
+   "end": 300.0,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0,
+   "fx": 0.4075,
+   "fy": 0.32099999999999995,
+   "faces": [
+    [
+     0.1525,
+     0.185,
+     0.51,
+     0.34
+    ]
+   ],
+   "fit": "cover"
+  },
+  {
+   "row": 55,
+   "start": 300.0,
+   "layout": "shots",
+   "text": "«Lascia un vuoto enorme dentro di me.» — Jerry Calà",
+   "flash": false,
+   "shots": [
+    {
+     "image": "55.jpg",
+     "row": "55",
+     "people": [
+      "Jerry Calà"
+     ],
+     "others": [],
+     "note": "Ảnh lớn, đủ mặt · Câu nói trên ô nền đặc phía dưới · Chữ: «Ông để lại một khoảng trống mênh mông trong tôi.» — Jerry Calà",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "fx": 0.6506550218340611,
+     "fy": 0.3415011037527594,
+     "faces": [
+      [
+       0.4959451029320025,
+       0.12251655629139073,
+       0.3094198378041173,
+       0.5474613686534217
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh lớn, đủ mặt · Câu nói trên ô nền đặc phía dưới · Chữ: «Ông để lại một khoảng trống mênh mông trong tôi.» — Jerry Calà",
+   "end": 309.4,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 5.766
+  },
+  {
+   "row": 56,
+   "start": 309.4,
+   "layout": "shots",
+   "text": "",
+   "flash": true,
+   "shots": [
+    {
+     "image": "56.jpg",
+     "row": "56",
+     "people": [
+      "Guido Nicheli",
+      "Stefania Sandrelli"
+     ],
+     "others": [],
+     "note": "Ảnh phim tràn khung",
+     "mode": "KHUNG",
+     "bounds": [
+      1700,
+      970
+     ],
+     "fx": 0.521875,
+     "fy": 0.2305902777777778,
+     "faces": [
+      [
+       0.31953125,
+       0.06388888888888888,
+       0.12421875,
+       0.22083333333333333
+      ],
+      [
+       0.61640625,
+       0.25416666666666665,
+       0.1078125,
+       0.19166666666666668
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim tràn khung",
+   "end": 317.6,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 57,
+   "start": 317.6,
+   "layout": "name_card",
+   "text": "NEL RUOLO DI · IVANA · Stefania Sandrelli",
+   "flash": false,
+   "shots": [],
+   "note": "Thẻ diễn viên · Chữ: TRONG VAI · IVANA · Stefania Sandrelli",
+   "image": "57.png",
+   "people": [
+    "Stefania Sandrelli"
+   ],
+   "others": [],
+   "mode": "TRAN",
+   "bounds": [
+    1920,
+    1080
+   ],
+   "crop": [
+    0.3671875,
+    0.021296296296296296,
+    0.90625,
+    0.9777777777777777
+   ],
+   "contain": true,
+   "name": "Stefania Sandrelli",
+   "solo": true,
+   "role": "Ivana",
+   "end": 324.9,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0,
+   "fx": 0.37922705314009664,
+   "fy": 0.46234269119070664,
+   "faces": [
+    [
+     0.1285024154589372,
+     0.26137463697967084,
+     0.5014492753623189,
+     0.5024201355275896
+    ]
+   ],
+   "fit": "cover"
+  },
+  {
+   "row": 58,
+   "start": 324.9,
+   "layout": "shots",
+   "text": "Un dialogo fatto di titoli di canzoni",
+   "flash": false,
+   "shots": [
+    {
+     "image": "58.jpg",
+     "row": "58",
+     "people": [
+      "Jerry Calà",
+      "Stefania Sandrelli"
+     ],
+     "others": [],
+     "note": "Ảnh phim tràn khung · Chữ: Cuộc trò chuyện bằng tên bài hát",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "fx": 0.5,
+     "fy": 0.35,
+     "faces": [],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim tràn khung · Chữ: Cuộc trò chuyện bằng tên bài hát",
+   "end": 329.6,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 59,
+   "start": 329.6,
+   "layout": "shots",
+   "text": "«Ancora.» — Billo",
+   "flash": false,
+   "shots": [
+    {
+     "image": "59.jpg",
+     "row": "59",
+     "people": [
+      "Jerry Calà"
+     ],
+     "others": [],
+     "note": "Ảnh phim, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Nữa.» — Billo",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "fx": 0.49733333333333335,
+     "fy": 0.4346,
+     "faces": [
+      [
+       0.306,
+       0.205,
+       0.38266666666666665,
+       0.574
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Nữa.» — Billo",
+   "end": 334.6,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 60,
+   "start": 334.6,
+   "layout": "shots",
+   "text": "",
+   "flash": false,
+   "shots": [
+    {
+     "image": "60.jpg",
+     "row": "60",
+     "people": [
+      "Jerry Calà",
+      "Stefania Sandrelli"
+     ],
+     "others": [],
+     "note": "Ảnh phim tràn khung",
+     "mode": "KHUNG",
+     "bounds": [
+      544,
+      370
+     ],
+     "fx": 0.57,
+     "fy": 0.1630162162162162,
+     "faces": [
+      [
+       0.7066666666666666,
+       0.039207207207207204,
+       0.135,
+       0.19848648648648648
+      ],
+      [
+       0.29833333333333334,
+       0.08576576576576576,
+       0.15999999999999998,
+       0.23524324324324322
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim tràn khung",
+   "end": 338.9,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 61,
+   "start": 338.9,
+   "layout": "shots",
+   "text": "«Non li so dare finti.» — Stefania Sandrelli",
+   "flash": false,
+   "shots": [
+    {
+     "image": "61.jpg",
+     "row": "61",
+     "people": [
+      "Stefania Sandrelli"
+     ],
+     "others": [],
+     "note": "Ảnh, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Tôi không biết hôn giả.» — Stefania Sandrelli",
+     "mode": "KHUNG",
+     "bounds": [
+      1332,
+      920
+     ],
+     "fx": 0.6929429429429429,
+     "fy": 0.3669565217391304,
+     "faces": [
+      [
+       0.4339339339339339,
+       0.24347826086956523,
+       0.2132132132132132,
+       0.30869565217391304
+      ],
+      [
+       0.8528528528528528,
+       0.3652173913043478,
+       0.0990990990990991,
+       0.14347826086956522
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Tôi không biết hôn giả.» — Stefania Sandrelli",
+   "end": 342.0,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 62,
+   "start": 342.0,
+   "layout": "shots",
+   "text": "«Figurati io.» — Jerry Calà",
+   "flash": false,
+   "shots": [
+    {
+     "image": "62.jpg",
+     "row": "62",
+     "people": [
+      "Jerry Calà"
+     ],
+     "others": [],
+     "note": "Ảnh Calà khoảng 1983, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Tôi cũng thế.» — Jerry Calà",
+     "mode": "KHUNG",
+     "bounds": [
+      1700,
+      966
+     ],
+     "fx": 0.5,
+     "fy": 0.35,
+     "faces": [],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh Calà khoảng 1983, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Tôi cũng thế.» — Jerry Calà",
+   "end": 347.9,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 63,
+   "start": 347.9,
+   "layout": "shots",
+   "text": "Viareggio",
+   "flash": false,
+   "shots": [
+    {
+     "image": "63.jpg",
+     "row": "63",
+     "people": [
+      "Stefania Sandrelli"
+     ],
+     "others": [],
+     "note": "Ảnh Sandrelli thiếu nữ · Chữ: Viareggio",
+     "mode": "KHUNG",
+     "bounds": [
+      1700,
+      969
+     ],
+     "fx": 0.5402629416598193,
+     "fy": 0.48155619596541793,
+     "faces": [
+      [
+       0.4075595727198028,
+       0.2953890489913545,
+       0.2654067378800329,
+       0.4654178674351585
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh Sandrelli thiếu nữ · Chữ: Viareggio",
+   "end": 354.1,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 64,
+   "start": 354.1,
+   "layout": "shots",
+   "text": "Pietro Germi",
+   "flash": false,
+   "shots": [
+    {
+     "image": "64.jpg",
+     "row": "64",
+     "people": [],
+     "others": [
+      "Pietro Germi (đạo diễn) – chân dung"
+     ],
+     "note": "Ảnh tràn khung · Chữ: Pietro Germi",
+     "mode": "KHUNG",
+     "bounds": [
+      727,
+      970
+     ],
+     "fx": 0.43,
+     "fy": 0.5263868065967017,
+     "faces": [
+      [
+       0.15,
+       0.19490254872563717,
+       0.56,
+       0.4197901049475262
+      ],
+      [
+       0.302,
+       0.7151424287856072,
+       0.336,
+       0.2518740629685157
+      ]
+     ],
+     "fit": "tall"
+    }
+   ],
+   "note": "Ảnh tràn khung · Chữ: Pietro Germi",
+   "end": 361.0,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 65,
+   "start": 361.0,
+   "layout": "shots",
+   "text": "Divorzio all'italiana · 1961",
+   "flash": false,
+   "shots": [
+    {
+     "image": "65.jpg",
+     "row": "65",
+     "people": [
+      "Stefania Sandrelli"
+     ],
+     "others": [],
+     "note": "Ảnh phim · Chữ: Divorzio all'italiana · 1961",
+     "mode": "KHUNG",
+     "bounds": [
+      1455,
+      970
+     ],
+     "crop": [
+      0,
+      0.02261904761904762,
+      1,
+      1
+     ],
+     "fx": 0.746031746031746,
+     "fy": 0.47771010962241167,
+     "faces": [
+      [
+       0.723015873015873,
+       0.44945188794153473,
+       0.046031746031746035,
+       0.07064555420219244
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim · Chữ: Divorzio all'italiana · 1961",
+   "end": 365.6,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 66,
+   "start": 365.6,
+   "layout": "shots",
+   "text": "Bernardo Bertolucci · Ettore Scola",
+   "flash": false,
+   "shots": [
+    {
+     "image": "66.jpg",
+     "row": "66",
+     "people": [
+      "Stefania Sandrelli"
+     ],
+     "others": [],
+     "note": "Ảnh tràn khung · Chữ: Bernardo Bertolucci · Ettore Scola",
+     "mode": "KHUNG",
+     "bounds": [
+      994,
+      970
+     ],
+     "fx": 0.5,
+     "fy": 0.35,
+     "faces": [],
+     "fit": "tall"
+    }
+   ],
+   "note": "Ảnh tràn khung · Chữ: Bernardo Bertolucci · Ettore Scola",
+   "end": 370.4,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 67,
+   "start": 370.4,
+   "layout": "shots",
+   "text": "Dal grande cinema d'autore a una commedia di Natale: un privilegio di poche.",
+   "flash": false,
+   "shots": [
+    {
+     "image": "67.jpg",
+     "row": "67",
+     "people": [
+      "Stefania Sandrelli"
+     ],
+     "others": [],
+     "note": "Ghi chú người kể · Chữ: Từ điện ảnh tác giả lớn đến phim hài Giáng sinh: đặc ân của rất ít người.",
+     "mode": "KHUNG",
+     "bounds": [
+      1214,
+      658
+     ],
+     "fx": 0.5823723228995058,
+     "fy": 0.15927051671732526,
+     "faces": [
+      [
+       0.5403624382207578,
+       0.0972644376899696,
+       0.08401976935749589,
+       0.15501519756838905
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ghi chú người kể · Chữ: Từ điện ảnh tác giả lớn đến phim hài Giáng sinh: đặc ân của rất ít người.",
+   "end": 378.6,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 68,
+   "start": 378.6,
+   "layout": "shots",
+   "text": "Il maresciallo Rocca · con Gigi Proietti",
+   "flash": false,
+   "shots": [
+    {
+     "image": "68.jpg",
+     "row": "68",
+     "people": [
+      "Stefania Sandrelli"
+     ],
+     "others": [],
+     "note": "Poster đặt giữa khung, nền bê tông · Chữ: Il maresciallo Rocca · cùng Gigi Proietti",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "fx": 0.4572222222222222,
+     "fy": 0.31309171597633134,
+     "faces": [
+      [
+       0.5105555555555555,
+       0.03944773175542406,
+       0.20055555555555554,
+       0.35601577909270216
+      ],
+      [
+       0.20333333333333334,
+       0.34615384615384615,
+       0.17888888888888888,
+       0.3175542406311637
+      ]
+     ],
+     "fit": "contain"
+    }
+   ],
+   "note": "Poster đặt giữa khung, nền bê tông · Chữ: Il maresciallo Rocca · cùng Gigi Proietti",
+   "end": 384.1,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 69,
+   "start": 384.1,
+   "layout": "shots",
+   "text": "Venezia · 2005 · Leone d'oro alla carriera",
+   "flash": false,
+   "shots": [
+    {
+     "image": "69.jpg",
+     "row": "69",
+     "people": [
+      "Stefania Sandrelli"
+     ],
+     "others": [],
+     "note": "Ảnh tràn khung · Chữ: Venezia · 2005 · Sư tử vàng sự nghiệp",
+     "mode": "KHUNG",
+     "bounds": [
+      1700,
+      931
+     ],
+     "fx": 0.546484375,
+     "fy": 0.2659058487874465,
+     "faces": [
+      [
+       0.4171875,
+       0.07703281027104136,
+       0.25859375,
+       0.47218259629101283
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh tràn khung · Chữ: Venezia · 2005 · Sư tử vàng sự nghiệp",
+   "end": 388.3,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 70,
+   "start": 388.3,
+   "layout": "shots",
+   "text": "2010 · regista · Christine Cristina",
+   "flash": false,
+   "shots": [
+    {
+     "image": "70.jpg",
+     "row": "70",
+     "people": [
+      "Stefania Sandrelli"
+     ],
+     "others": [],
+     "note": "Ảnh tràn khung (đúng năm) · Chữ: 2010 · đạo diễn · Christine Cristina",
+     "mode": "KHUNG",
+     "bounds": [
+      1300,
+      942
+     ],
+     "fx": 0.5892307692307692,
+     "fy": 0.3609341825902335,
+     "faces": [
+      [
+       0.43538461538461537,
+       0.1910828025477707,
+       0.3076923076923077,
+       0.42462845010615713
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh tràn khung (đúng năm) · Chữ: 2010 · đạo diễn · Christine Cristina",
+   "end": 394.8,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 71,
+   "start": 394.8,
+   "layout": "shots",
+   "text": "2016 · Il bagno",
+   "flash": false,
+   "shots": [
+    {
+     "image": "71.jpg",
+     "row": "71",
+     "people": [
+      "Stefania Sandrelli"
+     ],
+     "others": [],
+     "note": "Ảnh sân khấu · Chữ: 2016 · Il bagno",
+     "mode": "KHUNG",
+     "bounds": [
+      1700,
+      970
+     ],
+     "crop": [
+      0.47734375,
+      0.0,
+      0.9984375,
+      1.0
+     ],
+     "fx": 0.7698650674662668,
+     "fy": 0.24277777777777776,
+     "faces": [
+      [
+       0.6296851574212894,
+       0.1388888888888889,
+       0.280359820089955,
+       0.25972222222222224
+      ]
+     ],
+     "fit": "tall"
+    }
+   ],
+   "note": "Ảnh sân khấu · Chữ: 2016 · Il bagno",
+   "end": 399.1,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 72,
+   "start": 399.1,
+   "layout": "shots",
+   "text": "Stefania e Amanda Sandrelli",
+   "flash": false,
+   "shots": [
+    {
+     "image": "72.jpg",
+     "row": "72",
+     "people": [
+      "Stefania Sandrelli"
+     ],
+     "others": [],
+     "note": "Ảnh chụp chung (ghi ai trái/phải) · Chữ: Stefania và Amanda Sandrelli",
+     "mode": "KHUNG",
+     "bounds": [
+      1339,
+      970
+     ],
+     "fx": 0.5709183673469388,
+     "fy": 0.2975352112676056,
+     "faces": [
+      [
+       0.6010204081632653,
+       0.1323943661971831,
+       0.17959183673469387,
+       0.24788732394366197
+      ],
+      [
+       0.36122448979591837,
+       0.2676056338028169,
+       0.17755102040816326,
+       0.24507042253521127
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh chụp chung (ghi ai trái/phải) · Chữ: Stefania và Amanda Sandrelli",
+   "end": 405.3,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 73,
+   "start": 405.3,
+   "layout": "shots",
+   "text": "«Lei è il mio faro.» — Stefania Sandrelli",
+   "flash": false,
+   "shots": [
+    {
+     "image": "73.jpg",
+     "row": "73",
+     "people": [],
+     "others": [
+      "Amanda Sandrelli – ảnh người lớn"
+     ],
+     "note": "Ảnh Amanda, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Nó là ngọn hải đăng của tôi.» — Stefania Sandrelli",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "fx": 0.48274647887323946,
+     "fy": 0.8321596244131455,
+     "faces": [
+      [
+       0.5123239436619719,
+       0.6981220657276995,
+       0.04119718309859155,
+       0.054929577464788736
+      ],
+      [
+       0.4556338028169014,
+       0.760093896713615,
+       0.03485915492957747,
+       0.04647887323943662
+      ],
+      [
+       0.4119718309859155,
+       0.9568075117370892,
+       0.018661971830985915,
+       0.02488262910798122
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh Amanda, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Nó là ngọn hải đăng của tôi.» — Stefania Sandrelli",
+   "end": 410.7,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 74,
+   "start": 410.7,
+   "layout": "shots",
+   "text": "",
+   "flash": false,
+   "shots": [
+    {
+     "image": "74.jpg",
+     "row": "74",
+     "people": [
+      "Stefania Sandrelli"
+     ],
+     "others": [],
+     "note": "Ảnh tràn khung",
+     "mode": "KHUNG",
+     "bounds": [
+      1600,
+      800
+     ],
+     "fx": 0.24125,
+     "fy": 0.147,
+     "faces": [
+      [
+       0.2025,
+       0.085,
+       0.0775,
+       0.155
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh tràn khung",
+   "end": 416.7,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 75,
+   "start": 416.7,
+   "layout": "shots",
+   "text": "OGGI · 2026",
+   "flash": false,
+   "shots": [
+    {
+     "image": "75.jpg",
+     "row": "75",
+     "people": [
+      "Stefania Sandrelli"
+     ],
+     "others": [],
+     "note": "Ảnh tràn khung hôm nay · Chữ: HÔM NAY · 2026",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "fx": 0.695625,
+     "fy": 0.2539831302717901,
+     "faces": [
+      [
+       0.655,
+       0.20524835988753515,
+       0.08125,
+       0.1218369259606373
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh tràn khung hôm nay · Chữ: HÔM NAY · 2026",
+   "end": 423.2,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 76,
+   "start": 423.2,
+   "layout": "shots",
+   "text": "«Non dimenticavo mai la possibilità di ridere.»",
+   "flash": false,
+   "shots": [
+    {
+     "image": "76.jpg",
+     "row": "76",
+     "people": [
+      "Stefania Sandrelli"
+     ],
+     "others": [],
+     "note": "Ảnh, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Tôi chưa bao giờ quên rằng mình vẫn có thể cười.»",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "fx": 0.60791015625,
+     "fy": 0.45986689814814813,
+     "faces": [
+      [
+       0.3274739583333333,
+       0.18981481481481483,
+       0.2555338541666667,
+       0.4542824074074074
+      ],
+      [
+       0.7298177083333334,
+       0.5648148148148148,
+       0.15852864583333334,
+       0.2818287037037037
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Tôi chưa bao giờ quên rằng mình vẫn có thể cười.»",
+   "end": 428.2,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 77,
+   "start": 428.2,
+   "layout": "shots",
+   "text": "",
+   "flash": true,
+   "shots": [
+    {
+     "image": "77.jpg",
+     "row": "77",
+     "people": [
+      "Stefania Sandrelli"
+     ],
+     "others": [],
+     "note": "Ảnh phim tràn khung",
+     "mode": "KHUNG",
+     "bounds": [
+      1478,
+      830
+     ],
+     "fx": 0.3308525033829499,
+     "fy": 0.3850602409638554,
+     "faces": [
+      [
+       0.20433017591339647,
+       0.20481927710843373,
+       0.2530446549391069,
+       0.4506024096385542
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim tràn khung",
+   "end": 436.8,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 78,
+   "start": 436.8,
+   "layout": "shots",
+   "text": "La palla di neve · fuori copione",
+   "flash": false,
+   "shots": [
+    {
+     "image": "78.webp",
+     "row": "78",
+     "people": [
+      "Mario Brega"
+     ],
+     "others": [],
+     "note": "Ảnh phim tràn khung · Chữ: Quả cầu tuyết · ngoài kịch bản",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "fx": 0.5384375,
+     "fy": 0.196144578313253,
+     "faces": [
+      [
+       0.48625,
+       0.11566265060240964,
+       0.104375,
+       0.20120481927710843
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim tràn khung · Chữ: Quả cầu tuyết · ngoài kịch bản",
+   "end": 445.2,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 79,
+   "start": 445.2,
+   "layout": "name_card",
+   "text": "NEL RUOLO DI · ARTURO MARCHETTI · Mario Brega",
+   "flash": false,
+   "shots": [],
+   "note": "Thẻ diễn viên · Chữ: TRONG VAI · ARTURO MARCHETTI · Mario Brega",
+   "image": "79.jpg",
+   "people": [
+    "Mario Brega"
+   ],
+   "others": [],
+   "mode": "KHUNG",
+   "bounds": [
+    544,
+    970
+   ],
+   "contain": true,
+   "name": "Mario Brega",
+   "solo": true,
+   "role": "Arturo Marchetti",
+   "end": 448.9,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0,
+   "fx": 0.4143358208955224,
+   "fy": 0.3976666666666666,
+   "faces": [
+    [
+     0.16335820895522388,
+     0.28500000000000003,
+     0.501955223880597,
+     0.2816666666666667
+    ]
+   ],
+   "fit": "cover"
+  },
+  {
+   "row": 80,
+   "start": 448.9,
+   "layout": "shots",
+   "text": "",
+   "flash": false,
+   "shots": [
+    {
+     "image": "80.webp",
+     "row": "80",
+     "people": [
+      "Mario Brega",
+      "Claudio Amendola"
+     ],
+     "others": [],
+     "note": "Ảnh phim tràn khung",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "fx": 0.5384375,
+     "fy": 0.196144578313253,
+     "faces": [
+      [
+       0.48625,
+       0.11566265060240964,
+       0.104375,
+       0.20120481927710843
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim tràn khung",
+   "end": 453.0,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 81,
+   "start": 453.0,
+   "layout": "shots",
+   "text": "«Che ne dici, te piace?» — Arturo Marchetti",
+   "flash": false,
+   "shots": [
+    {
+     "image": "81.jpg",
+     "row": "81",
+     "people": [
+      "Mario Brega"
+     ],
+     "others": [],
+     "note": "Ảnh phim, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Thấy sao, ưng không?» — Arturo Marchetti",
+     "mode": "KHUNG",
+     "bounds": [
+      640,
+      360
+     ],
+     "fx": 0.5,
+     "fy": 0.35,
+     "faces": [],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Thấy sao, ưng không?» — Arturo Marchetti",
+   "end": 459.2,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 82,
+   "start": 459.2,
+   "layout": "note",
+   "text": "Una Roma popolare che non si lascia intimidire dal lusso.",
+   "flash": false,
+   "shots": [],
+   "note": "Đồ hoạ tự dựng, không cần ảnh · Chữ: Một Roma bình dân không chịu khúm núm trước xa hoa.",
+   "graphic": "Đồ hoạ: câu người kể: chữ nghiêng Merriweather giữa nền bê tông, không ảnh",
+   "end": 464.3,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 83,
+   "start": 464.3,
+   "layout": "shots",
+   "text": "1923 · Roma · Florestano Brega",
+   "flash": false,
+   "shots": [
+    {
+     "image": "83.jpg",
+     "row": "83",
+     "people": [
+      "Mario Brega"
+     ],
+     "others": [],
+     "note": "Ảnh Brega trẻ · Chữ: 1923 · Roma · Florestano Brega",
+     "mode": "KHUNG",
+     "bounds": [
+      1222,
+      954
+     ],
+     "crop": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ],
+     "fx": 0.4967266775777414,
+     "fy": 0.42473794549266247,
+     "faces": [
+      [
+       0.29296235679214405,
+       0.21593291404612158,
+       0.4075286415711948,
+       0.5220125786163522
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh Brega trẻ · Chữ: 1923 · Roma · Florestano Brega",
+   "end": 468.4,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 84,
+   "start": 468.4,
+   "layout": "shots",
+   "text": "1958 · L'uomo di paglia · Pietro Germi",
+   "flash": false,
+   "shots": [
+    {
+     "image": "84.jpg",
+     "row": "84",
+     "people": [],
+     "others": [
+      "Poster « L'uomo di paglia » (Pietro Germi, 1958)"
+     ],
+     "note": "Poster đặt giữa khung, nền bê tông · Chữ: 1958 · L'uomo di paglia · Pietro Germi · Đã tải poster bản nhỏ (200x280, file canh_084_brega-paglia_poster.jpg), cần bản to hơn",
+     "mode": "KHUNG",
+     "bounds": [
+      400,
+      560
+     ],
+     "fx": 0.5,
+     "fy": 0.35,
+     "faces": [],
+     "fit": "tall"
+    }
+   ],
+   "note": "Poster đặt giữa khung, nền bê tông · Chữ: 1958 · L'uomo di paglia · Pietro Germi · Đã tải poster bản nhỏ (200x280, file canh_084_brega-paglia_poster.jpg), cần bản to hơn",
+   "end": 472.4,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 85,
+   "start": 472.4,
+   "layout": "shots",
+   "text": "",
+   "flash": false,
+   "shots": [
+    {
+     "image": "85.png",
+     "row": "85",
+     "people": [
+      "Mario Brega"
+     ],
+     "others": [],
+     "note": "Ảnh nhóm cắt lấy Brega · Cắt vào người đứng giữa đội mũ lưỡi trai (Mario Brega, suy từ thứ tự tên file)",
+     "mode": "KHUNG",
+     "bounds": [
+      1608,
+      816
+     ],
+     "fx": 0.6436567164179104,
+     "fy": 0.3534313725490196,
+     "faces": [
+      [
+       0.6106965174129353,
+       0.3014705882352941,
+       0.06592039800995025,
+       0.12990196078431374
+      ]
+     ],
+     "fit": "contain"
+    }
+   ],
+   "note": "Ảnh nhóm cắt lấy Brega · Cắt vào người đứng giữa đội mũ lưỡi trai (Mario Brega, suy từ thứ tự tên file)",
+   "end": 480.0,
+   "push": true,
+   "whole_push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 86,
+   "start": 480.0,
+   "layout": "shots",
+   "text": "Trilogia del dollaro · 1964–1966",
+   "flash": false,
+   "shots": [
+    {
+     "image": "86.jpg",
+     "row": "86",
+     "people": [
+      "Mario Brega"
+     ],
+     "others": [],
+     "note": "Poster đặt giữa khung, nền bê tông · Chữ: Bộ ba Đô la · 1964–1966 · Đã tải poster bản nhỏ (350x500, file canh_086_brega-leone_poster.jpg), cần bản to hơn",
+     "mode": "KHUNG",
+     "bounds": [
+      1540,
+      960
+     ],
+     "fx": 0.5,
+     "fy": 0.35,
+     "faces": [],
+     "fit": "cover"
+    }
+   ],
+   "note": "Poster đặt giữa khung, nền bê tông · Chữ: Bộ ba Đô la · 1964–1966 · Đã tải poster bản nhỏ (350x500, file canh_086_brega-leone_poster.jpg), cần bản to hơn",
+   "end": 485.8,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 87,
+   "start": 485.8,
+   "layout": "shots",
+   "text": "Sergio Leone",
+   "flash": false,
+   "shots": [
+    {
+     "image": "87.jpg",
+     "row": "87",
+     "people": [],
+     "others": [
+      "Sergio Leone (đạo diễn) – chân dung"
+     ],
+     "note": "Ảnh tràn khung · Chữ: Sergio Leone",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "fx": 0.5885,
+     "fy": 0.367175,
+     "faces": [
+      [
+       0.579,
+       0.066,
+       0.0435,
+       0.087
+      ],
+      [
+       0.755,
+       0.183,
+       0.0575,
+       0.115
+      ],
+      [
+       0.537,
+       0.214,
+       0.0395,
+       0.079
+      ],
+      [
+       0.3645,
+       0.639,
+       0.026,
+       0.052
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh tràn khung · Chữ: Sergio Leone",
+   "end": 489.8,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 88,
+   "start": 489.8,
+   "layout": "shots",
+   "text": "Carlo Verdone",
+   "flash": false,
+   "shots": [
+    {
+     "image": "88.jpg",
+     "row": "88",
+     "people": [],
+     "others": [
+      "Carlo Verdone – chân dung"
+     ],
+     "note": "Ảnh tràn khung · Chữ: Carlo Verdone",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "fx": 0.5382536382536383,
+     "fy": 0.3472673559822747,
+     "faces": [
+      [
+       0.4232848232848233,
+       0.18389955686853768,
+       0.22993762993762995,
+       0.40841949778434267
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh tràn khung · Chữ: Carlo Verdone",
+   "end": 495.6,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 89,
+   "start": 495.6,
+   "layout": "shots",
+   "text": "Un sacco bello · 1980",
+   "flash": false,
+   "shots": [
+    {
+     "image": "89.jpg",
+     "row": "89",
+     "people": [
+      "Mario Brega"
+     ],
+     "others": [],
+     "note": "Ảnh phim · Chữ: Un sacco bello · 1980",
+     "mode": "KHUNG",
+     "bounds": [
+      1700,
+      956
+     ],
+     "fx": 0.5483333333333333,
+     "fy": 0.3549629629629629,
+     "faces": [
+      [
+       0.36333333333333334,
+       0.09185185185185185,
+       0.37,
+       0.6577777777777778
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim · Chữ: Un sacco bello · 1980",
+   "end": 502.9,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 90,
+   "start": 502.9,
+   "layout": "shots",
+   "text": "Roma · Mercati Generali",
+   "flash": false,
+   "shots": [
+    {
+     "image": "90.jpeg",
+     "row": "90",
+     "people": [],
+     "others": [
+      "Chợ đầu mối Mercati Generali Ostiense, Roma (ảnh tư liệu)"
+     ],
+     "note": "Địa danh · Chữ: Roma · Chợ đầu mối",
+     "mode": "KHUNG",
+     "bounds": [
+      1320,
+      880
+     ],
+     "fx": 0.5,
+     "fy": 0.35,
+     "faces": [],
+     "fit": "cover"
+    }
+   ],
+   "note": "Địa danh · Chữ: Roma · Chợ đầu mối",
+   "end": 508.5,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 91,
+   "start": 508.5,
+   "layout": "shots",
+   "text": "",
+   "flash": false,
+   "shots": [
+    {
+     "image": "91.jpg",
+     "row": "91",
+     "people": [
+      "Mario Brega"
+     ],
+     "others": [],
+     "note": "Ảnh chụp chung",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "fx": 0.653515625,
+     "fy": 0.3941666666666666,
+     "faces": [
+      [
+       0.5609375,
+       0.2625,
+       0.18515625,
+       0.32916666666666666
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh chụp chung",
+   "end": 514.2,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 92,
+   "start": 514.2,
+   "layout": "shots",
+   "text": "1981 · Bianco, rosso e Verdone",
+   "flash": false,
+   "shots": [
+    {
+     "image": "92.jpg",
+     "row": "92",
+     "people": [
+      "Mario Brega"
+     ],
+     "others": [],
+     "note": "Ảnh phim · Chữ: 1981 · Bianco, rosso e Verdone",
+     "mode": "KHUNG",
+     "bounds": [
+      1700,
+      970
+     ],
+     "fx": 0.65625,
+     "fy": 0.7855555555555556,
+     "faces": [
+      [
+       0.5921875,
+       0.6944444444444444,
+       0.128125,
+       0.22777777777777777
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim · Chữ: 1981 · Bianco, rosso e Verdone",
+   "end": 521.0,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 93,
+   "start": 521.0,
+   "layout": "shots",
+   "text": "«A Giovanò, sta mano po' esse fero e po' esse piuma. Oggi è stata 'na piuma»",
+   "flash": false,
+   "shots": [
+    {
+     "image": "93.jpg",
+     "row": "93",
+     "people": [
+      "Mario Brega"
+     ],
+     "others": [],
+     "note": "Ảnh phim, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Này Giovanò, bàn tay này có thể là sắt, có thể là lông vũ. Hôm nay là lông vũ»",
+     "mode": "KHUNG",
+     "bounds": [
+      897,
+      970
+     ],
+     "fx": 0.5,
+     "fy": 0.35,
+     "faces": [],
+     "fit": "tall"
+    }
+   ],
+   "note": "Ảnh phim, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Này Giovanò, bàn tay này có thể là sắt, có thể là lông vũ. Hôm nay là lông vũ»",
+   "end": 527.6,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 94,
+   "start": 527.6,
+   "layout": "memoriam",
+   "text": "Mario Brega · 1923 – 1994",
+   "flash": false,
+   "shots": [],
+   "note": "Tưởng niệm · Chữ: Mario Brega · 1923 – 1994",
+   "image": "94.jpg",
+   "people": [
+    "Mario Brega"
+   ],
+   "others": [],
+   "mode": "TRAN",
+   "bounds": [
+    1920,
+    1080
+   ],
+   "contain": true,
+   "name": "Mario Brega",
+   "solo": true,
+   "role": "Arturo Marchetti",
+   "end": 535.4,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0,
+   "fx": 0.5401041666666667,
+   "fy": 0.3474074074074074,
+   "faces": [
+    [
+     0.353125,
+     0.08148148148148149,
+     0.37395833333333334,
+     0.6648148148148149
+    ]
+   ],
+   "fit": "cover"
+  },
+  {
+   "row": 95,
+   "start": 535.4,
+   "layout": "shots",
+   "text": "Roma · via Oderisi da Gubbio · 2023",
+   "flash": false,
+   "shots": [
+    {
+     "image": "95.jpg",
+     "row": "95",
+     "people": [
+      "Mario Brega"
+     ],
+     "others": [],
+     "note": "Biển tưởng niệm · Chữ: Roma · phố Oderisi da Gubbio · 2023",
+     "mode": "KHUNG",
+     "bounds": [
+      1280,
+      960
+     ],
+     "fx": 0.5,
+     "fy": 0.35,
+     "faces": [],
+     "fit": "cover"
+    }
+   ],
+   "note": "Biển tưởng niệm · Chữ: Roma · phố Oderisi da Gubbio · 2023",
+   "end": 543.2,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 96,
+   "start": 543.2,
+   "layout": "shots",
+   "text": "«Lui era così nella vita, ha portato se stesso sul set» — Carlo Verdone",
+   "flash": false,
+   "shots": [
+    {
+     "image": "96.jpg",
+     "row": "96",
+     "people": [],
+     "others": [
+      "Carlo Verdone – ảnh gần đây (2020–2024)"
+     ],
+     "note": "Ảnh, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Ngoài đời ông ấy y như vậy, ông mang chính mình lên phim trường» — Carlo Verdone",
+     "mode": "KHUNG",
+     "bounds": [
+      1550,
+      970
+     ],
+     "fx": 0.5123152709359606,
+     "fy": 0.18477690288713908,
+     "faces": [
+      [
+       0.4458128078817734,
+       0.09973753280839895,
+       0.1330049261083744,
+       0.2125984251968504
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Ngoài đời ông ấy y như vậy, ông mang chính mình lên phim trường» — Carlo Verdone",
+   "end": 549.4,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 97,
+   "start": 549.4,
+   "layout": "shots",
+   "text": "«Aveva un viso da burbero ma gli occhi da buono» — la nipote Francesca",
+   "flash": false,
+   "shots": [
+    {
+     "image": "97.jpg",
+     "row": "97",
+     "people": [
+      "Mario Brega"
+     ],
+     "others": [],
+     "note": "Ảnh phim, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Khuôn mặt cau có nhưng đôi mắt hiền» — cháu gái Francesca",
+     "mode": "KHUNG",
+     "bounds": [
+      1024,
+      544
+     ],
+     "fx": 0.6075,
+     "fy": 0.3027450980392157,
+     "faces": [
+      [
+       0.65,
+       0.08470588235294117,
+       0.21166666666666667,
+       0.3984313725490196
+      ],
+      [
+       0.35333333333333333,
+       0.4329411764705883,
+       0.105,
+       0.1976470588235294
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Khuôn mặt cau có nhưng đôi mắt hiền» — cháu gái Francesca",
+   "end": 555.8,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 98,
+   "start": 555.8,
+   "layout": "shots",
+   "text": "",
+   "flash": true,
+   "shots": [
+    {
+     "image": "98.jpg",
+     "row": "98",
+     "people": [
+      "Mario Brega"
+     ],
+     "others": [],
+     "note": "Ảnh diễn viên thay poster (chủ kênh muốn ít poster). Chữ trên màn hình là tên phim/năm phim, không phải năm chụp ảnh.",
+     "mode": "KHUNG",
+     "bounds": [
+      544,
+      970
+     ],
+     "fx": 0.4143358208955224,
+     "fy": 0.3976666666666666,
+     "faces": [
+      [
+       0.16335820895522388,
+       0.28500000000000003,
+       0.501955223880597,
+       0.2816666666666667
+      ]
+     ],
+     "fit": "tall"
+    }
+   ],
+   "note": "Ảnh diễn viên thay poster (chủ kênh muốn ít poster). Chữ trên màn hình là tên phim/năm phim, không phải năm chụp ảnh.",
+   "end": 562.3,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 99,
+   "start": 562.3,
+   "layout": "name_card",
+   "text": "NEL RUOLO DI · MARIO MARCHETTI · Claudio Amendola",
+   "flash": false,
+   "shots": [],
+   "note": "Thẻ diễn viên · Chữ: TRONG VAI · MARIO MARCHETTI · Claudio Amendola",
+   "image": "99.jpg",
+   "people": [
+    "Claudio Amendola"
+   ],
+   "others": [],
+   "mode": "KHUNG",
+   "bounds": [
+    1478,
+    830
+   ],
+   "crop": [
+    0.2368064952638701,
+    0.024096385542168676,
+    0.7564276048714479,
+    0.9783132530120482
+   ],
+   "contain": true,
+   "name": "Claudio Amendola",
+   "solo": true,
+   "role": "Mario Marchetti",
+   "end": 566.7,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0,
+   "fx": 0.485546875,
+   "fy": 0.36399999999999993,
+   "faces": [
+    [
+     0.2440625,
+     0.17666666666666664,
+     0.48296875,
+     0.4683333333333334
+    ]
+   ],
+   "fit": "cover"
+  },
+  {
+   "row": 100,
+   "start": 566.7,
+   "layout": "shots",
+   "text": "«Ammazza, me pari Niki Lauda.» — Mario Marchetti",
+   "flash": false,
+   "shots": [
+    {
+     "image": "100.jpg",
+     "row": "100",
+     "people": [
+      "Claudio Amendola"
+     ],
+     "others": [],
+     "note": "Ảnh phim, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Trời, bố trông như Niki Lauda.» — Mario Marchetti",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "fx": 0.5908854166666667,
+     "fy": 0.27611111111111114,
+     "faces": [
+      [
+       0.478125,
+       0.11574074074074074,
+       0.22552083333333334,
+       0.4009259259259259
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Trời, bố trông như Niki Lauda.» — Mario Marchetti",
+   "end": 573.9,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 101,
+   "start": 573.9,
+   "layout": "shots",
+   "text": "",
+   "flash": false,
+   "shots": [
+    {
+     "image": "101.jpg",
+     "row": "101",
+     "people": [
+      "Claudio Amendola"
+     ],
+     "others": [],
+     "note": "Ảnh phim tràn khung",
+     "mode": "KHUNG",
+     "bounds": [
+      1230,
+      650
+     ],
+     "crop": [
+      0.18699186991869918,
+      0.0,
+      1.0,
+      1.0
+     ],
+     "fx": 0.5,
+     "fy": 0.35,
+     "faces": [],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim tràn khung",
+   "end": 578.6,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 102,
+   "start": 578.6,
+   "layout": "shots",
+   "text": "",
+   "flash": false,
+   "shots": [
+    {
+     "image": "102.jpg",
+     "row": "102",
+     "people": [
+      "Claudio Amendola"
+     ],
+     "others": [],
+     "note": "Ảnh tràn khung · Chữ: 2023",
+     "mode": "KHUNG",
+     "bounds": [
+      1700,
+      970
+     ],
+     "fx": 0.5311932162325863,
+     "fy": 0.2793165467625899,
+     "faces": [
+      [
+       0.32041187159297396,
+       0.22182254196642687,
+       0.41429436705027256,
+       0.2733812949640288
+      ],
+      [
+       0.32162325863113267,
+       0.11950439648281375,
+       0.42035130224106604,
+       0.2773780975219824
+      ]
+     ],
+     "fit": "tall"
+    }
+   ],
+   "note": "Ảnh tràn khung · Chữ: 2023",
+   "end": 583.9,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 103,
+   "start": 583.9,
+   "layout": "shots",
+   "text": "«Però io ero Mario, quel ragazzetto là ero io.»",
+   "flash": false,
+   "shots": [
+    {
+     "image": "103.jpg",
+     "row": "103",
+     "people": [
+      "Claudio Amendola"
+     ],
+     "others": [],
+     "note": "Ảnh, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Nhưng tôi chính là Mario, cậu nhóc ấy là tôi.»",
+     "mode": "KHUNG",
+     "bounds": [
+      600,
+      766
+     ],
+     "fx": 0.37129722222222217,
+     "fy": 0.11033333333333331,
+     "faces": [
+      [
+       0.26171666666666665,
+       0.041666666666666664,
+       0.2191611111111111,
+       0.17166666666666666
+      ]
+     ],
+     "fit": "tall"
+    }
+   ],
+   "note": "Ảnh, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Nhưng tôi chính là Mario, cậu nhóc ấy là tôi.»",
+   "end": 587.5,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 104,
+   "start": 587.5,
+   "layout": "shots",
+   "text": "Ferruccio Amendola · Rita Savagnone",
+   "flash": false,
+   "shots": [
+    {
+     "image": "104.jpg",
+     "row": "104",
+     "people": [],
+     "others": [
+      "Ferruccio Amendola (bố của Claudio, diễn viên lồng tiếng) – chân dung"
+     ],
+     "note": "Ảnh Ferruccio Amendola · Chữ: Ferruccio Amendola · Rita Savagnone",
+     "mode": "KHUNG",
+     "bounds": [
+      1186,
+      886
+     ],
+     "fx": 0.4975,
+     "fy": 0.4964534424379233,
+     "faces": [
+      [
+       0.34833333333333333,
+       0.1918660647103085,
+       0.3383333333333333,
+       0.4528931527464259
+      ],
+      [
+       0.30833333333333335,
+       0.513130173062453,
+       0.29,
+       0.3881941309255079
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh Ferruccio Amendola · Chữ: Ferruccio Amendola · Rita Savagnone",
+   "end": 595.4,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 105,
+   "start": 595.4,
+   "layout": "shots",
+   "text": "Roma · Monte Mario",
+   "flash": false,
+   "shots": [
+    {
+     "image": "105.jpg",
+     "row": "105",
+     "people": [
+      "Claudio Amendola"
+     ],
+     "others": [],
+     "note": "Ảnh Amendola thiếu niên · Chữ: Roma · Monte Mario",
+     "mode": "KHUNG",
+     "bounds": [
+      1600,
+      900
+     ],
+     "fx": 0.5925,
+     "fy": 0.416,
+     "faces": [
+      [
+       0.45625,
+       0.2222222222222222,
+       0.2725,
+       0.48444444444444446
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh Amendola thiếu niên · Chữ: Roma · Monte Mario",
+   "end": 600.6,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 106,
+   "start": 600.6,
+   "layout": "shots",
+   "text": "",
+   "flash": false,
+   "shots": [
+    {
+     "image": "106.jpg",
+     "row": "106",
+     "people": [],
+     "others": [
+      "Khu Monte Mario, Roma (ảnh)"
+     ],
+     "note": "Địa danh",
+     "mode": "KHUNG",
+     "bounds": [
+      1700,
+      970
+     ],
+     "cover_limit": 2.08,
+     "cover_y": 0.18,
+     "fx": 0.5,
+     "fy": 0.35,
+     "faces": [],
+     "fit": "cover"
+    }
+   ],
+   "note": "Địa danh",
+   "end": 604.9,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 107,
+   "start": 604.9,
+   "layout": "shots",
+   "text": "Bernardo Bertolucci · La luna, 1979",
+   "flash": false,
+   "shots": [
+    {
+     "image": "107.jpg",
+     "row": "107",
+     "people": [],
+     "others": [
+      "Bernardo Bertolucci trên phim trường « The Dreamers » (2003)"
+     ],
+     "note": "Ảnh tràn khung · Chữ: Bernardo Bertolucci · La luna, 1979",
+     "mode": "KHUNG",
+     "bounds": [
+      1445,
+      970
+     ],
+     "crop": [
+      0.0,
+      0.09683426443202979,
+      1.0,
+      1.0
+     ],
+     "fx": 0.5,
+     "fy": 0.35,
+     "faces": [],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh tràn khung · Chữ: Bernardo Bertolucci · La luna, 1979",
+   "end": 608.8,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 108,
+   "start": 608.8,
+   "layout": "shots",
+   "text": "«Carino il bambino, ma parla anche italiano?» — Bernardo Bertolucci",
+   "flash": false,
+   "shots": [
+    {
+     "image": "108.jpg",
+     "row": "108",
+     "people": [
+      "Claudio Amendola"
+     ],
+     "others": [],
+     "note": "Ảnh diễn viên thay poster (chủ kênh muốn ít poster). Chữ trên màn hình là tên phim/năm phim, không phải năm chụp ảnh.",
+     "mode": "KHUNG",
+     "bounds": [
+      1600,
+      900
+     ],
+     "fx": 0.5925,
+     "fy": 0.416,
+     "faces": [
+      [
+       0.45625,
+       0.2222222222222222,
+       0.2725,
+       0.48444444444444446
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh diễn viên thay poster (chủ kênh muốn ít poster). Chữ trên màn hình là tên phim/năm phim, không phải năm chụp ảnh.",
+   "end": 615.1,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 109,
+   "start": 615.1,
+   "layout": "note",
+   "text": "Quello che sembrava un ostacolo divenne la sua firma più autentica.",
+   "flash": false,
+   "shots": [],
+   "note": "Đồ hoạ tự dựng, không cần ảnh · Chữ: Điều tưởng là trở ngại lại thành dấu ấn chân thật nhất của anh.",
+   "graphic": "Đồ hoạ: câu người kể: chữ nghiêng Merriweather giữa nền bê tông, không ảnh",
+   "end": 619.5,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 110,
+   "start": 619.5,
+   "layout": "timeline",
+   "text": "1987 Soldati · 1989 Mery per sempre · 1991 Ultrà",
+   "flash": false,
+   "shots": [],
+   "note": "Đồ hoạ tự dựng, không cần ảnh · Chữ: 1987 Soldati · 1989 Mery per sempre · 1991 Ultrà",
+   "graphic": "Đồ hoạ: dòng thời gian 3 mốc: 1987 Soldati · 1989 Mery per sempre · 1991 Ultrà",
+   "end": 626.0,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 111,
+   "start": 626.0,
+   "layout": "shots",
+   "text": "1993 · David di Donatello · Un'altra vita",
+   "flash": false,
+   "shots": [
+    {
+     "image": "111.jpg",
+     "row": "111",
+     "people": [
+      "Claudio Amendola"
+     ],
+     "others": [],
+     "note": "Ảnh tràn khung · Chữ: 1993 · David di Donatello · Un'altra vita",
+     "mode": "KHUNG",
+     "bounds": [
+      1213,
+      970
+     ],
+     "fx": 0.6962843295638126,
+     "fy": 0.5290909090909092,
+     "faces": [
+      [
+       0.41033925686591277,
+       0.2545454545454545,
+       0.32794830371567046,
+       0.4101010101010101
+      ],
+      [
+       0.7576736672051696,
+       0.6242424242424243,
+       0.2245557350565428,
+       0.2808080808080808
+      ]
+     ],
+     "fit": "contain"
+    }
+   ],
+   "note": "Ảnh tràn khung · Chữ: 1993 · David di Donatello · Un'altra vita",
+   "end": 632.6,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 112,
+   "start": 632.6,
+   "layout": "shots",
+   "text": "I Cesaroni · Canale 5",
+   "flash": false,
+   "shots": [
+    {
+     "image": "112.jpg",
+     "row": "112",
+     "people": [
+      "Claudio Amendola"
+     ],
+     "others": [],
+     "note": "Ảnh tràn khung · Chữ: I Cesaroni · Canale 5",
+     "mode": "KHUNG",
+     "bounds": [
+      1700,
+      970
+     ],
+     "crop": [
+      0.0,
+      0.06333333333333334,
+      1.0,
+      0.8216666666666667
+     ],
+     "fx": 0.66625,
+     "fy": 0.4443956043956044,
+     "faces": [
+      [
+       0.48625,
+       0.1912087912087912,
+       0.36,
+       0.6329670329670329
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh tràn khung · Chữ: I Cesaroni · Canale 5",
+   "end": 639.6,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 113,
+   "start": 639.6,
+   "layout": "split",
+   "text": "ANNI '90 | OGGI · 2026",
+   "flash": false,
+   "shots": [
+    {
+     "image": "113a.webp",
+     "row": "113a",
+     "people": [
+      "Claudio Amendola"
+     ],
+     "others": [],
+     "note": "Allora / Oggi chia đôi, vạch vàng · Chữ: NGÀY ẤY | HÔM NAY · 2026",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "fx": 0.52421875,
+     "fy": 0.24833333333333338,
+     "faces": [
+      [
+       0.4375,
+       0.125,
+       0.1734375,
+       0.30833333333333335
+      ]
+     ],
+     "fit": "cover"
+    },
+    {
+     "image": "113b.jpg",
+     "row": "113b",
+     "people": [
+      "Claudio Amendola"
+     ],
+     "others": [],
+     "note": "Ảnh 2/2 của cảnh này",
+     "mode": "KHUNG",
+     "bounds": [
+      845,
+      970
+     ],
+     "fx": 0.42777777777777776,
+     "fy": 0.25258064516129036,
+     "faces": [
+      [
+       0.22962962962962963,
+       0.11451612903225807,
+       0.3962962962962963,
+       0.34516129032258064
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Allora / Oggi chia đôi, vạch vàng · Chữ: NGÀY ẤY | HÔM NAY · 2026",
+   "end": 645.8,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 114,
+   "start": 645.8,
+   "layout": "shots",
+   "text": "",
+   "flash": false,
+   "shots": [
+    {
+     "image": "114.jpg",
+     "row": "114",
+     "people": [
+      "Claudio Amendola"
+     ],
+     "others": [],
+     "note": "Ảnh tràn khung",
+     "mode": "KHUNG",
+     "bounds": [
+      1555,
+      970
+     ],
+     "fx": 0.4084564860426929,
+     "fy": 0.24184210526315789,
+     "faces": [
+      [
+       0.2742200328407225,
+       0.06973684210526315,
+       0.2684729064039409,
+       0.43026315789473685
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh tràn khung",
+   "end": 651.2,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 115,
+   "start": 651.2,
+   "layout": "shots",
+   "text": "«Oggi, dopo quarant'anni, posso dire: quasi tutto»",
+   "flash": false,
+   "shots": [
+    {
+     "image": "115.jpg",
+     "row": "115",
+     "people": [
+      "Claudio Amendola"
+     ],
+     "others": [],
+     "note": "Ảnh, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Hôm nay, sau bốn mươi năm, tôi có thể nói: gần như tất cả»",
+     "mode": "KHUNG",
+     "bounds": [
+      1700,
+      969
+     ],
+     "fx": 0.4868529170090386,
+     "fy": 0.3976945244956772,
+     "faces": [
+      [
+       0.33360723089564503,
+       0.13112391930835735,
+       0.3064913722267872,
+       0.537463976945245
+      ],
+      [
+       0.3656532456861134,
+       0.36023054755043227,
+       0.24404272801972063,
+       0.42795389048991356
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Hôm nay, sau bốn mươi năm, tôi có thể nói: gần như tất cả»",
+   "end": 655.3,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 116,
+   "start": 655.3,
+   "layout": "shots",
+   "text": "",
+   "flash": true,
+   "shots": [
+    {
+     "image": "116.jpg",
+     "row": "116",
+     "people": [
+      "Claudio Amendola",
+      "Karina Huff"
+     ],
+     "others": [],
+     "note": "Ảnh phim tràn khung",
+     "mode": "KHUNG",
+     "bounds": [
+      800,
+      970
+     ],
+     "fx": 0.3514713216957606,
+     "fy": 0.35900000000000004,
+     "faces": [
+      [
+       0.19391521197007483,
+       0.255,
+       0.3151122194513716,
+       0.26
+      ]
+     ],
+     "fit": "tall"
+    }
+   ],
+   "note": "Ảnh phim tràn khung",
+   "end": 663.0,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 117,
+   "start": 663.0,
+   "layout": "shots",
+   "text": "«Esagera!» — Samantha",
+   "flash": false,
+   "shots": [
+    {
+     "image": "135.jpg",
+     "mode": "TRAN",
+     "people": [
+      "Karina Huff"
+     ],
+     "fx": 0.48880208333333336,
+     "fy": 0.3628472222222222,
+     "faces": [
+      [
+       0.17916666666666667,
+       0.225,
+       0.16145833333333334,
+       0.28703703703703703
+      ],
+      [
+       0.6552083333333333,
+       0.30833333333333335,
+       0.14322916666666666,
+       0.25462962962962965
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Phóng đại!» — Samantha",
+   "end": 669.4,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 118,
+   "start": 669.4,
+   "layout": "name_card",
+   "text": "NEL RUOLO DI · SAMANTHA · Karina Huff",
+   "flash": false,
+   "shots": [],
+   "note": "Thẻ diễn viên · Chữ: TRONG VAI · SAMANTHA · Karina Huff",
+   "image": "130.jpg",
+   "people": [
+    "Karina Huff"
+   ],
+   "others": [],
+   "mode": "KHUNG",
+   "bounds": [
+    1700,
+    957
+   ],
+   "crop": [
+    0.5707814269535674,
+    0.01006036217303823,
+    1.0,
+    0.9134808853118712
+   ],
+   "contain": true,
+   "name": "Karina Huff",
+   "solo": true,
+   "role": "Samantha",
+   "end": 674.2,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0,
+   "fx": 0.49263632365875104,
+   "fy": 0.34633333333333327,
+   "faces": [
+    [
+     0.29814863676341247,
+     0.215,
+     0.3889753737906772,
+     0.3283333333333333
+    ]
+   ],
+   "fit": "cover"
+  },
+  {
+   "row": 119,
+   "start": 674.2,
+   "layout": "shots",
+   "text": "Londra",
+   "flash": false,
+   "shots": [
+    {
+     "image": "119.jpg",
+     "row": "119",
+     "people": [
+      "Karina Huff"
+     ],
+     "others": [],
+     "note": "Ảnh Huff trẻ · Chữ: London",
+     "mode": "KHUNG",
+     "bounds": [
+      1617,
+      970
+     ],
+     "fx": 0.5,
+     "fy": 0.35,
+     "faces": [],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh Huff trẻ · Chữ: London",
+   "end": 678.4,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 120,
+   "start": 678.4,
+   "layout": "shots",
+   "text": "18 anni · in Italia",
+   "flash": false,
+   "shots": [
+    {
+     "image": "120.jpg",
+     "row": "120",
+     "people": [
+      "Karina Huff"
+     ],
+     "others": [],
+     "note": "Ảnh tràn khung · Chữ: 18 tuổi · sang Ý",
+     "mode": "KHUNG",
+     "bounds": [
+      1194,
+      672
+     ],
+     "fx": 0.4258333333333334,
+     "fy": 0.38852380952380955,
+     "faces": [
+      [
+       0.29000000000000004,
+       0.19544642857142858,
+       0.27166666666666667,
+       0.4826934523809524
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh tràn khung · Chữ: 18 tuổi · sang Ý",
+   "end": 682.0,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 121,
+   "start": 682.0,
+   "layout": "shots",
+   "text": "Renato Rascel",
+   "flash": false,
+   "shots": [
+    {
+     "image": "121.png",
+     "row": "121",
+     "people": [],
+     "others": [
+      "Renato Rascel – chân dung"
+     ],
+     "note": "Ảnh tràn khung · Chữ: Renato Rascel",
+     "mode": "KHUNG",
+     "bounds": [
+      524,
+      746
+     ],
+     "fx": 0.5730248091603054,
+     "fy": 0.24933333333333335,
+     "faces": [
+      [
+       0.3250699745547074,
+       0.11,
+       0.49590966921119595,
+       0.34833333333333333
+      ]
+     ],
+     "fit": "tall"
+    }
+   ],
+   "note": "Ảnh tràn khung · Chữ: Renato Rascel",
+   "end": 686.4,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 122,
+   "start": 686.4,
+   "layout": "shots",
+   "text": "Gianni Boncompagni",
+   "flash": false,
+   "shots": [
+    {
+     "image": "122.jpg",
+     "row": "122",
+     "people": [],
+     "others": [
+      "Gianni Boncompagni (người dẫn, nhà sản xuất TV) – chân dung"
+     ],
+     "note": "Ảnh tràn khung · Chữ: Gianni Boncompagni",
+     "mode": "KHUNG",
+     "bounds": [
+      1293,
+      970
+     ],
+     "fx": 0.44664634146341464,
+     "fy": 0.3727642276422764,
+     "faces": [
+      [
+       0.35823170731707316,
+       0.2784552845528455,
+       0.17682926829268292,
+       0.23577235772357724
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh tràn khung · Chữ: Gianni Boncompagni",
+   "end": 689.5,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 123,
+   "start": 689.5,
+   "layout": "shots",
+   "text": "«È stato lui a scoprirmi» — Karina Huff",
+   "flash": false,
+   "shots": [
+    {
+     "image": "123.jpg",
+     "row": "123",
+     "people": [
+      "Karina Huff"
+     ],
+     "others": [],
+     "note": "Ảnh, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Chính ông ấy đã phát hiện ra tôi» — Karina Huff",
+     "mode": "KHUNG",
+     "bounds": [
+      1200,
+      676
+     ],
+     "fx": 0.375,
+     "fy": 0.28520710059171595,
+     "faces": [
+      [
+       0.2866666666666667,
+       0.15976331360946747,
+       0.17666666666666667,
+       0.3136094674556213
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Chính ông ấy đã phát hiện ra tôi» — Karina Huff",
+   "end": 694.9,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 124,
+   "start": 694.9,
+   "layout": "shots",
+   "text": "Sapore di mare · 1983 · Susan",
+   "flash": false,
+   "shots": [
+    {
+     "image": "124.jpg",
+     "row": "124",
+     "people": [
+      "Karina Huff"
+     ],
+     "others": [],
+     "note": "Ảnh phim · Chữ: Sapore di mare · 1983 · Susan",
+     "mode": "KHUNG",
+     "bounds": [
+      1260,
+      840
+     ],
+     "fx": 0.5753968253968254,
+     "fy": 0.3728571428571429,
+     "faces": [
+      [
+       0.45714285714285713,
+       0.23095238095238096,
+       0.2365079365079365,
+       0.3547619047619048
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim · Chữ: Sapore di mare · 1983 · Susan",
+   "end": 700.6,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 125,
+   "start": 700.6,
+   "layout": "shots",
+   "text": "SUSAN → SAMANTHA",
+   "flash": false,
+   "shots": [
+    {
+     "image": "125.jpg",
+     "row": "125",
+     "people": [
+      "Karina Huff",
+      "Christian De Sica"
+     ],
+     "others": [],
+     "note": "Ảnh phim · Chữ: SUSAN → SAMANTHA",
+     "mode": "KHUNG",
+     "bounds": [
+      1700,
+      966
+     ],
+     "fx": 0.7095833333333333,
+     "fy": 0.847800586510264,
+     "faces": [
+      [
+       0.65,
+       0.7639296187683284,
+       0.11916666666666667,
+       0.20967741935483872
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim · Chữ: SUSAN → SAMANTHA",
+   "end": 708.9,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 126,
+   "start": 708.9,
+   "layout": "shots",
+   "text": "fine anni '80 · Londra",
+   "flash": false,
+   "shots": [
+    {
+     "image": "126.jpg",
+     "row": "126",
+     "people": [
+      "Karina Huff"
+     ],
+     "others": [],
+     "note": "Ảnh tràn khung · Chữ: cuối thập niên 80 · London",
+     "mode": "KHUNG",
+     "bounds": [
+      1200,
+      800
+     ],
+     "fx": 0.5691666666666667,
+     "fy": 0.33349999999999996,
+     "faces": [
+      [
+       0.32666666666666666,
+       0.0425,
+       0.485,
+       0.7275
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh tràn khung · Chữ: cuối thập niên 80 · London",
+   "end": 712.8,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 127,
+   "start": 712.8,
+   "layout": "shots",
+   "text": "",
+   "flash": false,
+   "shots": [
+    {
+     "image": "127.jpg",
+     "row": "127",
+     "people": [],
+     "others": [
+      "Phố London (ảnh)"
+     ],
+     "note": "Địa danh",
+     "mode": "KHUNG",
+     "bounds": [
+      1700,
+      970
+     ],
+     "fx": 0.5,
+     "fy": 0.35,
+     "faces": [],
+     "fit": "cover"
+    }
+   ],
+   "note": "Địa danh",
+   "end": 719.9,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 128,
+   "start": 719.9,
+   "layout": "shots",
+   "text": "«Ho cresciuto mio figlio Alessandro da sola, facendo l'insegnante»",
+   "flash": false,
+   "shots": [
+    {
+     "image": "128.jpg",
+     "row": "128",
+     "people": [
+      "Karina Huff"
+     ],
+     "others": [],
+     "note": "Ảnh, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Tôi một mình nuôi con trai Alessandro, bằng nghề giáo viên»",
+     "mode": "KHUNG",
+     "bounds": [
+      1700,
+      970
+     ],
+     "fx": 0.4917114695340502,
+     "fy": 0.5125792333232719,
+     "faces": [
+      [
+       0.5183691756272402,
+       0.18533051614850587,
+       0.03136200716845878,
+       0.02112888620585572
+      ],
+      [
+       0.8732078853046595,
+       0.11952912767884093,
+       0.030017921146953404,
+       0.020223362511319048
+      ],
+      [
+       0.2921146953405018,
+       0.03229701177180803,
+       0.028225806451612902,
+       0.019015997585270148
+      ],
+      [
+       0.6362007168458781,
+       0.06278297615454272,
+       0.03718637992831541,
+       0.02505282221551464
+      ],
+      [
+       0.08019713261648745,
+       0.07546030787805615,
+       0.042114695340501794,
+       0.02837307576214911
+      ],
+      [
+       0.267921146953405,
+       0.40597645638394203,
+       0.04077060931899642,
+       0.027467552067612436
+      ],
+      [
+       0.1989247311827957,
+       0.5055840627829762,
+       0.023297491039426525,
+       0.01569574403863568
+      ],
+      [
+       0.19444444444444445,
+       0.5294295200724419,
+       0.027329749103942653,
+       0.018412315122245698
+      ],
+      [
+       0.6254480286738351,
+       0.9800784787201932,
+       0.025089605734767026,
+       0.016903108964684575
+      ]
+     ],
+     "fit": "tall"
+    }
+   ],
+   "note": "Ảnh, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Tôi một mình nuôi con trai Alessandro, bằng nghề giáo viên»",
+   "end": 726.2,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 129,
+   "start": 726.2,
+   "layout": "study",
+   "text": "Alessandro · università · economia",
+   "flash": false,
+   "shots": [],
+   "note": "Đồ hoạ tự dựng, không cần ảnh · Chữ: Alessandro · đại học · kinh tế",
+   "graphic": "Đồ hoạ: thẻ chữ trên nền bê tông: Alessandro · đại học · kinh tế",
+   "end": 730.7,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 130,
+   "start": 730.7,
+   "layout": "shots",
+   "text": "Ricominciare lontano dal clamore richiede una forza silenziosa.",
+   "flash": false,
+   "shots": [
+    {
+     "image": "130.jpg",
+     "row": "130",
+     "people": [
+      "Karina Huff",
+      "Christian De Sica"
+     ],
+     "others": [],
+     "note": "Ghi chú người kể · Chữ: Làm lại từ đầu, xa ồn ào, cần một sức mạnh lặng lẽ.",
+     "mode": "KHUNG",
+     "bounds": [
+      1700,
+      957
+     ],
+     "fx": 0.7814269535673839,
+     "fy": 0.3227364185110663,
+     "faces": [
+      [
+       0.6987542468856173,
+       0.2052313883299799,
+       0.16534541336353342,
+       0.2937625754527163
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ghi chú người kể · Chữ: Làm lại từ đầu, xa ồn ào, cần một sức mạnh lặng lẽ.",
+   "end": 738.4,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 131,
+   "start": 738.4,
+   "layout": "shots",
+   "text": "«Il successo italiano è stato il più bello della mia vita»",
+   "flash": false,
+   "shots": [
+    {
+     "image": "131.jpg",
+     "row": "131",
+     "people": [
+      "Karina Huff"
+     ],
+     "others": [],
+     "note": "Ảnh, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Thành công ở Ý là điều đẹp nhất đời tôi»",
+     "mode": "KHUNG",
+     "bounds": [
+      1700,
+      939
+     ],
+     "fx": 0.5737373737373738,
+     "fy": 0.3323583180987203,
+     "faces": [
+      [
+       0.33636363636363636,
+       0.13711151736745886,
+       0.20202020202020202,
+       0.3656307129798903
+      ],
+      [
+       0.6454545454545455,
+       0.31078610603290674,
+       0.16565656565656567,
+       0.29981718464351004
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Thành công ở Ý là điều đẹp nhất đời tôi»",
+   "end": 745.0,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 132,
+   "start": 745.0,
+   "layout": "memoriam",
+   "text": "Karina Huff · Londra, aprile 2016",
+   "flash": false,
+   "shots": [],
+   "note": "Tưởng niệm · Chữ: Karina Huff · London, tháng 4/2016",
+   "image": "132.jpg",
+   "people": [
+    "Karina Huff"
+   ],
+   "others": [],
+   "mode": "KHUNG",
+   "bounds": [
+    1700,
+    969
+   ],
+   "contain": true,
+   "name": "Karina Huff",
+   "solo": true,
+   "role": "Samantha",
+   "end": 753.2,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0,
+   "fx": 0.4256368118323747,
+   "fy": 0.46829971181556196,
+   "faces": [
+    [
+     0.2818405916187346,
+     0.2665706051873199,
+     0.2875924404272802,
+     0.5043227665706052
+    ]
+   ],
+   "fit": "cover"
+  },
+  {
+   "row": 133,
+   "start": 753.2,
+   "layout": "shots",
+   "text": "«Era solare e sempre positiva.» — Carlo Vanzina",
+   "flash": false,
+   "shots": [
+    {
+     "image": "133.jpg",
+     "row": "133",
+     "people": [
+      "Carlo Vanzina"
+     ],
+     "others": [],
+     "note": "Ảnh, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Cô ấy rạng rỡ và luôn lạc quan.» — Carlo Vanzina",
+     "mode": "KHUNG",
+     "bounds": [
+      1453,
+      970
+     ],
+     "fx": 0.3525,
+     "fy": 0.18946629213483146,
+     "faces": [
+      [
+       0.02375,
+       0.16666666666666666,
+       0.055,
+       0.08239700374531835
+      ],
+      [
+       0.56375,
+       0.10486891385767791,
+       0.1175,
+       0.1760299625468165
+      ],
+      [
+       0.35125,
+       0.21722846441947566,
+       0.06875,
+       0.10299625468164794
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Cô ấy rạng rỡ và luôn lạc quan.» — Carlo Vanzina",
+   "end": 757.7,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 134,
+   "start": 757.7,
+   "layout": "shots",
+   "text": "«Non la vedevo da tempo ma mi è molto dispiaciuto…» — Christian De Sica",
+   "flash": false,
+   "shots": [
+    {
+     "image": "134.jpg",
+     "row": "134",
+     "people": [
+      "Christian De Sica"
+     ],
+     "others": [],
+     "note": "Ảnh, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Lâu rồi tôi không gặp cô ấy, nhưng tôi rất tiếc…» — Christian De Sica",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "fx": 0.38333333333333336,
+     "fy": 0.8807999999999999,
+     "faces": [
+      [
+       0.36933333333333335,
+       0.864,
+       0.028,
+       0.042
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Lâu rồi tôi không gặp cô ấy, nhưng tôi rất tiếc…» — Christian De Sica",
+   "end": 763.2,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 135,
+   "start": 763.2,
+   "layout": "shots",
+   "text": "«…era una brava donna e una brava attrice»",
+   "flash": false,
+   "shots": [
+    {
+     "image": "135.jpg",
+     "row": "135",
+     "people": [
+      "Karina Huff",
+      "Christian De Sica"
+     ],
+     "others": [],
+     "note": "Ảnh phim, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «…cô ấy là người phụ nữ tốt và diễn viên giỏi»",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "fx": 0.48880208333333336,
+     "fy": 0.3628472222222222,
+     "faces": [
+      [
+       0.17916666666666667,
+       0.225,
+       0.16145833333333334,
+       0.28703703703703703
+      ],
+      [
+       0.6552083333333333,
+       0.30833333333333335,
+       0.14322916666666666,
+       0.25462962962962965
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «…cô ấy là người phụ nữ tốt và diễn viên giỏi»",
+   "end": 768.0,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 136,
+   "start": 768.0,
+   "layout": "shots",
+   "text": "Sapore di mare · estate 1983",
+   "flash": true,
+   "shots": [
+    {
+     "image": "136.jpg",
+     "row": "136",
+     "people": [
+      "Karina Huff"
+     ],
+     "others": [],
+     "note": "Ảnh diễn viên thay poster (chủ kênh muốn ít poster). Chữ trên màn hình là tên phim/năm phim, không phải năm chụp ảnh.",
+     "mode": "KHUNG",
+     "bounds": [
+      1260,
+      840
+     ],
+     "fx": 0.5753968253968254,
+     "fy": 0.3728571428571429,
+     "faces": [
+      [
+       0.45714285714285713,
+       0.23095238095238096,
+       0.2365079365079365,
+       0.3547619047619048
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh diễn viên thay poster (chủ kênh muốn ít poster). Chữ trên màn hình là tên phim/năm phim, không phải năm chụp ảnh.",
+   "end": 771.8,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 137,
+   "start": 771.8,
+   "layout": "shots",
+   "text": "",
+   "flash": false,
+   "shots": [
+    {
+     "image": "137.webp",
+     "row": "137",
+     "people": [],
+     "others": [
+      "Bãi biển Versilia (ảnh)"
+     ],
+     "note": "Địa danh",
+     "mode": "KHUNG",
+     "bounds": [
+      1700,
+      957
+     ],
+     "fx": 0.5,
+     "fy": 0.35,
+     "faces": [],
+     "fit": "cover"
+    }
+   ],
+   "note": "Địa danh",
+   "end": 776.2,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 138,
+   "start": 776.2,
+   "layout": "shots",
+   "text": "I due marchesini Pucci",
+   "flash": false,
+   "shots": [
+    {
+     "image": "138.png",
+     "row": "138",
+     "people": [
+      "Paolo Baroni"
+     ],
+     "others": [],
+     "note": "Ảnh phim · Chữ: Hai cậu hầu tước nhỏ nhà Pucci",
+     "mode": "KHUNG",
+     "bounds": [
+      1640,
+      662
+     ],
+     "fx": 0.8378048780487805,
+     "fy": 0.24894259818731115,
+     "faces": [
+      [
+       0.7609756097560976,
+       0.09667673716012085,
+       0.15365853658536585,
+       0.3806646525679758
+      ]
+     ],
+     "fit": "contain"
+    }
+   ],
+   "note": "Ảnh phim · Chữ: Hai cậu hầu tước nhỏ nhà Pucci",
+   "end": 780.4,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 139,
+   "start": 780.4,
+   "layout": "shots",
+   "text": "Su Rai 1 per trent'anni",
+   "flash": false,
+   "shots": [
+    {
+     "image": "139.jpg",
+     "row": "139",
+     "people": [
+      "Paolo Baroni"
+     ],
+     "others": [],
+     "note": "Đóng vòng mở 2 · Chữ: Ba mươi năm trên Rai 1",
+     "mode": "KHUNG",
+     "bounds": [
+      1406,
+      970
+     ],
+     "fx": 0.670625,
+     "fy": 0.18115942028985507,
+     "faces": [
+      [
+       0.58625,
+       0.08333333333333333,
+       0.16875,
+       0.24456521739130435
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Đóng vòng mở 2 · Chữ: Ba mươi năm trên Rai 1",
+   "end": 786.9,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 140,
+   "start": 786.9,
+   "layout": "name_card",
+   "text": "NEL CAST DI VACANZE DI NATALE · Paolo Baroni",
+   "flash": false,
+   "shots": [],
+   "note": "Thẻ diễn viên · Chữ: TRONG DÀN DIỄN VIÊN VACANZE DI NATALE · Paolo Baroni",
+   "image": "140.jpg",
+   "people": [
+    "Paolo Baroni"
+   ],
+   "others": [],
+   "mode": "TRAN",
+   "bounds": [
+    1920,
+    1080
+   ],
+   "crop": [
+    0.58203125,
+    0.10555555555555556,
+    0.96640625,
+    0.8458333333333333
+   ],
+   "contain": true,
+   "name": "Paolo Baroni",
+   "solo": true,
+   "role": "(vai phụ) · marchesino Pucci ở Sapore di mare",
+   "end": 791.6,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0,
+   "fx": 0.5,
+   "fy": 0.35,
+   "faces": [],
+   "fit": "cover"
+  },
+  {
+   "row": 141,
+   "start": 791.6,
+   "layout": "shots",
+   "text": "Porta a Porta · Rai 1 · dal 1996",
+   "flash": false,
+   "shots": [
+    {
+     "image": "141.jpg",
+     "row": "141",
+     "people": [
+      "Paolo Baroni"
+     ],
+     "others": [],
+     "note": "Ảnh chụp chung · Chữ: Porta a Porta · Rai 1 · từ 1996",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "fx": 0.3561290322580645,
+     "fy": 0.2473887814313346,
+     "faces": [
+      [
+       0.3006451612903226,
+       0.18085106382978725,
+       0.11096774193548387,
+       0.16634429400386846
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh chụp chung · Chữ: Porta a Porta · Rai 1 · từ 1996",
+   "end": 800.6,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 142,
+   "start": 800.6,
+   "layout": "shots",
+   "text": "Firenze · disegno di moda",
+   "flash": false,
+   "shots": [
+    {
+     "image": "142.jpg",
+     "row": "142",
+     "people": [],
+     "others": [
+      "Toàn cảnh Firenze (ảnh)"
+     ],
+     "note": "Địa danh · Chữ: Firenze · thiết kế thời trang",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "fx": 0.7151342975206612,
+     "fy": 0.3383101851851852,
+     "faces": [
+      [
+       0.7045454545454546,
+       0.11342592592592593,
+       0.014204545454545454,
+       0.021219135802469136
+      ],
+      [
+       0.6577995867768595,
+       0.3896604938271605,
+       0.02350206611570248,
+       0.03510802469135803
+      ],
+      [
+       0.6541838842975206,
+       0.4957561728395062,
+       0.013946280991735538,
+       0.020833333333333332
+      ],
+      [
+       0.7755681818181818,
+       0.4849537037037037,
+       0.018078512396694214,
+       0.02700617283950617
+      ],
+      [
+       0.6366219008264463,
+       0.5408950617283951,
+       0.017303719008264464,
+       0.025848765432098766
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Địa danh · Chữ: Firenze · thiết kế thời trang",
+   "end": 804.9,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 143,
+   "start": 804.9,
+   "layout": "shots",
+   "text": "Federico Fellini",
+   "flash": false,
+   "shots": [
+    {
+     "image": "143.jpg",
+     "row": "143",
+     "people": [],
+     "others": [
+      "Federico Fellini (đạo diễn) – chân dung"
+     ],
+     "note": "Ảnh tràn khung · Chữ: Federico Fellini",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "fx": 0.71484375,
+     "fy": 0.15854166666666666,
+     "faces": [
+      [
+       0.6921875,
+       0.134375,
+       0.0453125,
+       0.06041666666666667
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh tràn khung · Chữ: Federico Fellini",
+   "end": 810.7,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 144,
+   "start": 810.7,
+   "layout": "shots",
+   "text": "",
+   "flash": false,
+   "shots": [
+    {
+     "image": "144.jpg",
+     "row": "144",
+     "people": [
+      "Paolo Baroni"
+     ],
+     "others": [],
+     "note": "Ảnh diễn viên thay poster (chủ kênh muốn ít poster). Chữ trên màn hình là tên phim/năm phim, không phải năm chụp ảnh.",
+     "mode": "KHUNG",
+     "bounds": [
+      1216,
+      640
+     ],
+     "fx": 0.36348684210526316,
+     "fy": 0.3575,
+     "faces": [
+      [
+       0.22697368421052633,
+       0.15,
+       0.2730263157894737,
+       0.51875
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh diễn viên thay poster (chủ kênh muốn ít poster). Chữ trên màn hình là tên phim/năm phim, không phải năm chụp ảnh.",
+   "end": 814.0,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 145,
+   "start": 814.0,
+   "layout": "shots",
+   "text": "",
+   "flash": false,
+   "shots": [
+    {
+     "image": "145.jpg",
+     "row": "145",
+     "people": [
+      "Paolo Baroni"
+     ],
+     "others": [],
+     "note": "Ảnh diễn viên thay poster (chủ kênh muốn ít poster). Chữ trên màn hình là tên phim/năm phim, không phải năm chụp ảnh.",
+     "mode": "KHUNG",
+     "bounds": [
+      700,
+      768
+     ],
+     "fx": 0.5558857142857143,
+     "fy": 0.27266666666666667,
+     "faces": [
+      [
+       0.3328,
+       0.11,
+       0.44617142857142855,
+       0.4066666666666667
+      ]
+     ],
+     "fit": "tall"
+    }
+   ],
+   "note": "Ảnh diễn viên thay poster (chủ kênh muốn ít poster). Chữ trên màn hình là tên phim/năm phim, không phải năm chụp ảnh.",
+   "end": 819.5,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 146,
+   "start": 819.5,
+   "layout": "shots",
+   "text": "",
+   "flash": false,
+   "shots": [
+    {
+     "image": "146.jpg",
+     "row": "146",
+     "people": [
+      "Paolo Baroni"
+     ],
+     "others": [],
+     "note": "Ảnh phim",
+     "mode": "KHUNG",
+     "bounds": [
+      1216,
+      640
+     ],
+     "fx": 0.36348684210526316,
+     "fy": 0.3575,
+     "faces": [
+      [
+       0.22697368421052633,
+       0.15,
+       0.2730263157894737,
+       0.51875
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim",
+   "end": 823.0,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 147,
+   "start": 823.0,
+   "layout": "shots",
+   "text": "«Quello che sarà, sarà» — Paolo Baroni",
+   "flash": false,
+   "shots": [
+    {
+     "image": "147.jpg",
+     "row": "147",
+     "people": [
+      "Paolo Baroni"
+     ],
+     "others": [],
+     "note": "Ảnh, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Cái gì đến sẽ đến» — Paolo Baroni",
+     "mode": "KHUNG",
+     "bounds": [
+      859,
+      970
+     ],
+     "fx": 0.5306150793650793,
+     "fy": 0.27399999999999997,
+     "faces": [
+      [
+       0.27095238095238094,
+       0.09,
+       0.5193253968253968,
+       0.46
+      ]
+     ],
+     "fit": "tall"
+    }
+   ],
+   "note": "Ảnh, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Cái gì đến sẽ đến» — Paolo Baroni",
+   "end": 830.4,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 148,
+   "start": 830.4,
+   "layout": "shots",
+   "text": "",
+   "flash": false,
+   "shots": [
+    {
+     "image": "148.jpg",
+     "row": "148",
+     "people": [],
+     "others": [
+      "Bruno Vespa – chân dung"
+     ],
+     "note": "Ảnh tràn khung",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "fx": 0.5208333333333334,
+     "fy": 0.3632993512511585,
+     "faces": [
+      [
+       0.3958333333333333,
+       0.18535681186283595,
+       0.25,
+       0.4448563484708063
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh tràn khung",
+   "end": 841.3,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 149,
+   "start": 841.3,
+   "layout": "shots",
+   "text": "«Mi riconoscono per quelle particine»",
+   "flash": false,
+   "shots": [
+    {
+     "image": "149.jpg",
+     "row": "149",
+     "people": [
+      "Paolo Baroni"
+     ],
+     "others": [],
+     "note": "Ảnh, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: tháng 1/2026 · «Người ta nhận ra tôi nhờ mấy vai nhỏ ấy» · Đã bỏ « gennaio 2026 » vì ảnh không chụp năm 2026.",
+     "mode": "KHUNG",
+     "bounds": [
+      1600,
+      900
+     ],
+     "fx": 0.32,
+     "fy": 0.356,
+     "faces": [
+      [
+       0.25875,
+       0.2688888888888889,
+       0.1225,
+       0.21777777777777776
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: tháng 1/2026 · «Người ta nhận ra tôi nhờ mấy vai nhỏ ấy» · Đã bỏ « gennaio 2026 » vì ảnh không chụp năm 2026.",
+   "end": 849.3,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 150,
+   "start": 849.3,
+   "layout": "note",
+   "text": "Essere presenti con tanta discrezione è una forma rara di eleganza.",
+   "flash": false,
+   "shots": [],
+   "note": "Đồ hoạ tự dựng, không cần ảnh · Chữ: Có mặt mà kín đáo đến thế là một kiểu thanh lịch hiếm có.",
+   "graphic": "Đồ hoạ: Ghi chú người kể trên nền bê tông.",
+   "end": 856.1,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 151,
+   "start": 856.1,
+   "layout": "subscribe",
+   "text": "ISCRIVITI · Dopo i Titoli di Coda",
+   "flash": true,
+   "shots": [],
+   "note": "Đồ hoạ tự dựng, không cần ảnh · Chữ: ĐĂNG KÝ · Dopo i Titoli di Coda",
+   "graphic": "Đồ hoạ: Đồ hoạ kênh + nút ISCRIVITI.",
+   "end": 868.4,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 152,
+   "start": 868.4,
+   "layout": "shots",
+   "text": "",
+   "flash": true,
+   "shots": [
+    {
+     "image": "152.jpg",
+     "row": "152",
+     "people": [
+      "Riccardo Garrone"
+     ],
+     "others": [],
+     "note": "Ảnh tràn khung",
+     "mode": "KHUNG",
+     "bounds": [
+      1482,
+      970
+     ],
+     "fx": 0.22833333333333333,
+     "fy": 0.11213921901528014,
+     "faces": [
+      [
+       0.19333333333333333,
+       0.028862478777589132,
+       0.056666666666666664,
+       0.0865874363327674
+      ],
+      [
+       0.20444444444444446,
+       0.12224108658743633,
+       0.058888888888888886,
+       0.0899830220713073
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh tràn khung",
+   "end": 873.2,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 153,
+   "start": 873.2,
+   "layout": "shots",
+   "text": "…quella del paradiso",
+   "flash": false,
+   "shots": [
+    {
+     "image": "153.jpg",
+     "row": "153",
+     "people": [
+      "Riccardo Garrone"
+     ],
+     "others": [],
+     "note": "Ảnh (không logo) · Chữ: …cửa thiên đường",
+     "mode": "KHUNG",
+     "bounds": [
+      1360,
+      760
+     ],
+     "fx": 0.5,
+     "fy": 0.35,
+     "faces": [],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh (không logo) · Chữ: …cửa thiên đường",
+   "end": 879.1,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 154,
+   "start": 879.1,
+   "layout": "shots",
+   "text": "Riccardo Garrone",
+   "flash": false,
+   "shots": [
+    {
+     "image": "154.jpg",
+     "row": "154",
+     "people": [
+      "Riccardo Garrone"
+     ],
+     "others": [],
+     "note": "Ảnh tràn khung · Chữ: Riccardo Garrone",
+     "mode": "KHUNG",
+     "bounds": [
+      776,
+      970
+     ],
+     "fx": 0.5468750000000001,
+     "fy": 0.46666666666666673,
+     "faces": [
+      [
+       0.19791666666666669,
+       0.24333333333333335,
+       0.6979166666666667,
+       0.5583333333333333
+      ]
+     ],
+     "fit": "tall"
+    }
+   ],
+   "note": "Ảnh tràn khung · Chữ: Riccardo Garrone",
+   "end": 884.4,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 155,
+   "start": 884.4,
+   "layout": "name_card",
+   "text": "NEL RUOLO DI · GIOVANNI COVELLI · Riccardo Garrone",
+   "flash": false,
+   "shots": [],
+   "note": "Thẻ diễn viên · Chữ: TRONG VAI · GIOVANNI COVELLI · Riccardo Garrone",
+   "image": "155.jpg",
+   "people": [
+    "Riccardo Garrone"
+   ],
+   "others": [],
+   "mode": "KHUNG",
+   "bounds": [
+    1455,
+    970
+   ],
+   "crop": [
+    0.2733333333333333,
+    0.0,
+    0.7533333333333333,
+    0.91875
+   ],
+   "contain": true,
+   "name": "Riccardo Garrone",
+   "solo": true,
+   "role": "Giovanni Covelli",
+   "end": 890.9,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0,
+   "fx": 0.4045138888888889,
+   "fy": 0.37006802721088433,
+   "faces": [
+    [
+     0.07465277777777778,
+     0.16326530612244897,
+     0.6597222222222222,
+     0.5170068027210885
+    ]
+   ],
+   "fit": "cover"
+  },
+  {
+   "row": 156,
+   "start": 890.9,
+   "layout": "shots",
+   "text": "",
+   "flash": false,
+   "shots": [
+    {
+     "image": "156.jpg",
+     "row": "156",
+     "people": [
+      "Riccardo Garrone"
+     ],
+     "others": [],
+     "note": "Ảnh phim tràn khung",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "fx": 0.5880859375,
+     "fy": 0.23612847222222222,
+     "faces": [
+      [
+       0.730859375,
+       0.1284722222222222,
+       0.108203125,
+       0.19236111111111112
+      ],
+      [
+       0.6421875,
+       0.14444444444444443,
+       0.077734375,
+       0.13819444444444445
+      ],
+      [
+       0.434375,
+       0.16597222222222222,
+       0.0734375,
+       0.13055555555555556
+      ],
+      [
+       0.337109375,
+       0.2833333333333333,
+       0.0625,
+       0.1111111111111111
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim tràn khung",
+   "end": 897.2,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 157,
+   "start": 897.2,
+   "layout": "shots",
+   "text": "«E anche questo Natale... se lo semo levato dalle palle»",
+   "flash": false,
+   "shots": [
+    {
+     "image": "157.jpg",
+     "row": "157",
+     "people": [
+      "Riccardo Garrone"
+     ],
+     "others": [],
+     "note": "Ảnh phim, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Thế là Giáng sinh năm nay cũng tống khứ xong»",
+     "mode": "KHUNG",
+     "bounds": [
+      1192,
+      670
+     ],
+     "fx": 0.46749999999999997,
+     "fy": 0.2692378109452736,
+     "faces": [
+      [
+       0.3783333333333333,
+       0.1423283582089552,
+       0.17833333333333332,
+       0.317273631840796
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Thế là Giáng sinh năm nay cũng tống khứ xong»",
+   "end": 901.4,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 158,
+   "start": 901.4,
+   "layout": "shots",
+   "text": "Roma · Accademia Silvio D'Amico",
+   "flash": false,
+   "shots": [
+    {
+     "image": "158.png",
+     "row": "158",
+     "people": [
+      "Riccardo Garrone"
+     ],
+     "others": [],
+     "note": "Ảnh Garrone trẻ · Chữ: Roma · Học viện Silvio D'Amico · Cắt vào người áo trắng đứng giữa (Riccardo Garrone)",
+     "mode": "KHUNG",
+     "bounds": [
+      1146,
+      860
+     ],
+     "crop": [
+      0.23734729493891799,
+      0.0,
+      0.8219895287958116,
+      0.9930232558139535
+     ],
+     "fx": 0.48117164179104477,
+     "fy": 0.28933333333333333,
+     "faces": [
+      [
+       0.36539303482587066,
+       0.21666666666666667,
+       0.23155721393034828,
+       0.18166666666666667
+      ]
+     ],
+     "fit": "tall"
+    }
+   ],
+   "note": "Ảnh Garrone trẻ · Chữ: Roma · Học viện Silvio D'Amico · Cắt vào người áo trắng đứng giữa (Riccardo Garrone)",
+   "end": 904.9,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 159,
+   "start": 904.9,
+   "layout": "shots",
+   "text": "",
+   "flash": false,
+   "shots": [
+    {
+     "image": "159.jpg",
+     "row": "159",
+     "people": [
+      "Riccardo Garrone"
+     ],
+     "others": [],
+     "note": "Ảnh diễn viên thay poster (chủ kênh muốn ít poster). Chữ trên màn hình là tên phim/năm phim, không phải năm chụp ảnh.",
+     "mode": "KHUNG",
+     "bounds": [
+      776,
+      970
+     ],
+     "fx": 0.5468750000000001,
+     "fy": 0.46666666666666673,
+     "faces": [
+      [
+       0.19791666666666669,
+       0.24333333333333335,
+       0.6979166666666667,
+       0.5583333333333333
+      ]
+     ],
+     "fit": "tall"
+    }
+   ],
+   "note": "Ảnh diễn viên thay poster (chủ kênh muốn ít poster). Chữ trên màn hình là tên phim/năm phim, không phải năm chụp ảnh.",
+   "end": 907.8,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 160,
+   "start": 907.8,
+   "layout": "shots",
+   "text": "",
+   "flash": false,
+   "shots": [
+    {
+     "image": "160.jpg",
+     "row": "160",
+     "people": [
+      "Riccardo Garrone"
+     ],
+     "others": [],
+     "note": "Ảnh diễn viên thay poster (chủ kênh muốn ít poster). Chữ trên màn hình là tên phim/năm phim, không phải năm chụp ảnh.",
+     "mode": "KHUNG",
+     "bounds": [
+      1455,
+      970
+     ],
+     "fx": 0.46208333333333335,
+     "fy": 0.33849999999999997,
+     "faces": [
+      [
+       0.305,
+       0.15,
+       0.31416666666666665,
+       0.47125
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh diễn viên thay poster (chủ kênh muốn ít poster). Chữ trên màn hình là tên phim/năm phim, không phải năm chụp ảnh.",
+   "end": 913.3,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 161,
+   "start": 913.3,
+   "layout": "shots",
+   "text": "anni 2000",
+   "flash": false,
+   "shots": [
+    {
+     "image": "152.jpg",
+     "row": "161",
+     "people": [
+      "Riccardo Garrone"
+     ],
+     "others": [],
+     "note": "Ảnh tràn khung · Chữ: thập niên 90",
+     "mode": "KHUNG",
+     "bounds": [
+      1700,
+      970
+     ],
+     "fx": 0.22833333333333333,
+     "fy": 0.11213921901528014,
+     "faces": [
+      [
+       0.19333333333333333,
+       0.028862478777589132,
+       0.056666666666666664,
+       0.0865874363327674
+      ],
+      [
+       0.20444444444444446,
+       0.12224108658743633,
+       0.058888888888888886,
+       0.0899830220713073
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh tràn khung · Chữ: thập niên 90",
+   "end": 919.2,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 162,
+   "start": 919.2,
+   "layout": "shots",
+   "text": "Un medico in famiglia · nonno Nicola",
+   "flash": false,
+   "shots": [
+    {
+     "image": "162.png",
+     "row": "162",
+     "people": [
+      "Riccardo Garrone"
+     ],
+     "others": [],
+     "note": "Ảnh diễn viên thay poster (chủ kênh muốn ít poster). Chữ trên màn hình là tên phim/năm phim, không phải năm chụp ảnh.",
+     "mode": "KHUNG",
+     "bounds": [
+      1176,
+      970
+     ],
+     "fx": 0.5925,
+     "fy": 0.42075506072874497,
+     "faces": [
+      [
+       0.4066666666666667,
+       0.24048920377867744,
+       0.37166666666666665,
+       0.4506646423751687
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh diễn viên thay poster (chủ kênh muốn ít poster). Chữ trên màn hình là tên phim/năm phim, không phải năm chụp ảnh.",
+   "end": 922.4,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 163,
+   "start": 922.4,
+   "layout": "note",
+   "text": "Bastava la sua voce pacata per trasformare una battuta in un classico.",
+   "flash": false,
+   "shots": [],
+   "note": "Đồ hoạ tự dựng, không cần ảnh · Chữ: Chỉ cần giọng nói điềm đạm của ông là một câu thoại thành kinh điển.",
+   "graphic": "Đồ hoạ: câu người kể: chữ nghiêng Merriweather giữa nền bê tông, không ảnh",
+   "end": 927.0,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 164,
+   "start": 927.0,
+   "layout": "memoriam",
+   "text": "Riccardo Garrone · Milano, marzo 2016",
+   "flash": false,
+   "shots": [],
+   "note": "Tưởng niệm · Chữ: Riccardo Garrone · Milano, tháng 3/2016",
+   "image": "164.jpg",
+   "people": [
+    "Riccardo Garrone"
+   ],
+   "others": [],
+   "mode": "KHUNG",
+   "bounds": [
+    1617,
+    970
+   ],
+   "contain": true,
+   "name": "Riccardo Garrone",
+   "solo": true,
+   "role": "Giovanni Covelli",
+   "end": 931.9,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0,
+   "fx": 0.6013636363636363,
+   "fy": 0.17727272727272728,
+   "faces": [
+    [
+     0.6718181818181819,
+     0.14393939393939395,
+     0.0890909090909091,
+     0.1484848484848485
+    ],
+    [
+     0.44181818181818183,
+     0.06212121212121212,
+     0.17272727272727273,
+     0.2878787878787879
+    ]
+   ],
+   "fit": "cover"
+  },
+  {
+   "row": 165,
+   "start": 931.9,
+   "layout": "shots",
+   "text": "Christian De Sica ricorda…",
+   "flash": false,
+   "shots": [
+    {
+     "image": "165.jpg",
+     "row": "165",
+     "people": [
+      "Christian De Sica"
+     ],
+     "others": [],
+     "note": "Ảnh tràn khung · Chữ: Christian De Sica nhớ lại…",
+     "mode": "KHUNG",
+     "bounds": [
+      1454,
+      970
+     ],
+     "fx": 0.412109375,
+     "fy": 0.29516837481698394,
+     "faces": [
+      [
+       0.3173828125,
+       0.1815519765739385,
+       0.189453125,
+       0.2840409956076135
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh tràn khung · Chữ: Christian De Sica nhớ lại…",
+   "end": 938.9,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 166,
+   "start": 938.9,
+   "layout": "shots",
+   "text": "",
+   "flash": false,
+   "shots": [
+    {
+     "image": "156.jpg",
+     "mode": "TRAN",
+     "people": [
+      "Riccardo Garrone"
+     ],
+     "fx": 0.5880859375,
+     "fy": 0.23612847222222222,
+     "faces": [
+      [
+       0.6421875,
+       0.14444444444444443,
+       0.077734375,
+       0.13819444444444445
+      ],
+      [
+       0.434375,
+       0.16597222222222222,
+       0.0734375,
+       0.13055555555555556
+      ],
+      [
+       0.730859375,
+       0.1284722222222222,
+       0.108203125,
+       0.19236111111111112
+      ],
+      [
+       0.337109375,
+       0.2833333333333333,
+       0.0625,
+       0.1111111111111111
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim tràn khung",
+   "end": 946.7,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 167,
+   "start": 946.7,
+   "layout": "note",
+   "text": "Un ritratto tenero.",
+   "flash": false,
+   "shots": [],
+   "note": "Đồ hoạ tự dựng, không cần ảnh · Chữ: Một bức chân dung dịu dàng.",
+   "graphic": "Đồ hoạ: câu người kể: chữ nghiêng Merriweather giữa nền bê tông, không ảnh",
+   "end": 952.6,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 168,
+   "start": 952.6,
+   "layout": "shots",
+   "text": "",
+   "flash": false,
+   "shots": [
+    {
+     "image": "168.jpg",
+     "row": "168",
+     "people": [
+      "Karina Huff",
+      "Christian De Sica"
+     ],
+     "others": [],
+     "note": "Ảnh phim tràn khung",
+     "mode": "KHUNG",
+     "bounds": [
+      1700,
+      970
+     ],
+     "fx": 0.64453125,
+     "fy": 0.1272222222222222,
+     "faces": [
+      [
+       0.58828125,
+       0.04722222222222222,
+       0.1125,
+       0.2
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim tràn khung",
+   "end": 962.1,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 169,
+   "start": 962.1,
+   "layout": "name_card",
+   "text": "NEL RUOLO DI · ROBERTO COVELLI · Christian De Sica",
+   "flash": true,
+   "shots": [],
+   "note": "Thẻ diễn viên · Chữ: TRONG VAI · ROBERTO COVELLI · Christian De Sica",
+   "image": "169.jpg",
+   "people": [
+    "Christian De Sica"
+   ],
+   "others": [],
+   "mode": "KHUNG",
+   "bounds": [
+    1700,
+    850
+   ],
+   "crop": [
+    0.0,
+    0.0,
+    0.5125,
+    1.0
+   ],
+   "contain": true,
+   "name": "Christian De Sica",
+   "solo": true,
+   "role": "Roberto Covelli",
+   "end": 969.7,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0,
+   "fx": 0.508130081300813,
+   "fy": 0.36833333333333335,
+   "faces": [
+    [
+     0.35772357723577236,
+     0.245,
+     0.3008130081300813,
+     0.30833333333333335
+    ]
+   ],
+   "fit": "cover"
+  },
+  {
+   "row": 170,
+   "start": 969.7,
+   "layout": "shots",
+   "text": "2023",
+   "flash": false,
+   "shots": [
+    {
+     "image": "170.jpg",
+     "row": "170",
+     "people": [
+      "Christian De Sica"
+     ],
+     "others": [],
+     "note": "Ảnh tràn khung · Chữ: 2023",
+     "mode": "KHUNG",
+     "bounds": [
+      1700,
+      797
+     ],
+     "crop": [
+      0.18671875,
+      0.0,
+      0.8359375,
+      0.9916666666666667
+     ],
+     "fx": 0.3369434416365824,
+     "fy": 0.42890756302521005,
+     "faces": [
+      [
+       0.05535499398315283,
+       0.11428571428571428,
+       0.5631768953068592,
+       0.7865546218487395
+      ]
+     ],
+     "fit": "contain"
+    }
+   ],
+   "note": "Ảnh tràn khung · Chữ: 2023",
+   "end": 974.2,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 171,
+   "start": 974.2,
+   "layout": "shots",
+   "text": "«Questo film, Vacanze di Natale, è la mia fortuna. Con questo io svolto.»",
+   "flash": false,
+   "shots": [
+    {
+     "image": "171.jpg",
+     "row": "171",
+     "people": [
+      "Christian De Sica"
+     ],
+     "others": [],
+     "note": "Ảnh phim, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Bộ phim này, Vacanze di Natale, là vận may của tôi. Nhờ nó tôi đổi đời.»",
+     "mode": "KHUNG",
+     "bounds": [
+      1700,
+      908
+     ],
+     "fx": 0.27268145161290325,
+     "fy": 0.3784905660377359,
+     "faces": [
+      [
+       0.20262096774193547,
+       0.27358490566037735,
+       0.14012096774193547,
+       0.2622641509433962
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Bộ phim này, Vacanze di Natale, là vận may của tôi. Nhờ nó tôi đổi đời.»",
+   "end": 979.4,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 172,
+   "start": 979.4,
+   "layout": "shots",
+   "text": "FELICINO → ROBERTO COVELLI",
+   "flash": false,
+   "shots": [
+    {
+     "image": "172.jpg",
+     "row": "172",
+     "people": [
+      "Christian De Sica"
+     ],
+     "others": [],
+     "note": "Ảnh phim · Chữ: FELICINO → ROBERTO COVELLI",
+     "mode": "KHUNG",
+     "bounds": [
+      1700,
+      966
+     ],
+     "fx": 0.5,
+     "fy": 0.35,
+     "faces": [],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh phim · Chữ: FELICINO → ROBERTO COVELLI",
+   "end": 987.3,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 173,
+   "start": 987.3,
+   "layout": "shots",
+   "text": "Vittorio De Sica",
+   "flash": false,
+   "shots": [
+    {
+     "image": "173.jpg",
+     "row": "173",
+     "people": [],
+     "others": [
+      "Vittorio De Sica và Domenico Modugno – ảnh phim « Nel blu dipinto di blu » (1959)"
+     ],
+     "note": "Ảnh tràn khung · Chữ: Vittorio De Sica",
+     "mode": "KHUNG",
+     "bounds": [
+      853,
+      970
+     ],
+     "fx": 0.49746192893401014,
+     "fy": 0.38485863095238093,
+     "faces": [
+      [
+       0.6565143824027073,
+       0.20684523809523808,
+       0.15905245346869712,
+       0.13988095238095238
+      ],
+      [
+       0.1793570219966159,
+       0.43898809523809523,
+       0.17089678510998307,
+       0.15029761904761904
+      ]
+     ],
+     "fit": "tall"
+    }
+   ],
+   "note": "Ảnh tràn khung · Chữ: Vittorio De Sica",
+   "end": 995.0,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 174,
+   "start": 995.0,
+   "layout": "shots",
+   "text": "«La comicità è una cosa seria»",
+   "flash": false,
+   "shots": [
+    {
+     "image": "174.jpg",
+     "row": "174",
+     "people": [
+      "Christian De Sica"
+     ],
+     "others": [],
+     "note": "Ảnh chụp chung, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Hài là chuyện nghiêm túc»",
+     "mode": "KHUNG",
+     "bounds": [
+      1362,
+      900
+     ],
+     "fx": 0.591776798825257,
+     "fy": 0.19377777777777774,
+     "faces": [
+      [
+       0.5198237885462555,
+       0.10666666666666667,
+       0.14390602055800295,
+       0.21777777777777776
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh chụp chung, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Hài là chuyện nghiêm túc»",
+   "end": 1001.5,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 175,
+   "start": 1001.5,
+   "layout": "shots",
+   "text": "Milano · 1984",
+   "flash": false,
+   "shots": [
+    {
+     "image": "175.jpg",
+     "row": "175",
+     "people": [
+      "Christian De Sica"
+     ],
+     "others": [],
+     "note": "Ảnh tràn khung · Chữ: Milano · 1984",
+     "mode": "KHUNG",
+     "bounds": [
+      894,
+      894
+     ],
+     "fx": 0.5283333333333332,
+     "fy": 0.4193333333333333,
+     "faces": [
+      [
+       0.3583333333333333,
+       0.2833333333333333,
+       0.33999999999999997,
+       0.33999999999999997
+      ]
+     ],
+     "fit": "tall"
+    }
+   ],
+   "note": "Ảnh tràn khung · Chữ: Milano · 1984",
+   "end": 1007.3,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 176,
+   "start": 1007.3,
+   "layout": "shots",
+   "text": "",
+   "flash": false,
+   "shots": [
+    {
+     "image": "176.jpg",
+     "row": "176",
+     "people": [
+      "Christian De Sica"
+     ],
+     "others": [],
+     "note": "Ảnh chụp chung",
+     "mode": "KHUNG",
+     "bounds": [
+      978,
+      970
+     ],
+     "fx": 0.49894625922023184,
+     "fy": 0.29965462274176413,
+     "faces": [
+      [
+       0.5806111696522656,
+       0.10414452709883103,
+       0.2297154899894626,
+       0.2316684378320935
+      ],
+      [
+       0.18756585879873552,
+       0.3379383634431456,
+       0.2054794520547945,
+       0.20722635494155153
+      ]
+     ],
+     "fit": "tall"
+    }
+   ],
+   "note": "Ảnh chụp chung",
+   "end": 1012.7,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 177,
+   "start": 1012.7,
+   "layout": "counter",
+   "text": "150 iscritti",
+   "flash": false,
+   "shots": [],
+   "note": "Đồ hoạ tự dựng, không cần ảnh · Chữ: 150 hội viên",
+   "target": 150,
+   "label": "iscritti",
+   "graphic": "Đồ hoạ: con số: « 150 » đếm lên, chữ « hội viên » bên dưới",
+   "end": 1017.7,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 178,
+   "start": 1017.7,
+   "layout": "note",
+   "text": "In casa De Sica l'ironia serviva a tenere i piedi per terra.",
+   "flash": false,
+   "shots": [],
+   "note": "Đồ hoạ tự dựng, không cần ảnh · Chữ: Trong nhà De Sica, sự hài hước giúp giữ chân trên mặt đất.",
+   "graphic": "Đồ hoạ: Ghi chú người kể trên nền bê tông.",
+   "end": 1025.7,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 179,
+   "start": 1025.7,
+   "layout": "shots",
+   "text": "con Massimo Boldi · dal 1990",
+   "flash": false,
+   "shots": [
+    {
+     "image": "179.jpg",
+     "row": "179",
+     "people": [
+      "Christian De Sica"
+     ],
+     "others": [],
+     "note": "Ảnh chụp chung (ghi ai trái/phải) · Chữ: cùng Massimo Boldi · từ 1990",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "fx": 0.50375,
+     "fy": 0.39025,
+     "faces": [
+      [
+       0.55375,
+       0.27666666666666667,
+       0.11,
+       0.19555555555555557
+      ],
+      [
+       0.34375,
+       0.3333333333333333,
+       0.116875,
+       0.20777777777777778
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh chụp chung (ghi ai trái/phải) · Chữ: cùng Massimo Boldi · từ 1990",
+   "end": 1031.7,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 180,
+   "start": 1031.7,
+   "layout": "shots",
+   "text": "2000 · David speciale",
+   "flash": false,
+   "shots": [
+    {
+     "image": "180.jpg",
+     "row": "180",
+     "people": [
+      "Christian De Sica"
+     ],
+     "others": [],
+     "note": "Ảnh tràn khung · Chữ: 2000 · David đặc biệt",
+     "mode": "KHUNG",
+     "bounds": [
+      1700,
+      753
+     ],
+     "fx": 0.3358274647887324,
+     "fy": 0.44532803180914515,
+     "faces": [
+      [
+       0.2632042253521127,
+       0.31411530815109345,
+       0.14524647887323944,
+       0.32803180914512925
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh tràn khung · Chữ: 2000 · David đặc biệt",
+   "end": 1035.0,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 181,
+   "start": 1035.0,
+   "layout": "shots",
+   "text": "",
+   "flash": false,
+   "shots": [
+    {
+     "image": "181.jpg",
+     "row": "181",
+     "people": [
+      "Christian De Sica"
+     ],
+     "others": [],
+     "note": "Ảnh diễn viên thay poster (chủ kênh muốn ít poster). Chữ trên màn hình là tên phim/năm phim, không phải năm chụp ảnh.",
+     "mode": "KHUNG",
+     "bounds": [
+      1455,
+      970
+     ],
+     "fx": 0.3661111111111111,
+     "fy": 0.24699999999999997,
+     "faces": [
+      [
+       0.2644444444444444,
+       0.125,
+       0.20333333333333334,
+       0.305
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh diễn viên thay poster (chủ kênh muốn ít poster). Chữ trên màn hình là tên phim/năm phim, không phải năm chụp ảnh.",
+   "end": 1039.6,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 182,
+   "start": 1039.6,
+   "layout": "shots",
+   "text": "OGGI · ANSA, 6 novembre 2026",
+   "flash": false,
+   "shots": [
+    {
+     "image": "182.jpg",
+     "row": "182",
+     "people": [
+      "Christian De Sica"
+     ],
+     "others": [],
+     "note": "Ảnh tràn khung hôm nay · Chữ: HÔM NAY · ANSA, 6/11/2026",
+     "mode": "KHUNG",
+     "bounds": [
+      1550,
+      970
+     ],
+     "fx": 0.4880952380952381,
+     "fy": 0.28766404199475065,
+     "faces": [
+      [
+       0.37192118226600984,
+       0.13910761154855644,
+       0.23234811165845648,
+       0.37139107611548555
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh tràn khung hôm nay · Chữ: HÔM NAY · ANSA, 6/11/2026",
+   "end": 1045.0,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 183,
+   "start": 1045.0,
+   "layout": "shots",
+   "text": "«Oggi i cinepanettoni non si possono più fare, perché non si possono più dire certe cose.»",
+   "flash": false,
+   "shots": [
+    {
+     "image": "183.jpg",
+     "row": "183",
+     "people": [
+      "Christian De Sica"
+     ],
+     "others": [],
+     "note": "Ảnh, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Ngày nay không làm cinepanettone được nữa, vì không còn được nói một số điều.»",
+     "mode": "KHUNG",
+     "bounds": [
+      1550,
+      970
+     ],
+     "fx": 0.7064860426929392,
+     "fy": 0.5549212598425197,
+     "faces": [
+      [
+       0.5238095238095238,
+       0.25196850393700787,
+       0.2134646962233169,
+       0.34120734908136485
+      ],
+      [
+       0.7389162561576355,
+       0.6286089238845144,
+       0.1477832512315271,
+       0.23622047244094488
+      ],
+      [
+       0.7430213464696224,
+       0.7086614173228346,
+       0.14614121510673234,
+       0.2335958005249344
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Ngày nay không làm cinepanettone được nữa, vì không còn được nói một số điều.»",
+   "end": 1052.4,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 184,
+   "start": 1052.4,
+   "layout": "shots",
+   "text": "«Devo tutto a quei film» — Christian De Sica",
+   "flash": false,
+   "shots": [
+    {
+     "image": "184.jpg",
+     "row": "184",
+     "people": [
+      "Christian De Sica"
+     ],
+     "others": [],
+     "note": "Ảnh, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Tôi nợ những bộ phim ấy tất cả» — Christian De Sica",
+     "mode": "KHUNG",
+     "bounds": [
+      1455,
+      970
+     ],
+     "fx": 0.3661111111111111,
+     "fy": 0.24699999999999997,
+     "faces": [
+      [
+       0.2644444444444444,
+       0.125,
+       0.20333333333333334,
+       0.305
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh, Câu nói nghiêng trên ô nền đặc phía dưới ảnh · Chữ: «Tôi nợ những bộ phim ấy tất cả» — Christian De Sica",
+   "end": 1057.0,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 185,
+   "start": 1057.0,
+   "layout": "shots",
+   "text": "Roma · Cinema Adriano",
+   "flash": false,
+   "shots": [
+    {
+     "image": "185.jpg",
+     "row": "185",
+     "people": [],
+     "others": [
+      "Rạp Cinema Adriano, Roma (ảnh)"
+     ],
+     "note": "Địa danh · Chữ: Roma · Rạp Adriano",
+     "mode": "TRAN",
+     "bounds": [
+      1920,
+      1080
+     ],
+     "fx": 0.17507102272727273,
+     "fy": 0.5826704545454545,
+     "faces": [
+      [
+       0.16725852272727273,
+       0.5151515151515151,
+       0.027698863636363636,
+       0.036931818181818184
+      ],
+      [
+       0.1590909090909091,
+       0.5696022727272727,
+       0.028053977272727272,
+       0.03740530303030303
+      ],
+      [
+       0.1612215909090909,
+       0.540719696969697,
+       0.030184659090909092,
+       0.04024621212121212
+      ],
+      [
+       0.1551846590909091,
+       0.625,
+       0.024857954545454544,
+       0.03314393939393939
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Địa danh · Chữ: Roma · Rạp Adriano",
+   "end": 1065.4,
+   "push": true,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 186,
+   "start": 1065.4,
+   "layout": "shots",
+   "text": "9 percorsi",
+   "flash": true,
+   "shots": [
+    {
+     "image": "186.jpg",
+     "row": "186",
+     "people": [
+      "Christian De Sica"
+     ],
+     "others": [],
+     "note": "Ảnh tràn khung · Chữ: 9 con đường · File trên repo đã cắt sẵn đầu và vai Christian De Sica, KHÔNG dùng ảnh gốc",
+     "mode": "KHUNG",
+     "bounds": [
+      960,
+      720
+     ],
+     "fx": 0.41000000000000003,
+     "fy": 0.4742222222222222,
+     "faces": [
+      [
+       0.24666666666666667,
+       0.3,
+       0.3266666666666667,
+       0.4355555555555556
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Ảnh tràn khung · Chữ: 9 con đường · File trên repo đã cắt sẵn đầu và vai Christian De Sica, KHÔNG dùng ảnh gốc",
+   "end": 1071.3,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 187,
+   "start": 1071.3,
+   "layout": "note",
+   "text": "Una commedia resiste al tempo quando diventa parte della nostra vita.",
+   "flash": false,
+   "shots": [],
+   "note": "Đồ hoạ tự dựng, không cần ảnh · Chữ: Một bộ phim hài vượt thời gian khi nó thành một phần đời ta.",
+   "graphic": "Đồ hoạ: câu người kể: chữ nghiêng Merriweather giữa nền bê tông, không ảnh",
+   "end": 1079.8,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 188,
+   "start": 1079.8,
+   "layout": "shots",
+   "text": "In che anno l'avete visto? E con chi?",
+   "flash": false,
+   "shots": [
+    {
+     "image": "4.jpg",
+     "crop": [
+      0.007317073170731708,
+      0,
+      1,
+      1
+     ],
+     "mode": "KHUNG",
+     "people": [],
+     "fx": 0.4950859950859951,
+     "fy": 0.2096111111111111,
+     "faces": [
+      [
+       0.2113022113022113,
+       0.056666666666666664,
+       0.23095823095823095,
+       0.2088888888888889
+      ],
+      [
+       0.5798525798525799,
+       0.12555555555555556,
+       0.19901719901719903,
+       0.18
+      ],
+      [
+       0.4864864864864865,
+       0.29,
+       0.14004914004914004,
+       0.12666666666666668
+      ]
+     ],
+     "fit": "tall"
+    }
+   ],
+   "note": "Đồ hoạ tự dựng, không cần ảnh · Chữ: Bạn xem lần đầu năm nào? Đi cùng ai? · Viết trong bình luận",
+   "end": 1088.4,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": true,
+   "highlight": false,
+   "caption_at": 0
+  },
+  {
+   "row": 189,
+   "start": 1088.4,
+   "layout": "shots",
+   "text": "",
+   "flash": false,
+   "shots": [
+    {
+     "image": "53.jpg",
+     "mode": "KHUNG",
+     "people": [
+      "Guido Nicheli"
+     ],
+     "fx": 0.37,
+     "fy": 0.38475380710659896,
+     "faces": [
+      [
+       0.1983333333333333,
+       0.20803299492385788,
+       0.3433333333333333,
+       0.4418020304568528
+      ]
+     ],
+     "fit": "cover"
+    }
+   ],
+   "note": "Đồ hoạ tự dựng, không cần ảnh · Chữ: I ragazzi della 3ª C",
+   "end": 1098.475,
+   "push": false,
+   "revision": 2,
+   "location": false,
+   "title": false,
+   "highlight": false,
+   "caption_at": 0,
+   "place_x": 0.3
+  }
+ ],
+ "note": "Chủ kênh tự thêm nhạc sau, chỉ dùng voice và hiệu ứng."
+}
