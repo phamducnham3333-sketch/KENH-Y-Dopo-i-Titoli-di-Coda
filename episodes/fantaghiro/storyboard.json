@@ -1,0 +1,2820 @@
+{
+  "episode": "fantaghiro",
+  "audio": "audio_local/voice.mp3",
+  "end": 929.5151,
+  "assets_dir": ".",
+  "design": "design.json",
+  "scenes": [
+    {
+      "row": 1,
+      "id": "1a",
+      "start": 0.0,
+      "end": 1.5,
+      "layout": "shots",
+      "style": "3",
+      "text": "35 ANNI DOPO",
+      "text_at": "",
+      "note": "1a hiện 1,5 giây rồi cắt thẳng sang 1b. Để màu gốc.",
+      "shots": [
+        {
+          "image": "images/1a.jpg",
+          "people": [
+            "Alessandra Martines"
+          ]
+        }
+      ]
+    },
+    {
+      "row": 2,
+      "id": "1b",
+      "start": 1.5,
+      "end": 5.9,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/1b.avif"
+        }
+      ]
+    },
+    {
+      "row": 3,
+      "id": "2",
+      "start": 5.9,
+      "end": 10.0,
+      "layout": "split",
+      "style": "1",
+      "text": "Che fine ha fatto Fantaghirò?",
+      "text_at": "",
+      "note": "Kiểu mở đầu A3: 2.jpg như ảnh in đặt nghiêng góc trái, câu hỏi bên dưới, 1b bên phải. Để màu gốc.",
+      "shots": [
+        {
+          "image": "images/2.jpg"
+        },
+        {
+          "image": "images/1b.avif"
+        }
+      ]
+    },
+    {
+      "row": 4,
+      "id": "3",
+      "start": 10.0,
+      "end": 16.0,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/27b.jpg"
+        }
+      ]
+    },
+    {
+      "row": 5,
+      "id": "4a",
+      "start": 16.0,
+      "end": 20.9,
+      "layout": "shots",
+      "style": "Video",
+      "text": "",
+      "text_at": "",
+      "note": "Chạy 4.mp4 trước (tắt tiếng gốc), hết video cắt sang 4.jpg đến hết cảnh.",
+      "shots": [
+        {
+          "image": "images/4.mp4",
+          "mute": true
+        }
+      ]
+    },
+    {
+      "row": 6,
+      "id": "4b",
+      "start": 20.9,
+      "end": 23.5,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/4.jpg"
+        }
+      ]
+    },
+    {
+      "row": 7,
+      "id": "5",
+      "start": 23.5,
+      "end": 26.2,
+      "layout": "shots",
+      "style": "3",
+      "text": "Quale strada ha preso?",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/5.png"
+        }
+      ]
+    },
+    {
+      "row": 8,
+      "id": "6a",
+      "start": 26.2,
+      "end": 30.7,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/6a.png"
+        }
+      ]
+    },
+    {
+      "row": 9,
+      "id": "6b",
+      "start": 30.7,
+      "end": 35.7,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/6b.jpg"
+        }
+      ]
+    },
+    {
+      "row": 10,
+      "id": "7",
+      "start": 35.7,
+      "end": 40.3,
+      "layout": "portrait_text",
+      "style": "8/9",
+      "text": "«Come attore mi sentivo molto \"cane\".» — Kim Rossi Stuart",
+      "text_at": "",
+      "note": "Cắt trước 7.jpg: x0,y0,x1,y1 = 0.04,0.02,0.96,0.96",
+      "image": "images/7.jpg"
+    },
+    {
+      "row": 11,
+      "id": "8",
+      "start": 40.3,
+      "end": 45.7,
+      "layout": "portrait_text",
+      "style": "2",
+      "text": "NEL RUOLO DI · ROMUALDO · Kim Rossi Stuart",
+      "text_at": "",
+      "note": "",
+      "image": "images/8.png"
+    },
+    {
+      "row": 12,
+      "id": "9",
+      "start": 45.7,
+      "end": 48.8,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/9.jpg"
+        }
+      ]
+    },
+    {
+      "row": 13,
+      "id": "10",
+      "start": 48.8,
+      "end": 55.4,
+      "layout": "counter",
+      "style": "10",
+      "text": "Più di 6,5 MILIONI di spettatori · 22 dicembre 1991",
+      "text_at": "",
+      "note": "",
+      "shots": [],
+      "target": 6.5,
+      "label": "Più di 6,5 MILIONI di spettatori · 22 dicembre 1991"
+    },
+    {
+      "row": 14,
+      "id": "11",
+      "start": 55.4,
+      "end": 57.6,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/11.png"
+        }
+      ]
+    },
+    {
+      "row": 15,
+      "id": "12a",
+      "start": 57.6,
+      "end": 60.9,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/12a.jpg"
+        }
+      ]
+    },
+    {
+      "row": 16,
+      "id": "12b",
+      "start": 60.9,
+      "end": 67.2,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/12b.webp"
+        }
+      ]
+    },
+    {
+      "row": 17,
+      "id": "13",
+      "start": 67.2,
+      "end": 71.9,
+      "layout": "shots",
+      "style": "3",
+      "text": "Alessandro D'Alatri",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/13.jpg"
+        }
+      ]
+    },
+    {
+      "row": 18,
+      "id": "14a",
+      "start": 71.9,
+      "end": 75.5,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/14a.jpg"
+        }
+      ]
+    },
+    {
+      "row": 19,
+      "id": "14b",
+      "start": 75.5,
+      "end": 80.6,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/14b.jpg"
+        }
+      ]
+    },
+    {
+      "row": 20,
+      "id": "15",
+      "start": 80.6,
+      "end": 86.7,
+      "layout": "note",
+      "style": "12",
+      "text": "17 ottobre 2005",
+      "text_at": "",
+      "note": ""
+    },
+    {
+      "row": 21,
+      "id": "16",
+      "start": 86.7,
+      "end": 91.8,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/16.jpg"
+        }
+      ]
+    },
+    {
+      "row": 22,
+      "id": "17",
+      "start": 91.8,
+      "end": 96.5,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/17.jpg"
+        }
+      ]
+    },
+    {
+      "row": 23,
+      "id": "18",
+      "start": 96.5,
+      "end": 101.5,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/18.jpg"
+        }
+      ]
+    },
+    {
+      "row": 24,
+      "id": "19a",
+      "start": 101.5,
+      "end": 106.3,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/19a.jpg"
+        }
+      ]
+    },
+    {
+      "row": 25,
+      "id": "19b",
+      "start": 106.3,
+      "end": 109.5,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/19b.jpg"
+        }
+      ]
+    },
+    {
+      "row": 26,
+      "id": "20",
+      "start": 109.5,
+      "end": 112.9,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/20.jpg"
+        }
+      ]
+    },
+    {
+      "row": 27,
+      "id": "21",
+      "start": 112.9,
+      "end": 121.1,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "Không dùng 21a.jpg (có trẻ em).",
+      "shots": [
+        {
+          "image": "images/21b.webp"
+        }
+      ]
+    },
+    {
+      "row": 28,
+      "id": "22",
+      "start": 121.1,
+      "end": 123.1,
+      "layout": "portrait_text",
+      "style": "4",
+      "text": "OGGI · 57 anni",
+      "text_at": "",
+      "note": "",
+      "image": "images/22.webp"
+    },
+    {
+      "row": 29,
+      "id": "23",
+      "start": 123.1,
+      "end": 127.3,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/23.jpg"
+        }
+      ]
+    },
+    {
+      "row": 30,
+      "id": "24",
+      "start": 127.3,
+      "end": 132.7,
+      "layout": "shots",
+      "style": "3",
+      "text": "IL PRINCIPE DI SALINA · Il Gattopardo · 2025",
+      "text_at": "",
+      "note": "Người đàn ông đứng trước.",
+      "shots": [
+        {
+          "image": "images/24.jpg"
+        }
+      ]
+    },
+    {
+      "row": 31,
+      "id": "25",
+      "start": 132.7,
+      "end": 138.7,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/25.webp"
+        }
+      ]
+    },
+    {
+      "row": 32,
+      "id": "26",
+      "start": 138.7,
+      "end": 142.2,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/26.jpg"
+        }
+      ]
+    },
+    {
+      "row": 33,
+      "id": "27",
+      "start": 142.2,
+      "end": 148.3,
+      "layout": "split",
+      "style": "6",
+      "text": "",
+      "text_at": "",
+      "note": "Cắt trước 27.jpg: x0,y0,x1,y1 = 0.28,0,0.78,1",
+      "shots": [
+        {
+          "image": "images/27a.jpg"
+        },
+        {
+          "image": "images/27.jpg"
+        }
+      ]
+    },
+    {
+      "row": 34,
+      "id": "28",
+      "start": 148.3,
+      "end": 154.4,
+      "layout": "note",
+      "style": "12",
+      "text": "ISCRIVETEVI · Dopo i Titoli di Coda",
+      "text_at": "",
+      "note": ""
+    },
+    {
+      "row": 35,
+      "id": "29",
+      "start": 154.4,
+      "end": 162.1,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/29.jpg"
+        }
+      ]
+    },
+    {
+      "row": 36,
+      "id": "30",
+      "start": 162.1,
+      "end": 170.5,
+      "layout": "portrait_text",
+      "style": "2",
+      "text": "NEL RUOLO DI · STREGA BIANCA · Ángela Molina",
+      "text_at": "",
+      "note": "",
+      "image": "images/30.png"
+    },
+    {
+      "row": 37,
+      "id": "31",
+      "start": 170.5,
+      "end": 176.0,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/31.webp"
+        }
+      ]
+    },
+    {
+      "row": 38,
+      "id": "32",
+      "start": 176.0,
+      "end": 180.9,
+      "layout": "split",
+      "style": "5",
+      "text": "Ángela Molina / Carole Bouquet · 1977",
+      "text_at": "",
+      "note": "Cắt trước 32a.jpg: x0,y0,x1,y1 = 0.035,0,0.965,1",
+      "shots": [
+        {
+          "image": "images/32a.jpg"
+        },
+        {
+          "image": "images/32b.jpg"
+        }
+      ]
+    },
+    {
+      "row": 39,
+      "id": "33",
+      "start": 180.9,
+      "end": 183.4,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/33.jpg"
+        }
+      ]
+    },
+    {
+      "row": 40,
+      "id": "34",
+      "start": 183.4,
+      "end": 190.8,
+      "layout": "split",
+      "style": "5",
+      "text": "STREGA BIANCA / CAVALIERE BIANCO",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/34a.png"
+        },
+        {
+          "image": "images/34b.png"
+        }
+      ]
+    },
+    {
+      "row": 41,
+      "id": "35a",
+      "start": 190.8,
+      "end": 197.8,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/35a.avif"
+        }
+      ]
+    },
+    {
+      "row": 42,
+      "id": "35b",
+      "start": 197.8,
+      "end": 201.1,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/35b.jpg"
+        }
+      ]
+    },
+    {
+      "row": 43,
+      "id": "36",
+      "start": 201.1,
+      "end": 206.1,
+      "layout": "timeline",
+      "style": "11",
+      "text": "dicembre 1991 → marzo 1992",
+      "text_at": "",
+      "note": ""
+    },
+    {
+      "row": 44,
+      "id": "37",
+      "start": 206.1,
+      "end": 212.1,
+      "layout": "portrait_text",
+      "style": "13",
+      "text": "Antonio Molina",
+      "text_at": "",
+      "note": "Tưởng niệm: tên, không ghi năm. · Ảnh đen trắng từ đầu cảnh",
+      "image": "images/37.jpg",
+      "grayscale": true
+    },
+    {
+      "row": 45,
+      "id": "38",
+      "start": 212.1,
+      "end": 218.5,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/38.webp"
+        }
+      ]
+    },
+    {
+      "row": 46,
+      "id": "39",
+      "start": 218.5,
+      "end": 222.9,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/39.jpg"
+        }
+      ]
+    },
+    {
+      "row": 47,
+      "id": "40",
+      "start": 222.9,
+      "end": 225.1,
+      "layout": "shots",
+      "style": "3",
+      "text": "Jorge Silva Melo",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/40.jpg"
+        }
+      ]
+    },
+    {
+      "row": 48,
+      "id": "41",
+      "start": 225.1,
+      "end": 230.0,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/41.avif"
+        }
+      ]
+    },
+    {
+      "row": 49,
+      "id": "42",
+      "start": 230.0,
+      "end": 235.3,
+      "layout": "shots",
+      "style": "4c",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/42.webp"
+        }
+      ]
+    },
+    {
+      "row": 50,
+      "id": "43",
+      "start": 235.3,
+      "end": 241.3,
+      "layout": "note",
+      "style": "12",
+      "text": "«Quando senti che ti viene da piangere, metti un film.» — Jorge Silva Melo",
+      "text_at": "",
+      "note": ""
+    },
+    {
+      "row": 51,
+      "id": "44",
+      "start": 241.3,
+      "end": 246.7,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/44.jpg"
+        }
+      ]
+    },
+    {
+      "row": 52,
+      "id": "45",
+      "start": 246.7,
+      "end": 251.6,
+      "layout": "shots",
+      "style": "3",
+      "text": "OGGI · 71 anni",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/45.avif"
+        }
+      ]
+    },
+    {
+      "row": 53,
+      "id": "46a",
+      "start": 251.6,
+      "end": 257.7,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/46a.jpg"
+        }
+      ]
+    },
+    {
+      "row": 54,
+      "id": "46b",
+      "start": 257.7,
+      "end": 262.3,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/46b.jpg"
+        }
+      ]
+    },
+    {
+      "row": 55,
+      "id": "47",
+      "start": 262.3,
+      "end": 269.5,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/47.jpg"
+        }
+      ]
+    },
+    {
+      "row": 56,
+      "id": "48",
+      "start": 269.5,
+      "end": 275.6,
+      "layout": "note",
+      "style": "12",
+      "text": "Ángela Molina è stata salvata dal cinema.",
+      "text_at": "",
+      "note": ""
+    },
+    {
+      "row": 57,
+      "id": "49",
+      "start": 275.6,
+      "end": 281.1,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/49.jpg"
+        }
+      ]
+    },
+    {
+      "row": 58,
+      "id": "50",
+      "start": 281.1,
+      "end": 286.6,
+      "layout": "shots",
+      "style": "3",
+      "text": "Belve · Rai 2 · 21 aprile 2026",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/50.jpg"
+        }
+      ]
+    },
+    {
+      "row": 59,
+      "id": "51",
+      "start": 286.6,
+      "end": 291.6,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/51.jpg"
+        }
+      ]
+    },
+    {
+      "row": 60,
+      "id": "52a",
+      "start": 291.6,
+      "end": 296.2,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "Tên Brigitte Nielsen luôn ở dưới câu nói. Chữ chỉ hiện trên ảnh 52b, KHÔNG trên ảnh Stallone.",
+      "shots": [
+        {
+          "image": "images/52a.jpg"
+        }
+      ]
+    },
+    {
+      "row": 61,
+      "id": "52b",
+      "start": 296.2,
+      "end": 303.0,
+      "layout": "quote",
+      "style": "7",
+      "text": "«Mi ha fatto entrare nella black list di Hollywood.» — Brigitte Nielsen",
+      "text_at": "",
+      "note": "",
+      "image": "images/52b.jpg"
+    },
+    {
+      "row": 62,
+      "id": "53",
+      "start": 303.0,
+      "end": 308.4,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/53.jpg"
+        }
+      ]
+    },
+    {
+      "row": 63,
+      "id": "54",
+      "start": 308.4,
+      "end": 310.5,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/54.jpg"
+        }
+      ]
+    },
+    {
+      "row": 64,
+      "id": "55a",
+      "start": 310.5,
+      "end": 314.6,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/55a.jpg"
+        }
+      ]
+    },
+    {
+      "row": 65,
+      "id": "55b",
+      "start": 314.6,
+      "end": 318.6,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/55b.jpg"
+        }
+      ]
+    },
+    {
+      "row": 66,
+      "id": "56",
+      "start": 318.6,
+      "end": 323.3,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "Cắt trước 56.jpg: x0,y0,x1,y1 = 0.03,0,0.97,1",
+      "shots": [
+        {
+          "image": "images/56.jpg"
+        }
+      ]
+    },
+    {
+      "row": 67,
+      "id": "57",
+      "start": 323.3,
+      "end": 327.0,
+      "layout": "portrait_text",
+      "style": "2",
+      "text": "NEL RUOLO DI · STREGA NERA · Brigitte Nielsen",
+      "text_at": "",
+      "note": "",
+      "image": "images/57.webp"
+    },
+    {
+      "row": 68,
+      "id": "58",
+      "start": 327.0,
+      "end": 331.6,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/58.jpg"
+        }
+      ]
+    },
+    {
+      "row": 69,
+      "id": "59",
+      "start": 331.6,
+      "end": 335.8,
+      "layout": "shots",
+      "style": "3",
+      "text": "Voce italiana: Aurora Cancian",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/59.webp"
+        }
+      ]
+    },
+    {
+      "row": 70,
+      "id": "60",
+      "start": 335.8,
+      "end": 342.1,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/59.jpg"
+        }
+      ]
+    },
+    {
+      "row": 71,
+      "id": "61",
+      "start": 342.1,
+      "end": 347.0,
+      "layout": "shots",
+      "style": "3",
+      "text": "OGGI · 63 anni",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/61.webp"
+        }
+      ]
+    },
+    {
+      "row": 72,
+      "id": "62",
+      "start": 347.0,
+      "end": 351.1,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/62.webp"
+        }
+      ]
+    },
+    {
+      "row": 73,
+      "id": "63",
+      "start": 351.1,
+      "end": 356.9,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/63.webp"
+        }
+      ]
+    },
+    {
+      "row": 74,
+      "id": "64",
+      "start": 356.9,
+      "end": 363.3,
+      "layout": "note",
+      "style": "12",
+      "text": "Fuori dalla fiaba, è lei a chiedere di tornare.",
+      "text_at": "",
+      "note": ""
+    },
+    {
+      "row": 75,
+      "id": "65a",
+      "start": 363.3,
+      "end": 367.6,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/65a.png"
+        }
+      ]
+    },
+    {
+      "row": 76,
+      "id": "65b",
+      "start": 367.6,
+      "end": 372.6,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/65b.jpg"
+        }
+      ]
+    },
+    {
+      "row": 77,
+      "id": "66a",
+      "start": 372.6,
+      "end": 376.9,
+      "layout": "portrait_text",
+      "style": "2",
+      "text": "NEL RUOLO DI · IL RE · Mario Adorf",
+      "text_at": "",
+      "note": "Thẻ vai dùng 66a, rồi 66b phủ kín.",
+      "image": "images/66a.png"
+    },
+    {
+      "row": 78,
+      "id": "66b",
+      "start": 376.9,
+      "end": 381.5,
+      "layout": "shots",
+      "style": "14",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/66b.jpg"
+        }
+      ]
+    },
+    {
+      "row": 79,
+      "id": "67",
+      "start": 381.5,
+      "end": 385.5,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/67.jpg"
+        }
+      ]
+    },
+    {
+      "row": 80,
+      "id": "68",
+      "start": 385.5,
+      "end": 391.8,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/68.jpg"
+        }
+      ]
+    },
+    {
+      "row": 81,
+      "id": "69",
+      "start": 391.8,
+      "end": 394.8,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/69.webp"
+        }
+      ]
+    },
+    {
+      "row": 82,
+      "id": "70",
+      "start": 394.8,
+      "end": 402.8,
+      "layout": "map",
+      "style": "15",
+      "text": "Calabria ↔ Mayen",
+      "text_at": "",
+      "note": ""
+    },
+    {
+      "row": 83,
+      "id": "71a",
+      "start": 402.8,
+      "end": 407.0,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "Cắt trước 71a.jpg: x0,y0,x1,y1 = 0,0,1,0.91",
+      "shots": [
+        {
+          "image": "images/71a.jpg"
+        }
+      ]
+    },
+    {
+      "row": 84,
+      "id": "71b",
+      "start": 407.0,
+      "end": 411.2,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/71b.jpeg"
+        }
+      ]
+    },
+    {
+      "row": 85,
+      "id": "72",
+      "start": 411.2,
+      "end": 417.1,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/72.jpg"
+        }
+      ]
+    },
+    {
+      "row": 86,
+      "id": "73",
+      "start": 417.1,
+      "end": 423.0,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/73.webp"
+        }
+      ]
+    },
+    {
+      "row": 87,
+      "id": "74",
+      "start": 423.0,
+      "end": 429.6,
+      "layout": "note",
+      "style": "12",
+      "text": "Tre sorelle. E un fratello.",
+      "text_at": "",
+      "note": ""
+    },
+    {
+      "row": 88,
+      "id": "75",
+      "start": 429.6,
+      "end": 433.2,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/75.jpg"
+        }
+      ]
+    },
+    {
+      "row": 89,
+      "id": "76",
+      "start": 433.2,
+      "end": 438.7,
+      "layout": "portrait_text",
+      "style": "4",
+      "text": "Quindici anni dopo",
+      "text_at": "",
+      "note": "",
+      "image": "images/76.jpg"
+    },
+    {
+      "row": 90,
+      "id": "77",
+      "start": 438.7,
+      "end": 443.6,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/77.jpg"
+        }
+      ]
+    },
+    {
+      "row": 91,
+      "id": "78",
+      "start": 443.6,
+      "end": 446.6,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/78.jpg"
+        }
+      ]
+    },
+    {
+      "row": 92,
+      "id": "79",
+      "start": 446.6,
+      "end": 452.0,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/79.jpg"
+        }
+      ]
+    },
+    {
+      "row": 93,
+      "id": "80a",
+      "start": 452.0,
+      "end": 456.0,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/80a.jpg"
+        }
+      ]
+    },
+    {
+      "row": 94,
+      "id": "80b",
+      "start": 456.0,
+      "end": 460.6,
+      "layout": "quote",
+      "style": "7",
+      "text": "«Più volevo diventare italiano, più mi accorgevo di quanto fossi tedesco.» — Mario Adorf",
+      "text_at": "07:36.0",
+      "note": "",
+      "image": "images/80b.webp"
+    },
+    {
+      "row": 95,
+      "id": "81",
+      "start": 460.6,
+      "end": 467.4,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/81.webp"
+        }
+      ]
+    },
+    {
+      "row": 96,
+      "id": "82",
+      "start": 467.4,
+      "end": 475.7,
+      "layout": "shots",
+      "style": "14",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/82.jpg"
+        }
+      ]
+    },
+    {
+      "row": 97,
+      "id": "83",
+      "start": 475.7,
+      "end": 482.4,
+      "layout": "portrait_text",
+      "style": "13",
+      "text": "Mario Adorf · 1930 – 2026",
+      "text_at": "",
+      "note": "Ảnh đen trắng từ đầu cảnh",
+      "image": "images/83.jpg",
+      "grayscale": true
+    },
+    {
+      "row": 98,
+      "id": "84",
+      "start": 482.4,
+      "end": 491.3,
+      "layout": "note",
+      "style": "12",
+      "text": "Nella vita, tre sorelle avevano un fratello.",
+      "text_at": "",
+      "note": ""
+    },
+    {
+      "row": 99,
+      "id": "85",
+      "start": 491.3,
+      "end": 497.3,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/85.jpg"
+        }
+      ]
+    },
+    {
+      "row": 100,
+      "id": "86",
+      "start": 497.3,
+      "end": 504.1,
+      "layout": "portrait_text",
+      "style": "2",
+      "text": "NEL RUOLO DI · CAROLINA · Kateřina Brožová",
+      "text_at": "",
+      "note": "Người trong thẻ là Kateřina Brožová: người tóc vàng.",
+      "image": "images/86.jpg"
+    },
+    {
+      "row": 101,
+      "id": "87",
+      "start": 504.1,
+      "end": 507.4,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/87.jpg"
+        }
+      ]
+    },
+    {
+      "row": 102,
+      "id": "88",
+      "start": 507.4,
+      "end": 510.4,
+      "layout": "split",
+      "style": "5",
+      "text": "BOUZOV / PERNŠTEJN",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/88a.jpg"
+        },
+        {
+          "image": "images/88b.jpg"
+        }
+      ]
+    },
+    {
+      "row": 103,
+      "id": "89",
+      "start": 510.4,
+      "end": 514.6,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/89.png"
+        }
+      ]
+    },
+    {
+      "row": 104,
+      "id": "90",
+      "start": 514.6,
+      "end": 519.7,
+      "layout": "shots",
+      "style": "4c",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/90.jpg"
+        }
+      ]
+    },
+    {
+      "row": 105,
+      "id": "91",
+      "start": 519.7,
+      "end": 525.9,
+      "layout": "portrait_text",
+      "style": "8/9",
+      "text": "«Ho dovuto dimostrare quanto valevo.» — Kateřina Brožová",
+      "text_at": "",
+      "note": "",
+      "image": "images/91.jpg"
+    },
+    {
+      "row": 106,
+      "id": "92",
+      "start": 525.9,
+      "end": 530.1,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/92.jpeg"
+        }
+      ]
+    },
+    {
+      "row": 107,
+      "id": "93",
+      "start": 530.1,
+      "end": 535.1,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/93.jpg"
+        }
+      ]
+    },
+    {
+      "row": 108,
+      "id": "94a",
+      "start": 535.1,
+      "end": 539.2,
+      "layout": "portrait_text",
+      "style": "4",
+      "text": "OGGI · 58 anni",
+      "text_at": "",
+      "note": "",
+      "image": "images/94a.jpg"
+    },
+    {
+      "row": 109,
+      "id": "94b",
+      "start": 539.2,
+      "end": 543.7,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/94b.jpg"
+        }
+      ]
+    },
+    {
+      "row": 110,
+      "id": "95",
+      "start": 543.7,
+      "end": 546.8,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/95.jpg"
+        }
+      ]
+    },
+    {
+      "row": 111,
+      "id": "96a",
+      "start": 546.8,
+      "end": 550.7,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/96a.jpg"
+        }
+      ]
+    },
+    {
+      "row": 112,
+      "id": "96b",
+      "start": 550.7,
+      "end": 555.0,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/96b.jpg"
+        }
+      ]
+    },
+    {
+      "row": 113,
+      "id": "97",
+      "start": 555.0,
+      "end": 562.0,
+      "layout": "note",
+      "style": "12",
+      "text": "Ma per Natale è tornata a cantare in città.",
+      "text_at": "",
+      "note": ""
+    },
+    {
+      "row": 114,
+      "id": "98",
+      "start": 562.0,
+      "end": 568.3,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/98.jpg"
+        }
+      ]
+    },
+    {
+      "row": 115,
+      "id": "99",
+      "start": 568.3,
+      "end": 575.3,
+      "layout": "shots",
+      "style": "3",
+      "text": "1962",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/99.jpg"
+        }
+      ]
+    },
+    {
+      "row": 116,
+      "id": "100",
+      "start": 575.3,
+      "end": 581.1,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/100.jpg"
+        }
+      ]
+    },
+    {
+      "row": 117,
+      "id": "101",
+      "start": 581.1,
+      "end": 588.2,
+      "layout": "map",
+      "style": "15",
+      "text": "Svizzera → Parigi → Roma",
+      "text_at": "",
+      "note": ""
+    },
+    {
+      "row": 118,
+      "id": "102",
+      "start": 588.2,
+      "end": 592.5,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "Cắt lấy đầu và vai. · Cắt trước 113.jpg: x0,y0,x1,y1 = 0.3,0.15,0.95,0.75",
+      "shots": [
+        {
+          "image": "images/113.jpg"
+        }
+      ]
+    },
+    {
+      "row": 119,
+      "id": "103",
+      "start": 592.5,
+      "end": 596.7,
+      "layout": "shots",
+      "style": "4c",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/103.jpg"
+        }
+      ]
+    },
+    {
+      "row": 120,
+      "id": "104",
+      "start": 596.7,
+      "end": 602.3,
+      "layout": "portrait_text",
+      "style": "2",
+      "text": "NEL RUOLO DI · XELLESIA · Ursula Andress",
+      "text_at": "",
+      "note": "",
+      "image": "images/104.jpg"
+    },
+    {
+      "row": 121,
+      "id": "105",
+      "start": 602.3,
+      "end": 606.5,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/105.jpg"
+        }
+      ]
+    },
+    {
+      "row": 122,
+      "id": "106",
+      "start": 606.5,
+      "end": 611.4,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/106.webp"
+        }
+      ]
+    },
+    {
+      "row": 123,
+      "id": "107",
+      "start": 611.4,
+      "end": 617.0,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "Không ghi chữ, không ghi OGGI.",
+      "shots": [
+        {
+          "image": "images/107.avif"
+        }
+      ]
+    },
+    {
+      "row": 124,
+      "id": "108",
+      "start": 617.0,
+      "end": 620.3,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/108.jpg"
+        }
+      ]
+    },
+    {
+      "row": 125,
+      "id": "109",
+      "start": 620.3,
+      "end": 626.5,
+      "layout": "counter",
+      "style": "10",
+      "text": "circa 18 MILIONI di franchi svizzeri · la denuncia",
+      "text_at": "",
+      "note": "",
+      "shots": [],
+      "target": 18,
+      "label": "circa 18 MILIONI di franchi svizzeri · la denuncia"
+    },
+    {
+      "row": 126,
+      "id": "110",
+      "start": 626.5,
+      "end": 633.9,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/110.jpg"
+        }
+      ]
+    },
+    {
+      "row": 127,
+      "id": "111",
+      "start": 633.9,
+      "end": 636.5,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "112a giữ liền sang đầu cảnh 112.",
+      "shots": [
+        {
+          "image": "images/112a.avif"
+        }
+      ]
+    },
+    {
+      "row": 128,
+      "id": "112a",
+      "start": 636.5,
+      "end": 639.9,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "112a tiếp từ cảnh 111, cắt sang 112b cùng lúc câu nói hiện.",
+      "shots": [
+        {
+          "image": "images/112a.avif"
+        }
+      ]
+    },
+    {
+      "row": 129,
+      "id": "112b",
+      "start": 639.9,
+      "end": 646.8,
+      "layout": "quote",
+      "style": "7",
+      "text": "«…recuperare ciò che era già mio.» — Ursula Andress",
+      "text_at": "",
+      "note": "",
+      "image": "images/112b.jpg"
+    },
+    {
+      "row": 130,
+      "id": "113",
+      "start": 646.8,
+      "end": 653.9,
+      "layout": "portrait_text",
+      "style": "8/9",
+      "text": "A novanta la sta ancora difendendo.",
+      "text_at": "",
+      "note": "Ảnh bên phải, câu người kể bên trái.",
+      "image": "images/102.jpg"
+    },
+    {
+      "row": 131,
+      "id": "114a",
+      "start": 653.9,
+      "end": 658.0,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/114a.jpg"
+        }
+      ]
+    },
+    {
+      "row": 132,
+      "id": "114b",
+      "start": 658.0,
+      "end": 663.3,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/114b.jpg"
+        }
+      ]
+    },
+    {
+      "row": 133,
+      "id": "115",
+      "start": 663.3,
+      "end": 670.8,
+      "layout": "portrait_text",
+      "style": "2",
+      "text": "NEL RUOLO DI · TARABAS · Nicholas Rogers",
+      "text_at": "",
+      "note": "",
+      "image": "images/115.jpg"
+    },
+    {
+      "row": 134,
+      "id": "116",
+      "start": 670.8,
+      "end": 674.4,
+      "layout": "shots",
+      "style": "3",
+      "text": "Voce italiana: Francesco Prando",
+      "text_at": "",
+      "note": "Cắt trước 116.webp: x0,y0,x1,y1 = 0.025,0.012,0.975,1",
+      "shots": [
+        {
+          "image": "images/116.webp"
+        }
+      ]
+    },
+    {
+      "row": 135,
+      "id": "117a",
+      "start": 674.4,
+      "end": 679.1,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/117a.jpg"
+        }
+      ]
+    },
+    {
+      "row": 136,
+      "id": "117b",
+      "start": 679.1,
+      "end": 682.6,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/117b.png"
+        }
+      ]
+    },
+    {
+      "row": 137,
+      "id": "118",
+      "start": 682.6,
+      "end": 687.2,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/118.jpg"
+        }
+      ]
+    },
+    {
+      "row": 138,
+      "id": "119",
+      "start": 687.2,
+      "end": 689.8,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/119.jpg"
+        }
+      ]
+    },
+    {
+      "row": 139,
+      "id": "120a",
+      "start": 689.8,
+      "end": 693.3,
+      "layout": "shots",
+      "style": "3",
+      "text": "IL GENERALE · Jean-Pierre Cassel",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/120a.png"
+        }
+      ]
+    },
+    {
+      "row": 140,
+      "id": "120b",
+      "start": 693.3,
+      "end": 696.4,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/120b.jpg"
+        }
+      ]
+    },
+    {
+      "row": 141,
+      "id": "121",
+      "start": 696.4,
+      "end": 698.5,
+      "layout": "portrait_text",
+      "style": "13",
+      "text": "Jean-Pierre Cassel · 1932 – 2007",
+      "text_at": "",
+      "note": "Ảnh đen trắng từ đầu cảnh",
+      "image": "images/121.webp",
+      "grayscale": true
+    },
+    {
+      "row": 142,
+      "id": "122",
+      "start": 698.5,
+      "end": 701.5,
+      "layout": "shots",
+      "style": "3",
+      "text": "DARKEN · Horst Buchholz",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/122.jpg"
+        }
+      ]
+    },
+    {
+      "row": 143,
+      "id": "123",
+      "start": 701.5,
+      "end": 705.5,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/123.jpg"
+        }
+      ]
+    },
+    {
+      "row": 144,
+      "id": "124",
+      "start": 705.5,
+      "end": 708.1,
+      "layout": "portrait_text",
+      "style": "13",
+      "text": "Horst Buchholz · 1933 – 2003",
+      "text_at": "",
+      "note": "Ảnh đen trắng từ đầu cảnh",
+      "image": "images/124.jpg",
+      "grayscale": true
+    },
+    {
+      "row": 145,
+      "id": "125",
+      "start": 708.1,
+      "end": 712.7,
+      "layout": "shots",
+      "style": "3",
+      "text": "SENZANOME · Remo Girone",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/125.jpg"
+        }
+      ]
+    },
+    {
+      "row": 146,
+      "id": "126",
+      "start": 712.7,
+      "end": 717.6,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/126.jpg"
+        }
+      ]
+    },
+    {
+      "row": 147,
+      "id": "127",
+      "start": 717.6,
+      "end": 720.8,
+      "layout": "portrait_text",
+      "style": "13",
+      "text": "Remo Girone · 1948 – 2025",
+      "text_at": "",
+      "note": "Ảnh đen trắng từ đầu cảnh",
+      "image": "images/127.jpg",
+      "grayscale": true
+    },
+    {
+      "row": 148,
+      "id": "128",
+      "start": 720.8,
+      "end": 725.0,
+      "layout": "shots",
+      "style": "3",
+      "text": "IVALDO · Tomáš Valík",
+      "text_at": "",
+      "note": "Cắt trước 128.jpg: x0,y0,x1,y1 = 0.055,0.055,0.945,0.945",
+      "shots": [
+        {
+          "image": "images/128.jpg"
+        }
+      ]
+    },
+    {
+      "row": 149,
+      "id": "129",
+      "start": 725.0,
+      "end": 728.1,
+      "layout": "portrait_text",
+      "style": "13",
+      "text": "Tomáš Valík · 1964 – 2016",
+      "text_at": "",
+      "note": "Tưởng niệm, đen trắng. Chỉ lấy đầu và vai, không để lọt người phụ nữ và băng rôn phía sau. · Cắt trước 129moi.jpg: x0,y0,x1,y1 = 0.297,0.055,0.819,0.53 · Ảnh đen trắng từ đầu cảnh",
+      "image": "images/129moi.jpg",
+      "grayscale": true
+    },
+    {
+      "row": 150,
+      "id": "130",
+      "start": 728.1,
+      "end": 734.4,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/130.jpg"
+        }
+      ]
+    },
+    {
+      "row": 151,
+      "id": "131",
+      "start": 734.4,
+      "end": 738.3,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "Ảnh 132 giữ liền qua cảnh 131 và 132, không cắt.",
+      "shots": [
+        {
+          "image": "images/132.jpg"
+        }
+      ]
+    },
+    {
+      "row": 152,
+      "id": "132",
+      "start": 738.3,
+      "end": 741.6,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "Tiếp ảnh của cảnh 131.",
+      "shots": [
+        {
+          "image": "images/132.jpg"
+        }
+      ]
+    },
+    {
+      "row": 153,
+      "id": "133",
+      "start": 741.6,
+      "end": 747.6,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/133.webp"
+        }
+      ]
+    },
+    {
+      "row": 154,
+      "id": "134",
+      "start": 747.6,
+      "end": 753.1,
+      "layout": "shots",
+      "style": "4c",
+      "text": "",
+      "text_at": "",
+      "note": "Chỉ lấy nửa phải của ảnh ghép (người múa ba lê). · Cắt trước 131.avif: x0,y0,x1,y1 = 0.515,0,0.97,1",
+      "shots": [
+        {
+          "image": "images/131.avif"
+        }
+      ]
+    },
+    {
+      "row": 155,
+      "id": "135",
+      "start": 753.1,
+      "end": 756.8,
+      "layout": "note",
+      "style": "12",
+      "text": "E il secondo sogno?",
+      "text_at": "",
+      "note": ""
+    },
+    {
+      "row": 156,
+      "id": "136a",
+      "start": 756.8,
+      "end": 762.4,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/136a.jpeg"
+        }
+      ]
+    },
+    {
+      "row": 157,
+      "id": "136b",
+      "start": 762.4,
+      "end": 764.5,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/136b.jpg"
+        }
+      ]
+    },
+    {
+      "row": 158,
+      "id": "137a",
+      "start": 764.5,
+      "end": 767.8,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/137a.jpg"
+        }
+      ]
+    },
+    {
+      "row": 159,
+      "id": "137b",
+      "start": 767.8,
+      "end": 772.5,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "Cắt trước 137b.avif: x0,y0,x1,y1 = 0.135,0.012,0.86,0.99",
+      "shots": [
+        {
+          "image": "images/137b.avif"
+        }
+      ]
+    },
+    {
+      "row": 160,
+      "id": "138",
+      "start": 772.5,
+      "end": 779.2,
+      "layout": "portrait_text",
+      "style": "2",
+      "text": "NEL RUOLO DI · FANTAGHIRÒ · Alessandra Martines",
+      "text_at": "",
+      "note": "",
+      "image": "images/138.png"
+    },
+    {
+      "row": 161,
+      "id": "139",
+      "start": 779.2,
+      "end": 789.0,
+      "layout": "quote",
+      "style": "7",
+      "text": "«È una mia cara amica.» — Alessandra Martines",
+      "text_at": "13:03.6",
+      "note": "",
+      "image": "images/139.jpg"
+    },
+    {
+      "row": 162,
+      "id": "140",
+      "start": 789.0,
+      "end": 795.2,
+      "layout": "shots",
+      "style": "3",
+      "text": "Claude Lelouch",
+      "text_at": "",
+      "note": "Cắt trước 140.webp: x0,y0,x1,y1 = 0,0,0.92,1",
+      "shots": [
+        {
+          "image": "images/140.webp"
+        }
+      ]
+    },
+    {
+      "row": 163,
+      "id": "141",
+      "start": 795.2,
+      "end": 801.3,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "Cắt trước 141.webp: x0,y0,x1,y1 = 0,0,0.62,1",
+      "shots": [
+        {
+          "image": "images/141.webp"
+        }
+      ]
+    },
+    {
+      "row": 164,
+      "id": "142",
+      "start": 801.3,
+      "end": 805.0,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/142.jpg"
+        }
+      ]
+    },
+    {
+      "row": 165,
+      "id": "143",
+      "start": 805.0,
+      "end": 809.4,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "Một ảnh giữ liền qua cảnh 143 và 144.",
+      "shots": [
+        {
+          "image": "images/143-144.jpg"
+        }
+      ]
+    },
+    {
+      "row": 166,
+      "id": "144",
+      "start": 809.4,
+      "end": 813.2,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "Tiếp ảnh của cảnh 143.",
+      "shots": [
+        {
+          "image": "images/143-144.jpg"
+        }
+      ]
+    },
+    {
+      "row": 167,
+      "id": "145",
+      "start": 813.2,
+      "end": 817.0,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/145.webp"
+        }
+      ]
+    },
+    {
+      "row": 168,
+      "id": "146",
+      "start": 817.0,
+      "end": 825.8,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/146.webp"
+        }
+      ]
+    },
+    {
+      "row": 169,
+      "id": "147",
+      "start": 825.8,
+      "end": 834.6,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/147.jpg"
+        }
+      ]
+    },
+    {
+      "row": 170,
+      "id": "148",
+      "start": 834.6,
+      "end": 840.2,
+      "layout": "portrait_text",
+      "style": "4",
+      "text": "OGGI · 63 anni",
+      "text_at": "",
+      "note": "",
+      "image": "images/148.jpg"
+    },
+    {
+      "row": 171,
+      "id": "149",
+      "start": 840.2,
+      "end": 844.2,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "Cắt trước 149.jpg: x0,y0,x1,y1 = 0,0.07,0.87,1",
+      "shots": [
+        {
+          "image": "images/149.jpg"
+        }
+      ]
+    },
+    {
+      "row": 172,
+      "id": "150",
+      "start": 844.2,
+      "end": 850.8,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/150.jpg"
+        }
+      ]
+    },
+    {
+      "row": 173,
+      "id": "151",
+      "start": 850.8,
+      "end": 855.3,
+      "layout": "shots",
+      "style": "4c",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/151.jpg"
+        }
+      ]
+    },
+    {
+      "row": 174,
+      "id": "152",
+      "start": 855.3,
+      "end": 862.3,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "Cùng tấm với 1b ở mở đầu, cách 14 phút: cắt chặt hơn vào mặt. Không ghi tên bệnh.",
+      "shots": [
+        {
+          "image": "images/152.jpg"
+        }
+      ]
+    },
+    {
+      "row": 175,
+      "id": "153",
+      "start": 862.3,
+      "end": 871.7,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/153.jpg"
+        }
+      ]
+    },
+    {
+      "row": 176,
+      "id": "154",
+      "start": 871.7,
+      "end": 879.4,
+      "layout": "note",
+      "style": "12",
+      "text": "Il secondo sogno: diventare suora",
+      "text_at": "",
+      "note": "Nối tiếp cảnh 135: câu hỏi hiện lại, lời đáp màu vàng hiện từ 14:37.5."
+    },
+    {
+      "row": 177,
+      "id": "155",
+      "start": 879.4,
+      "end": 885.3,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/155.jpg"
+        }
+      ]
+    },
+    {
+      "row": 178,
+      "id": "156",
+      "start": 885.3,
+      "end": 887.6,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/134.jpg"
+        }
+      ]
+    },
+    {
+      "row": 179,
+      "id": "157",
+      "start": 887.6,
+      "end": 894.4,
+      "layout": "shots",
+      "style": "3",
+      "text": "Il secondo l'ha aspettata in silenzio.",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/157.jpg"
+        }
+      ]
+    },
+    {
+      "row": 180,
+      "id": "158",
+      "start": 894.4,
+      "end": 901.8,
+      "layout": "note",
+      "style": "12",
+      "text": "Con chi avete guardato Fantaghirò la prima volta?",
+      "text_at": "",
+      "note": ""
+    },
+    {
+      "row": 181,
+      "id": "159",
+      "start": 901.8,
+      "end": 909.6,
+      "layout": "shots",
+      "style": "3",
+      "text": "Vacanze di Natale",
+      "text_at": "",
+      "note": "Ảnh tập Vacanze: cắt bỏ viền đen mép dưới nếu có",
+      "shots": [
+        {
+          "image": "../vacanze-di-natale/images/12a.jpg"
+        }
+      ]
+    },
+    {
+      "row": 182,
+      "id": "160",
+      "start": 909.6,
+      "end": 912.4,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/160.jpg"
+        }
+      ]
+    },
+    {
+      "row": 183,
+      "id": "161",
+      "start": 912.4,
+      "end": 917.8,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/161.jpg"
+        }
+      ]
+    },
+    {
+      "row": 184,
+      "id": "162",
+      "start": 917.8,
+      "end": 921.8,
+      "layout": "shots",
+      "style": "4b",
+      "text": "",
+      "text_at": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/162.webp"
+        }
+      ]
+    },
+    {
+      "row": 185,
+      "id": "163",
+      "start": 921.8,
+      "end": 929.5151,
+      "layout": "shots",
+      "style": "3",
+      "text": "",
+      "text_at": "",
+      "note": "Dùng lại 1a để khép với mở đầu. Giữ đến hết tiếng.",
+      "shots": [
+        {
+          "image": "images/1a.jpg"
+        }
+      ]
+    }
+  ]
+}

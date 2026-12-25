@@ -1,0 +1,19 @@
+{
+  "episode": "fantaghiro",
+  "version": 3,
+  "hook": "A3",
+  "first_side": "right",
+  "motion_seed": 1991,
+  "crossfade_sec": 0,
+  "caption_default": "solid-bottom-left",
+  "motif": "35 ANNI DOPO",
+  "reuse_ok": {
+    "1a/163": "Mở và kết",
+    "1b/2": "A3",
+    "111/112": "Giữ 112a",
+    "131/132": "Giữ 132",
+    "143/144": "Giữ liền",
+    "1b/152": "Cận mặt theo bảng",
+    "102/113": "Hai vùng cắt theo bảng"
+  }
+}

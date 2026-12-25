@@ -180,6 +180,10 @@ def check(sb_path, check_files=True):
                     E(f"{tag}: thiếu ảnh {img}")
                 else:
                     try:
+                        if img.lower().endswith((".mp4", ".mov", ".webm")):
+                            subprocess.run(["ffmpeg", "-v", "error", "-xerror", "-i", fp,
+                                            "-map", "0:v:0", "-f", "null", "-"], check=True)
+                            continue
                         from PIL import Image
                         with Image.open(fp) as im:
                             im.size

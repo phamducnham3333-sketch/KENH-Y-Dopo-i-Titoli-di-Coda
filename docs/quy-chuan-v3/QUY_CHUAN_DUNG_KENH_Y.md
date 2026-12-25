@@ -51,6 +51,24 @@ Credits chạy chữ (« titoli di coda ») không còn là đoạn mở đầu:
 5. **Ghi chú của người kể:** 1–2 câu nhận xét RIÊNG của kênh, chữ nghiêng Merriweather trên nền bê tông, hiện từng câu (không gõ máy, không tiếng gõ).
 6. **Ảnh tràn khung:** phần lớn đứng yên; chỉ khoảng 1/3 số cảnh đẩy vào nhẹ 3–5%. Không lia trái/phải/lên/xuống theo vòng như kênh Pháp.
 
+### 3.1 Bộ 16 kiểu bố cục (chủ kênh duyệt 22/12/2026)
+
+Mẫu: `dopo-titoli/vacanze-di-natale/bo-cuc-mau/` (ảnh tổng hợp có số, từng khung lớn, `bo_cuc_mau.md`: dùng khi nào, khác kênh Pháp ở đâu).
+Code: `engine/bocuc.py` (nhánh dựng Vacanze), mẫu tĩnh `sua_bo_cuc/code/mau_bo_cuc.py`.
+
+1 Mở đầu C · 2 Thẻ vai · 3 Ảnh ngang phủ kín + nhãn nhỏ · 4 Ảnh dọc + chữ to (A1) · 5 Hai ảnh đóng khung cân đối ·
+6 Xưa/nay đóng khung · 7 Câu nói chữ dưới cằm · 8–9 Câu nói chia hai bên (đổi bên được) · 10 Số liệu · 11 Dải mốc năm ·
+12 Ghi chú người kể · 13 Tưởng niệm · 14 Ảnh nhóm · 15 Bản đồ nơi sinh · 16 Khung cuối hỏi người xem.
+
+Luật cứng:
+- Ảnh không thu nhỏ giữa nền mờ, không viền vàng, không mép trắng, không dải thừa ở mép. Ảnh dọc có chữ: cao hết khung, sát một mép, chữ to trên nền bê tông tối.
+- **Cấm đặt chữ ở vùng đầu** (chủ kênh chốt 22/12/2026), áp cho MỌI loại chữ: nhãn, lời người kể, câu nói nhân vật, số liệu. Vùng đầu tính từ đỉnh tóc đến cằm, kiểm ở khung đầu, giữa và cuối cảnh (vì ảnh chuyển động). Ưu tiên chữ ở dưới cằm; không đủ chỗ thì chia hai bên (ảnh một bên, chữ một bên).
+- Câu nói hiện cả câu một lần, không gõ từng chữ, không tiếng gõ. Tên người nói màu vàng, không dưới 44 px.
+- Hai ảnh: hai khung riêng viền kem, cách xa, chữ dưới mỗi khung (không ghép chia đôi sát nhau).
+- Các kiểu nửa chữ nửa ảnh đổi bên trái/phải xen kẽ.
+- **Tưởng niệm: ảnh người đã mất đen trắng ngay từ đầu cảnh** (chủ kênh chốt 22/12/2026). Chỉ ở cảnh tưởng niệm; người còn sống không bao giờ đen trắng.
+- Khung cuối: câu hỏi cho phần bình luận + ảnh cả đoàn; không vẽ ô video hay nút giả.
+
 ## 4. Nhịp dựng
 - Cắt thẳng giữa các cảnh. Giữa các chương: chớp trắng 2 khung.
 - Chuyển động phải mượt: vùng cắt tính bằng số thực (affine, bicubic) từ ảnh nguồn phóng sẵn 2×, không cắt theo số nguyên điểm ảnh (lỗi giật ở bản v1).
@@ -63,3 +81,20 @@ Credits chạy chữ (« titoli di coda ») không còn là đoạn mở đầu:
 - Không ảnh chụp màn hình trang báo, không ảnh còn watermark, không ảnh AI hay ảnh « phục hồi » bằng AI. Ghi nguồn từng ảnh vào `images/sources.csv`.
 - Giọng đọc khác giọng kênh Pháp. Không tạo giọng giả người thật.
 - Nhạc nền phải có giấy phép, đổi bài giữa các tập; không dùng một bài cho mọi tập.
+
+## 6. Chữ trên thumbnail (chủ kênh chốt bộ A, 22/12/2026)
+
+Mọi tập chỉ dùng 2 font này trên thumbnail. Font trong video (mục 1) không đổi.
+
+| Thành phần | Font | Màu |
+|---|---|---|
+| Chữ chính, to nhất, 1–2 dòng | **Anton** | kem `#FFF8E7` |
+| Tên phim (có thể bỏ nếu chữ chính đã là tên phim) | **Barlow Condensed ExtraBold** | vàng `#F5B82E` |
+| Nhãn số năm (« 43 ANNI DOPO »), góc trên | **Barlow Condensed ExtraBold** | chữ `#161513` trên nền vàng `#F5B82E` |
+
+- Không chữ chính màu vàng viền đen, không viền đỏ, không mũi tên.
+- Chữ không đè lên mặt người.
+- Để trống góc dưới bên phải cho ô thời lượng của YouTube.
+- Làm thumbnail trong ChatGPT theo 2 bước (cập nhật 22/12/2026): tạo ảnh không chữ, rồi gửi 2 file font trong `thumbnail-font/font/` để nó ghép chữ bằng Python. Prompt cả hai bước ở `thumbnail-font/prompt_chatgpt_thumbnail.md`.
+- Trước khi đăng: soát từng chữ và dấu, so gương mặt với ảnh gốc, và thu nhỏ ảnh xem chữ chính còn đọc được không.
+- Dự phòng: `thumbnail-font/ghep_chu.py` ghép chữ bằng font thật lên ảnh không chữ.
