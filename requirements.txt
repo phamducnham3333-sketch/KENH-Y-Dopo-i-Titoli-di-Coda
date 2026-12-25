@@ -5,3 +5,4 @@ pytest>=8
 # hệ thống: ffmpeg + ffprobe
 fonttools>=4.45
 av>=14
+opencv-python-headless>=4.9

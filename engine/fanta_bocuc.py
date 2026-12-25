@@ -66,7 +66,10 @@ def side_text(im, text, x0, x1, lines=None):
         if t == "__bar__":
             ImageDraw.Draw(im).rectangle((left + 4, y + 18, left + 184, y + 27), GOLD)
         else:
-            V.write(im, (left, y), t, s, w, c, "lt")
+            if text.startswith(("NEL RUOLO", "«")):
+                V.write(im, (left, y + .77*s), t, s, w, c, "ls")
+            else:
+                V.write(im, (left, y), t, s, w, c, "lt")
         y += s * 1.22 + (14 if w == 0 else 0)
 
 
@@ -121,6 +124,6 @@ def draw_quote_bottom(im, text):
     ImageDraw.Draw(im).rectangle((x0, y0, x1, y1), INK)
     y = y0 + 28
     for t, s, wt, c in items:
-        V.write(im, (W / 2, y), t, s, wt, c, "mt")
+        V.write(im, (W / 2, y + .77*s), t, s, wt, c, "ms")
         y += s * 1.22
 

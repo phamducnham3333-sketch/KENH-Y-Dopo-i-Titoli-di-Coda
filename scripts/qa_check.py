@@ -11,7 +11,7 @@ import re
 import subprocess
 import sys
 
-NAME_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*(\.[a-z0-9-]+)?\.mp4$")
+NAME_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*(?:-[AB])?(\.[a-z0-9-]+)?\.mp4$")
 
 
 def probe(path):

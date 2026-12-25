@@ -9,7 +9,7 @@ O=Path('ban-nhap/fantaghiro/khung-duyet-2')
 O.mkdir(parents=True,exist_ok=True)
 L=Image.Resampling.LANCZOS
 full='2 8 22 27 34 43 48 70 80b 131 162'.split()
-top_zoom=set('6b 14b 18 31 106 107 126 152'.split())
+top_zoom=set('6b 18 31 106 107 126 152'.split())
 trim={
  '14a':(24,27,25,29),'131':(11,0,0,4),'132':(11,0,0,4),
  '137b':(0,0,15,0),'4a':(5,5,5,5),'89':(5,5,5,5),
@@ -34,7 +34,7 @@ def load(f,s):
 def framed(p,w,h,scale=10):
  z=min(w/p.width,h/p.height,scale)
  return ImageOps.expand(p.resize(tuple(round(d*z) for d in p.size),L),14,CREAM)
-def geo(im,n):
+def geo(im,n,phase=1):
  # Natural Earth public domain land, equirectangular
  d=ImageDraw.Draw(im)
  def xy(x,y):return round(960+(x-10)*49),round(540+(45-y)*70)
@@ -43,13 +43,19 @@ def geo(im,n):
   if any(-11<x<31 and 36<y<54 for x,y in ring):d.polygon([xy(*pt) for pt in ring],CREAM)
  places=[(16.6,38.9,'Calabria',1),(7.22,50.33,'Mayen',-1)] if n=='70' else [(7.45,46.95,'Svizzera',1),(2.35,48.86,'Parigi',-1),(12.5,41.9,'Roma',-1)]
  points=[xy(x,y) for x,y,*_ in places]
- d.line(points,INK,18);d.line(points,GOLD,10)
+ path=[points[0]]
+ for i,(a,b) in enumerate(zip(points,points[1:])):
+  f=max(0,min(1,phase*(len(points)-1)-i))
+  if f:path.append(tuple(round(x+(y-x)*f) for x,y in zip(a,b)))
+ if len(path)>1:
+  d.line(path,INK,18);d.line(path,GOLD,10)
  for a,b in zip(points,points[1:]):
   import math
   u,v=b[0]-a[0],b[1]-a[1]
   length=math.hypot(u,v)
   u,v=u/length,v/length
   for sign in ([1,-1] if n=='70' else [1]):
+   if phase<1:continue
    x,y=(a[0]+b[0])/2+sign*u*(length*.33 if n=="70" else 44),(a[1]+b[1])/2+sign*v*(length*.33 if n=="70" else 44)
    for z,c in [(29,INK),(21,GOLD)]:
     d.polygon([(x+sign*u*z,y+sign*v*z)]+[(x-sign*u*z+j*v*z*.72,y-sign*v*z-j*u*z*.72) for j in [-1,1]],c)
@@ -59,7 +65,7 @@ def geo(im,n):
   a=x+sign*(40+w/2)
   d.rectangle((a-w/2,y-49,a+w/2,y+49),INK)
   V.write(im,(a,y),t,56,0,WHITE,'mm')
-def render(s,progress=0):
+def render(s,progress=0,phase=1):
  n=s['id'];k=s['style'];t=s['text']
  im=background().copy();d=ImageDraw.Draw(im)
  pics=[load(r['image'],s) for r in s.get('shots',[s]) if 'image' in r]
@@ -75,15 +81,11 @@ def render(s,progress=0):
   put(im,ImageOps.contain(p,(1920,1080),L),960,540)
  elif k in ('3','14','Video','7'):
   im=fit(p,1920,1080,.62 if n=='116' else 1 if n=='114b' else 0 if n in '1a 163 13 18 25 31 50 51 52b 54 61 81 106 111 112a 118 145 146 14b 19b 20 26 126 137a 140 155 96a 92 89 159'.split() else .34)
+  if n=='14b':im=p.resize((1920,1080),L,box=(0,0,p.width,p.width*.587))
   if n in top_zoom:
    z=1+(.03 if n in ("6b","14b") else .04)*progress
    w,h=1920/z,1080/z
    im=im.resize((1920,1080),L,box=(960-w/2,0,960+w/2,h))
-   if n=='14b':
-    # The original chin extends below a 16:9 top-aligned zoom.
-    width=round(1820*z)
-    im=background().copy()
-    im.paste(p.resize((width,round(width*p.height/p.width)),L),((1920-width)//2,0))
   if n=='157':
    width=V.metrics(t,62,-1)[2]+80
    ImageDraw.Draw(im).rectangle((90,866,90+width,1000),INK)
@@ -92,11 +94,14 @@ def render(s,progress=0):
   elif t:B.draw_label(im,t,1810-B.label_box(t)[1] if n=='116' else 90,890)
  elif k=='4b':put(im,p.resize((round(1080*p.width/p.height),1080),L),960,540)
  elif n=='134':
-  # Clip album corners with a bevelled mat, preserving the full height.
+  from PIL import ImageFilter
   q=framed(p,1450,870,2.8)
   mask=Image.new('L',p.size)
   ImageDraw.Draw(mask).polygon([(17,0),(199,0),(218,42),(218,235),(171,299),(17,299),(0,279),(0,17)],255)
-  q.paste(CREAM,(14,14,q.width-14,q.height-14),ImageOps.invert(mask.resize((q.width-28,q.height-28),L)))
+  for box,sample in [((0,0,25,30),(22,17)),((185,0,219,56),(190,30)),((0,270,25,300),(22,280)),((155,220,219,300),(175,266))]:
+   m=ImageOps.invert(mask.crop(box)).filter(ImageFilter.GaussianBlur(1.1))
+   p.paste(p.getpixel(sample),box,m)
+  q=framed(p,1450,870,2.8)
   put(im,q,960,540)
  elif k=='4c':put(im,framed(p,1450,870,2.8),960,540)
  elif k=='1':
@@ -130,11 +135,13 @@ def render(s,progress=0):
    put(im,ImageOps.expand(photo,12,CREAM),x,y+h//2)
    if t:
     label=t.split(' · ')[0].split(' / ')[j]
-    V.write(im,(x,y+h+30),label,64,0,WHITE,'mt')
+    V.write(im,(x,y+h+79),label,64,0,WHITE,'ms')
   if n=='32':line('1977',899,72,GOLD)
- elif k=='15':geo(im,n)
+ elif k=='15':geo(im,n,phase)
  elif k=='10':
   a,b,c=('Più di','6,5 MILIONI','di spettatori · 22 dicembre 1991') if n=='10' else ('circa','18 MILIONI','di franchi svizzeri · la denuncia')
+  if phase<1:
+   b=(f"{6.5*phase:.1f}".replace(".",",") if n=="10" else str(round(18*phase)))+" MILIONI"
   line(a,297,78);line(b,521,208,GOLD,900);line(c,758,72,CREAM,0)
  elif n=='74':
   line(t,151,85)
@@ -146,10 +153,10 @@ def render(s,progress=0):
   d.line((890,540,1030,540),GOLD,10);d.polygon([(1050,540),(1008,511),(1008,569)],GOLD)
  elif n in ('135','154'):
   line('E il secondo sogno?',463,122)
-  if n=='154':line('diventare suora',640,115,GOLD)
+  if n=='154' and phase>=1:line('diventare suora',640,115,GOLD)
  elif n=='43':
   q,a=t.split(' — ')
-  for y,r in zip((365,492),V.wrap(q,88,-1,1450)):line(r,y,88,WHITE,-1)
+  for y,r in zip((392,519),V.wrap(q,88,-1,1450)):V.write(im,(960,y),r,88,-1,WHITE,'ms')
   line('— '+a,670,64,GOLD,0)
  elif n in ('48','64','84','97'):
   for j,r in enumerate(V.wrap(t,88,-1,1380)):line(r,474+j*132,88,GOLD if j else WHITE,-1)
