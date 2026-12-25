@@ -22,7 +22,7 @@ Số ở đầu cột `bo_cuc` là số kiểu trong `bo-cuc-mau/00_tong_hop_bo_
 - **13 Tưởng niệm** (37, 83, 121, 124, 127, 129): đen trắng từ khung đầu. Không nến, không « In memoria ».
 
 ## 3. Luật cứng
-- **Chỉ 64 cảnh có chữ.** Ô `chu_tren_hinh` trống thì để hình trơn. KHÔNG tự thêm chữ, tên, năm hay nhãn. Chữ chép y nguyên tiếng Ý, không đưa tiếng Việt lên hình.
+- **Chỉ 63 cảnh có chữ.** Ô `chu_tren_hinh` trống thì để hình trơn. KHÔNG tự thêm chữ, tên, năm hay nhãn. Chữ chép y nguyên tiếng Ý, không đưa tiếng Việt lên hình.
 - Chữ không bao giờ chạm vùng đầu (đỉnh tóc tới cằm), kiểm ở khung đầu, giữa, cuối cảnh. Chữ trên ảnh nằm trên ô đặc. Không chữ nào dưới 44 px.
 - Câu nói hiện cả câu một lần, tên người nói màu vàng. Kiểu 7 mà ô chữ chạm mặt thì chuyển sang 8 hoặc 9.
 - Không cắt mất trán, mắt, mũi, miệng, cằm của người được nói tới. Ảnh nhóm giữ đủ các đầu. Không nhận dạng khuôn mặt: theo bảng, không chắc thì ghi vào báo cáo.
