@@ -57,9 +57,12 @@ def side_text(im, text, x0, x1, lines=None):
         return
     left = x0 + 110
     lines = lines or side_lines(text, x1 - left - 90)
-    total = sum(s * 1.22 + (14 if w == 0 else 0) for _, s, w, _ in lines)
+    def gap(line):
+        return 45 if line.startswith(('Canale 5', '— ')) else 0
+    total = sum(s * 1.22 + (14 if w == 0 else 0) + gap(t) for t, s, w, _ in lines)
     y = H / 2 - total / 2
     for t, s, w, c in lines:
+        y += gap(t)
         if t == "__bar__":
             ImageDraw.Draw(im).rectangle((left + 4, y + 18, left + 184, y + 27), GOLD)
         else:
