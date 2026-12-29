@@ -1,0 +1,4216 @@
+{
+  "episode": "il-ciclone",
+  "audio": "audio_local/voice.wav",
+  "audio_parts": [
+    {
+      "path": "audio_local/voice_p1.mp3",
+      "duration": 249.783923,
+      "last": 249.63254
+    },
+    {
+      "path": "audio_local/voice_p2.mp3",
+      "duration": 216.242698,
+      "last": 215.950408
+    },
+    {
+      "path": "audio_local/voice_p3.mp3",
+      "duration": 254.956168,
+      "last": 254.832812
+    },
+    {
+      "path": "audio_local/voice_p4.mp3",
+      "duration": 209.137392,
+      "last": 208.826349
+    }
+  ],
+  "end": 930.1201809999999,
+  "assets_dir": ".",
+  "design": "design.json",
+  "scenes": [
+    {
+      "id": "1",
+      "row": 1,
+      "part": 1,
+      "local": [
+        "00:00.0",
+        "00:04.1"
+      ],
+      "start": 0.0,
+      "end": 4.1,
+      "style": "1",
+      "layout": "shots",
+      "text": "LA RICONOSCI?",
+      "note": "Tắt tiếng gốc. Nâng sáng nhẹ. Chữ 2 dòng ở vùng trống bên trái (x dưới 0,38), không chạm mặt.",
+      "shots": [
+        {
+          "image": "video/1.mp4",
+          "people": [
+            "Lorena Forteza"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2a",
+      "row": 2,
+      "part": 1,
+      "local": [
+        "00:04.1",
+        "00:09.0"
+      ],
+      "start": 4.1,
+      "end": 9.0,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/2a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2b",
+      "row": 3,
+      "part": 1,
+      "local": [
+        "00:09.0",
+        "00:13.9"
+      ],
+      "start": 9.0,
+      "end": 13.9,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/2b.png"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "row": 4,
+      "part": 1,
+      "local": [
+        "00:13.9",
+        "00:17.7"
+      ],
+      "start": 13.9,
+      "end": 17.7,
+      "style": "1",
+      "layout": "shots",
+      "text": "CATERINA · Lorena Forteza · 1996",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/3.png"
+        }
+      ],
+      "side": "left"
+    },
+    {
+      "id": "4",
+      "row": 5,
+      "part": 1,
+      "local": [
+        "00:17.7",
+        "00:22.9"
+      ],
+      "start": 17.7,
+      "end": 22.9,
+      "style": "4c",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/4.jpg"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "row": 6,
+      "part": 1,
+      "local": [
+        "00:22.9",
+        "00:27.3"
+      ],
+      "start": 22.9,
+      "end": 27.3,
+      "style": "4e",
+      "layout": "shots",
+      "text": "Che cosa aveva scritto?",
+      "note": "Ảnh nền trắng: đặt nguyên trong khung kem, một bên. Câu hỏi bên kia.",
+      "shots": [
+        {
+          "image": "images/5.jpg"
+        }
+      ],
+      "side": "right"
+    },
+    {
+      "id": "6",
+      "row": 7,
+      "part": 1,
+      "local": [
+        "00:27.3",
+        "00:31.1"
+      ],
+      "start": 27.3,
+      "end": 31.1,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/6.png"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "row": 8,
+      "part": 1,
+      "local": [
+        "00:31.1",
+        "00:37.9"
+      ],
+      "start": 31.1,
+      "end": 37.9,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/7.png"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "row": 9,
+      "part": 1,
+      "local": [
+        "00:37.9",
+        "00:43.9"
+      ],
+      "start": 37.9,
+      "end": 43.9,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/8.jpg"
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "row": 10,
+      "part": 1,
+      "local": [
+        "00:43.9",
+        "00:48.7"
+      ],
+      "start": 43.9,
+      "end": 48.7,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/9.jpg"
+        }
+      ]
+    },
+    {
+      "id": "10a",
+      "row": 11,
+      "part": 1,
+      "local": [
+        "00:48.7",
+        "00:52.6"
+      ],
+      "start": 48.7,
+      "end": 52.6,
+      "style": "2",
+      "layout": "shots",
+      "text": "NEL RUOLO DI · LIBERO · Massimo Ceccherini",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/10a.png"
+        }
+      ],
+      "side": "left"
+    },
+    {
+      "id": "10b",
+      "row": 12,
+      "part": 1,
+      "local": [
+        "00:52.6",
+        "00:56.6"
+      ],
+      "start": 52.6,
+      "end": 56.6,
+      "style": "4b",
+      "layout": "shots",
+      "text": "",
+      "note": "Cắt trước: x0,y0,x1,y1 = 0.42, 0.05, 1.00, 1.00.",
+      "shots": [
+        {
+          "image": "images/10b.webp",
+          "crop": [
+            0.42,
+            0.05,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "row": 13,
+      "part": 1,
+      "local": [
+        "00:56.6",
+        "00:59.8"
+      ],
+      "start": 56.6,
+      "end": 59.8,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/11.png"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "row": 14,
+      "part": 1,
+      "local": [
+        "00:59.8",
+        "01:05.6"
+      ],
+      "start": 59.8,
+      "end": 65.6,
+      "style": "4",
+      "layout": "shots",
+      "text": "Matteo Garrone",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/12.jpg"
+        }
+      ],
+      "side": "right"
+    },
+    {
+      "id": "13",
+      "row": 15,
+      "part": 1,
+      "local": [
+        "01:05.6",
+        "01:10.3"
+      ],
+      "start": 65.6,
+      "end": 70.3,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/13.jpg"
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "row": 16,
+      "part": 1,
+      "local": [
+        "01:10.3",
+        "01:15.0"
+      ],
+      "start": 70.3,
+      "end": 75.0,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/14.jpg"
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "row": 17,
+      "part": 1,
+      "local": [
+        "01:15.0",
+        "01:21.6"
+      ],
+      "start": 75.0,
+      "end": 81.6,
+      "style": "4c",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/15.jpg"
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "row": 18,
+      "part": 1,
+      "local": [
+        "01:21.6",
+        "01:24.7"
+      ],
+      "start": 81.6,
+      "end": 84.7,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/16.avif"
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "row": 19,
+      "part": 1,
+      "local": [
+        "01:24.7",
+        "01:29.9"
+      ],
+      "start": 84.7,
+      "end": 89.9,
+      "style": "4b",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/17.jpg"
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "row": 20,
+      "part": 1,
+      "local": [
+        "01:29.9",
+        "01:34.5"
+      ],
+      "start": 89.9,
+      "end": 94.5,
+      "style": "8/9",
+      "layout": "shots",
+      "text": "«Questi numeri sono persone, sono storie.» — Massimo Ceccherini",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/18.jpg"
+        }
+      ],
+      "side": "left"
+    },
+    {
+      "id": "19",
+      "row": 21,
+      "part": 1,
+      "local": [
+        "01:34.5",
+        "01:41.5"
+      ],
+      "start": 94.5,
+      "end": 101.5,
+      "style": "4b",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/19.avif"
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "row": 22,
+      "part": 1,
+      "local": [
+        "01:41.5",
+        "01:45.1"
+      ],
+      "start": 101.5,
+      "end": 105.1,
+      "style": "4c",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/20.jpg"
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "row": 23,
+      "part": 1,
+      "local": [
+        "01:45.1",
+        "01:48.3"
+      ],
+      "start": 105.1,
+      "end": 108.3,
+      "style": "4c",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/21.jpg"
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "row": 24,
+      "part": 1,
+      "local": [
+        "01:48.3",
+        "01:54.6"
+      ],
+      "start": 108.3,
+      "end": 114.6,
+      "style": "3",
+      "layout": "shots",
+      "text": "LEONE D'ARGENTO · Venezia 2023",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/22.avif"
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "row": 25,
+      "part": 1,
+      "local": [
+        "01:54.6",
+        "01:59.5"
+      ],
+      "start": 114.6,
+      "end": 119.5,
+      "style": "4c",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/23.jpg"
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "row": 26,
+      "part": 1,
+      "local": [
+        "01:59.5",
+        "02:05.5"
+      ],
+      "start": 119.5,
+      "end": 125.5,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/24.avif"
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "row": 27,
+      "part": 1,
+      "local": [
+        "02:05.5",
+        "02:10.9"
+      ],
+      "start": 125.5,
+      "end": 130.9,
+      "style": "8/9",
+      "layout": "shots",
+      "text": "«La bestia che ho dentro l'ho legata, non è che è sparita.»",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/25.jpg"
+        }
+      ],
+      "side": "right"
+    },
+    {
+      "id": "26",
+      "row": 28,
+      "part": 1,
+      "local": [
+        "02:10.9",
+        "02:16.7"
+      ],
+      "start": 130.9,
+      "end": 136.7,
+      "style": "4",
+      "layout": "shots",
+      "text": "OGGI · 61 anni",
+      "note": "Cắt trước: x0,y0,x1,y1 = 0.61, 0.08, 1.00, 0.97. Chỉ còn Ceccherini trong khung.",
+      "shots": [
+        {
+          "image": "images/26.jpg",
+          "crop": [
+            0.61,
+            0.08,
+            1.0,
+            0.97
+          ]
+        }
+      ],
+      "side": "left"
+    },
+    {
+      "id": "27",
+      "row": 29,
+      "part": 1,
+      "local": [
+        "02:16.7",
+        "02:20.3"
+      ],
+      "start": 136.7,
+      "end": 140.3,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "Cắt trước: x0,y0,x1,y1 = 0.28, 0.02, 0.74, 0.48.",
+      "shots": [
+        {
+          "image": "images/27.png",
+          "crop": [
+            0.28,
+            0.02,
+            0.74,
+            0.48
+          ]
+        }
+      ]
+    },
+    {
+      "id": "28",
+      "row": 30,
+      "part": 1,
+      "local": [
+        "02:20.3",
+        "02:27.5"
+      ],
+      "start": 140.3,
+      "end": 147.5,
+      "style": "12",
+      "layout": "note",
+      "text": "Dalla bara a una stanza troppo calda, a scrivere le storie degli altri.",
+      "note": ""
+    },
+    {
+      "id": "29",
+      "row": 31,
+      "part": 1,
+      "local": [
+        "02:27.5",
+        "02:31.7"
+      ],
+      "start": 147.5,
+      "end": 151.7,
+      "style": "12",
+      "layout": "note",
+      "text": "ISCRIVETEVI · Dopo i Titoli di Coda",
+      "note": "Không vẽ nút giả."
+    },
+    {
+      "id": "30",
+      "row": 32,
+      "part": 1,
+      "local": [
+        "02:31.7",
+        "02:38.7"
+      ],
+      "start": 151.7,
+      "end": 158.7,
+      "style": "3",
+      "layout": "shots",
+      "text": "Penelope e Selvaggia",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/30.avif"
+        }
+      ]
+    },
+    {
+      "id": "31",
+      "row": 33,
+      "part": 1,
+      "local": [
+        "02:38.7",
+        "02:42.9"
+      ],
+      "start": 158.7,
+      "end": 162.9,
+      "style": "14",
+      "layout": "shots",
+      "text": "",
+      "note": "Cắt trước: x0,y0,x1,y1 = 0.00, 0.00, 0.98, 1.00.",
+      "shots": [
+        {
+          "image": "images/31.jpg",
+          "crop": [
+            0.0,
+            0.0,
+            0.98,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "32",
+      "row": 34,
+      "part": 1,
+      "local": [
+        "02:42.9",
+        "02:46.2"
+      ],
+      "start": 162.9,
+      "end": 166.2,
+      "style": "2",
+      "layout": "shots",
+      "text": "NEL RUOLO DI · SELVAGGIA · Barbara Enrichi",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/32.png"
+        }
+      ],
+      "side": "right"
+    },
+    {
+      "id": "33",
+      "row": 35,
+      "part": 1,
+      "local": [
+        "02:46.2",
+        "02:52.7"
+      ],
+      "start": 166.2,
+      "end": 172.7,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/33.png"
+        }
+      ]
+    },
+    {
+      "id": "34",
+      "row": 36,
+      "part": 1,
+      "local": [
+        "02:52.7",
+        "02:55.0"
+      ],
+      "start": 172.7,
+      "end": 175.0,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "Cắt trước: x0,y0,x1,y1 = 0.29, 0.20, 0.99, 0.74.",
+      "shots": [
+        {
+          "image": "images/34.jpg",
+          "crop": [
+            0.29,
+            0.2,
+            0.99,
+            0.74
+          ]
+        }
+      ]
+    },
+    {
+      "id": "35",
+      "row": 37,
+      "part": 1,
+      "local": [
+        "02:55.0",
+        "03:01.8"
+      ],
+      "start": 175.0,
+      "end": 181.8,
+      "style": "4c",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/35.jpg"
+        }
+      ]
+    },
+    {
+      "id": "36",
+      "row": 38,
+      "part": 1,
+      "local": [
+        "03:01.8",
+        "03:07.9"
+      ],
+      "start": 181.8,
+      "end": 187.9,
+      "style": "14",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/36.webp"
+        }
+      ]
+    },
+    {
+      "id": "37",
+      "row": 39,
+      "part": 1,
+      "local": [
+        "03:07.9",
+        "03:12.3"
+      ],
+      "start": 187.9,
+      "end": 192.3,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/37.jpg"
+        }
+      ]
+    },
+    {
+      "id": "38a",
+      "row": 40,
+      "part": 1,
+      "local": [
+        "03:12.3",
+        "03:16.4"
+      ],
+      "start": 192.3,
+      "end": 196.4,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/38a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "38b",
+      "row": 41,
+      "part": 1,
+      "local": [
+        "03:16.4",
+        "03:20.5"
+      ],
+      "start": 196.4,
+      "end": 200.5,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/38b.png"
+        }
+      ]
+    },
+    {
+      "id": "39a",
+      "row": 42,
+      "part": 1,
+      "local": [
+        "03:20.5",
+        "03:24.9"
+      ],
+      "start": 200.5,
+      "end": 204.9,
+      "style": "4c",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/39a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "39b",
+      "row": 43,
+      "part": 1,
+      "local": [
+        "03:24.9",
+        "03:29.3"
+      ],
+      "start": 204.9,
+      "end": 209.3,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "Cắt trước: x0,y0,x1,y1 = 0.05, 0.00, 0.95, 0.36.",
+      "shots": [
+        {
+          "image": "images/39b.jpg",
+          "crop": [
+            0.05,
+            0.0,
+            0.95,
+            0.36
+          ]
+        }
+      ]
+    },
+    {
+      "id": "40",
+      "row": 44,
+      "part": 1,
+      "local": [
+        "03:29.3",
+        "03:35.2"
+      ],
+      "start": 209.3,
+      "end": 215.2,
+      "style": "Video",
+      "layout": "shots",
+      "text": "DAVID DI DONATELLO · 1997",
+      "note": "Cắt trước: x0,y0,x1,y1 = 0.02, 0.02, 0.98, 0.98. Tắt tiếng gốc. Video dài khoảng 5 giây: hết thì giữ khung cuối. Nhãn ở góc trên, không đè người và không đè dòng chữ có sẵn trong video.",
+      "shots": [
+        {
+          "image": "video/40.mp4",
+          "clip_dur": 4.966667,
+          "crop": [
+            0.02,
+            0.02,
+            0.98,
+            0.98
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41",
+      "row": 45,
+      "part": 1,
+      "local": [
+        "03:35.2",
+        "03:41.3"
+      ],
+      "start": 215.2,
+      "end": 221.3,
+      "style": "4c",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/41.jpg"
+        }
+      ]
+    },
+    {
+      "id": "42",
+      "row": 46,
+      "part": 1,
+      "local": [
+        "03:41.3",
+        "03:43.3"
+      ],
+      "start": 221.3,
+      "end": 223.3,
+      "style": "4",
+      "layout": "shots",
+      "text": "OGGI · 65 anni",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/42.jpeg"
+        }
+      ],
+      "side": "left"
+    },
+    {
+      "id": "43",
+      "row": 47,
+      "part": 1,
+      "local": [
+        "03:43.3",
+        "03:47.1"
+      ],
+      "start": 223.3,
+      "end": 227.1,
+      "style": "4c",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/43.jpg"
+        }
+      ]
+    },
+    {
+      "id": "44",
+      "row": 48,
+      "part": 1,
+      "local": [
+        "03:47.1",
+        "03:49.2"
+      ],
+      "start": 227.1,
+      "end": 229.2,
+      "style": "4b",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/44.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "45a",
+      "row": 49,
+      "part": 1,
+      "local": [
+        "03:49.2",
+        "03:53.1"
+      ],
+      "start": 229.2,
+      "end": 233.1,
+      "style": "4b",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/45a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "45b",
+      "row": 50,
+      "part": 1,
+      "local": [
+        "03:53.1",
+        "03:57.0"
+      ],
+      "start": 233.1,
+      "end": 237.0,
+      "style": "4",
+      "layout": "shots",
+      "text": "Giovanni Veronesi",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/45b.jpg"
+        }
+      ],
+      "side": "right"
+    },
+    {
+      "id": "46",
+      "row": 51,
+      "part": 1,
+      "local": [
+        "03:57.0",
+        "04:04.2"
+      ],
+      "start": 237.0,
+      "end": 244.2,
+      "style": "8/9",
+      "layout": "shots",
+      "text": "«Il talento è come una piantina.» — Barbara Enrichi",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/46.jpg"
+        }
+      ],
+      "side": "left"
+    },
+    {
+      "id": "47",
+      "row": 52,
+      "part": 1,
+      "local": [
+        "04:04.2",
+        "04:06.7"
+      ],
+      "start": 244.2,
+      "end": 246.7,
+      "style": "14",
+      "layout": "shots",
+      "text": "",
+      "note": "Cắt trước: x0,y0,x1,y1 = 0.00, 0.25, 1.00, 1.00.",
+      "shots": [
+        {
+          "image": "images/47.jpg",
+          "crop": [
+            0.0,
+            0.25,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "48",
+      "row": 53,
+      "part": 1,
+      "local": [
+        "04:06.7",
+        "04:09.6"
+      ],
+      "start": 246.7,
+      "end": 249.783923,
+      "style": "4b",
+      "layout": "shots",
+      "text": "",
+      "note": "Kéo đến hết tiếng của phần.",
+      "shots": [
+        {
+          "image": "images/48.jpg"
+        }
+      ]
+    },
+    {
+      "id": "49",
+      "row": 54,
+      "part": 2,
+      "local": [
+        "00:00.0",
+        "00:05.2"
+      ],
+      "start": 249.783923,
+      "end": 254.98392299999998,
+      "style": "2",
+      "layout": "shots",
+      "text": "NEL RUOLO DI · OSVALDO · Sergio Forconi",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/49.png"
+        }
+      ],
+      "side": "right"
+    },
+    {
+      "id": "50",
+      "row": 55,
+      "part": 2,
+      "local": [
+        "00:05.2",
+        "00:12.0"
+      ],
+      "start": 254.98392299999998,
+      "end": 261.78392299999996,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/50.png"
+        }
+      ]
+    },
+    {
+      "id": "51",
+      "row": 56,
+      "part": 2,
+      "local": [
+        "00:12.0",
+        "00:15.7"
+      ],
+      "start": 261.78392299999996,
+      "end": 265.483923,
+      "style": "4b",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/51.jpg"
+        }
+      ]
+    },
+    {
+      "id": "52",
+      "row": 57,
+      "part": 2,
+      "local": [
+        "00:15.7",
+        "00:19.8"
+      ],
+      "start": 265.483923,
+      "end": 269.58392299999997,
+      "style": "8/9",
+      "layout": "shots",
+      "text": "«Tasso»",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/52.png"
+        }
+      ],
+      "side": "left"
+    },
+    {
+      "id": "53",
+      "row": 58,
+      "part": 2,
+      "local": [
+        "00:19.8",
+        "00:27.7"
+      ],
+      "start": 269.58392299999997,
+      "end": 277.483923,
+      "style": "14",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/53.jpg"
+        }
+      ]
+    },
+    {
+      "id": "54",
+      "row": 59,
+      "part": 2,
+      "local": [
+        "00:27.7",
+        "00:32.9"
+      ],
+      "start": 277.483923,
+      "end": 282.683923,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/54.jpg"
+        }
+      ]
+    },
+    {
+      "id": "55",
+      "row": 60,
+      "part": 2,
+      "local": [
+        "00:32.9",
+        "00:39.3"
+      ],
+      "start": 282.683923,
+      "end": 289.08392299999997,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/55.jpg"
+        }
+      ]
+    },
+    {
+      "id": "56",
+      "row": 61,
+      "part": 2,
+      "local": [
+        "00:39.3",
+        "00:43.5"
+      ],
+      "start": 289.08392299999997,
+      "end": 293.28392299999996,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/56.jpg"
+        }
+      ]
+    },
+    {
+      "id": "57",
+      "row": 62,
+      "part": 2,
+      "local": [
+        "00:43.5",
+        "00:47.2"
+      ],
+      "start": 293.28392299999996,
+      "end": 296.983923,
+      "style": "12",
+      "layout": "note",
+      "text": "«O la parte tu la fai te o un si fa nulla.»",
+      "note": "Giữ nguyên chữ « un », tiếng Toscana, không phải lỗi."
+    },
+    {
+      "id": "58",
+      "row": 63,
+      "part": 2,
+      "local": [
+        "00:47.2",
+        "00:55.0"
+      ],
+      "start": 296.983923,
+      "end": 304.78392299999996,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/58.jpg"
+        }
+      ]
+    },
+    {
+      "id": "59",
+      "row": 64,
+      "part": 2,
+      "local": [
+        "00:55.0",
+        "00:58.5"
+      ],
+      "start": 304.78392299999996,
+      "end": 308.28392299999996,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/59.png"
+        }
+      ]
+    },
+    {
+      "id": "60",
+      "row": 65,
+      "part": 2,
+      "local": [
+        "00:58.5",
+        "01:03.6"
+      ],
+      "start": 308.28392299999996,
+      "end": 313.383923,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/60.png"
+        }
+      ]
+    },
+    {
+      "id": "61",
+      "row": 66,
+      "part": 2,
+      "local": [
+        "01:03.6",
+        "01:08.0"
+      ],
+      "start": 313.383923,
+      "end": 317.78392299999996,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/61.jpg"
+        }
+      ]
+    },
+    {
+      "id": "62",
+      "row": 67,
+      "part": 2,
+      "local": [
+        "01:08.0",
+        "01:16.2"
+      ],
+      "start": 317.78392299999996,
+      "end": 325.983923,
+      "style": "14",
+      "layout": "shots",
+      "text": "NONNO GINO · si sente, non si vede mai",
+      "note": "Nhãn ở dưới, không chạm đầu ai.",
+      "shots": [
+        {
+          "image": "images/62.png"
+        }
+      ]
+    },
+    {
+      "id": "63",
+      "row": 68,
+      "part": 2,
+      "local": [
+        "01:16.2",
+        "01:21.8"
+      ],
+      "start": 325.983923,
+      "end": 331.58392299999997,
+      "style": "4",
+      "layout": "shots",
+      "text": "LA VOCE DI GINO · Mario Monicelli",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/63.jpg"
+        }
+      ],
+      "side": "right"
+    },
+    {
+      "id": "64",
+      "row": 69,
+      "part": 2,
+      "local": [
+        "01:21.8",
+        "01:28.7"
+      ],
+      "start": 331.58392299999997,
+      "end": 338.483923,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/64.jpg"
+        }
+      ]
+    },
+    {
+      "id": "65",
+      "row": 70,
+      "part": 2,
+      "local": [
+        "01:28.7",
+        "01:31.4"
+      ],
+      "start": 338.483923,
+      "end": 341.183923,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/65.jpg"
+        }
+      ]
+    },
+    {
+      "id": "66",
+      "row": 71,
+      "part": 2,
+      "local": [
+        "01:31.4",
+        "01:36.0"
+      ],
+      "start": 341.183923,
+      "end": 345.78392299999996,
+      "style": "4",
+      "layout": "shots",
+      "text": "Pieraccioni · Monicelli · Carlo Conti",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/66.jpg"
+        }
+      ],
+      "side": "left"
+    },
+    {
+      "id": "67",
+      "row": 72,
+      "part": 2,
+      "local": [
+        "01:36.0",
+        "01:38.3"
+      ],
+      "start": 345.78392299999996,
+      "end": 348.08392299999997,
+      "style": "12",
+      "layout": "note",
+      "text": "«Lo fo.» — Mario Monicelli",
+      "note": ""
+    },
+    {
+      "id": "68",
+      "row": 73,
+      "part": 2,
+      "local": [
+        "01:38.3",
+        "01:43.7"
+      ],
+      "start": 348.08392299999997,
+      "end": 353.483923,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/68.jpg"
+        }
+      ]
+    },
+    {
+      "id": "69",
+      "row": 74,
+      "part": 2,
+      "local": [
+        "01:43.7",
+        "01:51.5"
+      ],
+      "start": 353.483923,
+      "end": 361.28392299999996,
+      "style": "13",
+      "layout": "shots",
+      "text": "Mario Monicelli · 1915 – 2010",
+      "note": "Đen trắng từ khung đầu. Ảnh 250 px: đóng khung, phóng tối đa 2,8 lần.",
+      "shots": [
+        {
+          "image": "images/69.jpg"
+        }
+      ],
+      "side": "right"
+    },
+    {
+      "id": "70",
+      "row": 75,
+      "part": 2,
+      "local": [
+        "01:51.5",
+        "01:54.7"
+      ],
+      "start": 361.28392299999996,
+      "end": 364.483923,
+      "style": "4",
+      "layout": "shots",
+      "text": "OGGI · 85 anni",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/70.jpg"
+        }
+      ],
+      "side": "left"
+    },
+    {
+      "id": "71a",
+      "row": 76,
+      "part": 2,
+      "local": [
+        "01:54.7",
+        "01:59.3"
+      ],
+      "start": 364.483923,
+      "end": 369.08392299999997,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/71a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "71b",
+      "row": 77,
+      "part": 2,
+      "local": [
+        "01:59.3",
+        "02:04.0"
+      ],
+      "start": 369.08392299999997,
+      "end": 373.78392299999996,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/71b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "72",
+      "row": 78,
+      "part": 2,
+      "local": [
+        "02:04.0",
+        "02:11.7"
+      ],
+      "start": 373.78392299999996,
+      "end": 381.483923,
+      "style": "14",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/72.jpg"
+        }
+      ]
+    },
+    {
+      "id": "73",
+      "row": 79,
+      "part": 2,
+      "local": [
+        "02:11.7",
+        "02:16.5"
+      ],
+      "start": 381.483923,
+      "end": 386.28392299999996,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "Cắt trước: x0,y0,x1,y1 = 0.10, 0.12, 0.98, 1.00.",
+      "shots": [
+        {
+          "image": "images/73.png",
+          "crop": [
+            0.1,
+            0.12,
+            0.98,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "74",
+      "row": 80,
+      "part": 2,
+      "local": [
+        "02:16.5",
+        "02:22.3"
+      ],
+      "start": 386.28392299999996,
+      "end": 392.083923,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "Cắt trước: x0,y0,x1,y1 = 0.11, 0.00, 1.00, 1.00.",
+      "shots": [
+        {
+          "image": "images/74.jpg",
+          "crop": [
+            0.11,
+            0.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "75",
+      "row": 81,
+      "part": 2,
+      "local": [
+        "02:22.3",
+        "02:25.7"
+      ],
+      "start": 392.083923,
+      "end": 395.483923,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "Cắt trước: x0,y0,x1,y1 = 0.10, 0.12, 0.98, 1.00.",
+      "shots": [
+        {
+          "image": "images/75.png",
+          "crop": [
+            0.1,
+            0.12,
+            0.98,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "76",
+      "row": 82,
+      "part": 2,
+      "local": [
+        "02:25.7",
+        "02:32.0"
+      ],
+      "start": 395.483923,
+      "end": 401.78392299999996,
+      "style": "2",
+      "layout": "shots",
+      "text": "NEL RUOLO DI · CARLINA · Tosca D'Aquino",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/76.png"
+        }
+      ],
+      "side": "right"
+    },
+    {
+      "id": "77",
+      "row": 83,
+      "part": 2,
+      "local": [
+        "02:32.0",
+        "02:35.5"
+      ],
+      "start": 401.78392299999996,
+      "end": 405.28392299999996,
+      "style": "8/9",
+      "layout": "shots",
+      "text": "«Piripì!»",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/77.png"
+        }
+      ],
+      "side": "left"
+    },
+    {
+      "id": "78a",
+      "row": 84,
+      "part": 2,
+      "local": [
+        "02:35.5",
+        "02:39.4"
+      ],
+      "start": 405.28392299999996,
+      "end": 409.183923,
+      "style": "4b",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/78a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "78b",
+      "row": 85,
+      "part": 2,
+      "local": [
+        "02:39.4",
+        "02:43.3"
+      ],
+      "start": 409.183923,
+      "end": 413.083923,
+      "style": "4b",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/78b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "79",
+      "row": 86,
+      "part": 2,
+      "local": [
+        "02:43.3",
+        "02:46.1"
+      ],
+      "start": 413.083923,
+      "end": 415.883923,
+      "style": "4c",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/79.jpg"
+        }
+      ]
+    },
+    {
+      "id": "80",
+      "row": 87,
+      "part": 2,
+      "local": [
+        "02:46.1",
+        "02:51.3"
+      ],
+      "start": 415.883923,
+      "end": 421.083923,
+      "style": "4b",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/80.jpg"
+        }
+      ]
+    },
+    {
+      "id": "81",
+      "row": 88,
+      "part": 2,
+      "local": [
+        "02:51.3",
+        "02:54.1"
+      ],
+      "start": 421.083923,
+      "end": 423.883923,
+      "style": "4b",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/81.jpg"
+        }
+      ]
+    },
+    {
+      "id": "82",
+      "row": 89,
+      "part": 2,
+      "local": [
+        "02:54.1",
+        "02:58.8"
+      ],
+      "start": 423.883923,
+      "end": 428.583923,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/82.png"
+        }
+      ]
+    },
+    {
+      "id": "83",
+      "row": 90,
+      "part": 2,
+      "local": [
+        "02:58.8",
+        "03:05.1"
+      ],
+      "start": 428.583923,
+      "end": 434.883923,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/83.jpg"
+        }
+      ]
+    },
+    {
+      "id": "84a",
+      "row": 91,
+      "part": 2,
+      "local": [
+        "03:05.1",
+        "03:08.9"
+      ],
+      "start": 434.883923,
+      "end": 438.683923,
+      "style": "8/9",
+      "layout": "shots",
+      "text": "«Per fare questo lavoro bisogna essere disperati.» — Monica Vitti",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/84a.jpg"
+        }
+      ],
+      "side": "right"
+    },
+    {
+      "id": "84b",
+      "row": 92,
+      "part": 2,
+      "local": [
+        "03:08.9",
+        "03:12.6"
+      ],
+      "start": 438.683923,
+      "end": 442.383923,
+      "style": "4b",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/84b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "85",
+      "row": 93,
+      "part": 2,
+      "local": [
+        "03:12.6",
+        "03:17.2"
+      ],
+      "start": 442.383923,
+      "end": 446.983923,
+      "style": "4c",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/85.avif"
+        }
+      ]
+    },
+    {
+      "id": "86a",
+      "row": 94,
+      "part": 2,
+      "local": [
+        "03:17.2",
+        "03:21.5"
+      ],
+      "start": 446.983923,
+      "end": 451.28392299999996,
+      "style": "4",
+      "layout": "shots",
+      "text": "OGGI · 60 anni",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/86a.avif"
+        }
+      ],
+      "side": "left"
+    },
+    {
+      "id": "86b",
+      "row": 95,
+      "part": 2,
+      "local": [
+        "03:21.5",
+        "03:25.9"
+      ],
+      "start": 451.28392299999996,
+      "end": 455.683923,
+      "style": "4c",
+      "layout": "shots",
+      "text": "",
+      "note": "Cắt trước: x0,y0,x1,y1 = 0.22, 0.05, 0.66, 0.88.",
+      "shots": [
+        {
+          "image": "images/86b.jpg",
+          "crop": [
+            0.22,
+            0.05,
+            0.66,
+            0.88
+          ]
+        }
+      ]
+    },
+    {
+      "id": "87",
+      "row": 96,
+      "part": 2,
+      "local": [
+        "03:25.9",
+        "03:32.2"
+      ],
+      "start": 455.683923,
+      "end": 461.983923,
+      "style": "12",
+      "layout": "note",
+      "text": "Un'intera famiglia cambia città per il sogno di una figlia.",
+      "note": ""
+    },
+    {
+      "id": "88",
+      "row": 97,
+      "part": 2,
+      "local": [
+        "03:32.2",
+        "03:36.0"
+      ],
+      "start": 461.983923,
+      "end": 466.026621,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "Kéo đến hết tiếng của phần.",
+      "shots": [
+        {
+          "image": "images/88.png"
+        }
+      ]
+    },
+    {
+      "id": "89",
+      "row": 98,
+      "part": 3,
+      "local": [
+        "00:00.0",
+        "00:03.8"
+      ],
+      "start": 466.026621,
+      "end": 469.826621,
+      "style": "8/9",
+      "layout": "shots",
+      "text": "«Marcello, come ti permetti di stare nel mio camerino?»",
+      "note": "Không ghi tên người nói.",
+      "shots": [
+        {
+          "image": "images/89.jpg"
+        }
+      ],
+      "side": "right"
+    },
+    {
+      "id": "90",
+      "row": 99,
+      "part": 3,
+      "local": [
+        "00:03.8",
+        "00:09.9"
+      ],
+      "start": 469.826621,
+      "end": 475.92662099999995,
+      "style": "3",
+      "layout": "shots",
+      "text": "Marcello Mastroianni",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/90.jpg"
+        }
+      ]
+    },
+    {
+      "id": "91",
+      "row": 100,
+      "part": 3,
+      "local": [
+        "00:09.9",
+        "00:12.4"
+      ],
+      "start": 475.92662099999995,
+      "end": 478.42662099999995,
+      "style": "4c",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/91.jpg"
+        }
+      ]
+    },
+    {
+      "id": "92",
+      "row": 101,
+      "part": 3,
+      "local": [
+        "00:12.4",
+        "00:16.8"
+      ],
+      "start": 478.42662099999995,
+      "end": 482.826621,
+      "style": "2",
+      "layout": "shots",
+      "text": "NEL RUOLO DI · NALDONE · Alessandro Haber",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/92.png"
+        }
+      ],
+      "side": "left"
+    },
+    {
+      "id": "93",
+      "row": 102,
+      "part": 3,
+      "local": [
+        "00:16.8",
+        "00:23.4"
+      ],
+      "start": 482.826621,
+      "end": 489.42662099999995,
+      "style": "4c",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/93.jpg"
+        }
+      ]
+    },
+    {
+      "id": "94",
+      "row": 103,
+      "part": 3,
+      "local": [
+        "00:23.4",
+        "00:26.1"
+      ],
+      "start": 489.42662099999995,
+      "end": 492.126621,
+      "style": "4b",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/101.jpg"
+        }
+      ]
+    },
+    {
+      "id": "95a",
+      "row": 104,
+      "part": 3,
+      "local": [
+        "00:26.1",
+        "00:30.0"
+      ],
+      "start": 492.126621,
+      "end": 496.026621,
+      "style": "12",
+      "layout": "note",
+      "text": "Novembre 2022",
+      "note": ""
+    },
+    {
+      "id": "95b",
+      "row": 105,
+      "part": 3,
+      "local": [
+        "00:30.0",
+        "00:33.9"
+      ],
+      "start": 496.026621,
+      "end": 499.92662099999995,
+      "style": "4b",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/95b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "96",
+      "row": 106,
+      "part": 3,
+      "local": [
+        "00:33.9",
+        "00:36.3"
+      ],
+      "start": 499.92662099999995,
+      "end": 502.326621,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "Cảnh 96 và 97 một ảnh, giữ liền.",
+      "shots": [
+        {
+          "image": "images/96-97.jpg"
+        }
+      ]
+    },
+    {
+      "id": "97",
+      "row": 107,
+      "part": 3,
+      "local": [
+        "00:36.3",
+        "00:39.4"
+      ],
+      "start": 502.326621,
+      "end": 505.42662099999995,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "Tiếp ảnh cảnh 96, không cắt.",
+      "shots": [
+        {
+          "image": "images/96-97.jpg"
+        }
+      ]
+    },
+    {
+      "id": "98",
+      "row": 108,
+      "part": 3,
+      "local": [
+        "00:39.4",
+        "00:44.8"
+      ],
+      "start": 505.42662099999995,
+      "end": 510.826621,
+      "style": "4c",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/98.jpg"
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "row": 109,
+      "part": 3,
+      "local": [
+        "00:44.8",
+        "00:46.4"
+      ],
+      "start": 510.826621,
+      "end": 512.426621,
+      "style": "4c",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/99.jpg"
+        }
+      ]
+    },
+    {
+      "id": "100",
+      "row": 110,
+      "part": 3,
+      "local": [
+        "00:46.4",
+        "00:52.7"
+      ],
+      "start": 512.426621,
+      "end": 518.726621,
+      "style": "8/9",
+      "layout": "shots",
+      "text": "«In scena mi basta una stampella.» — Alessandro Haber, 2023",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/100.jpg"
+        }
+      ],
+      "side": "right"
+    },
+    {
+      "id": "101",
+      "row": 111,
+      "part": 3,
+      "local": [
+        "00:52.7",
+        "00:55.1"
+      ],
+      "start": 518.726621,
+      "end": 521.126621,
+      "style": "4e",
+      "layout": "shots",
+      "text": "OGGI · 79 anni",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/94.jpg"
+        }
+      ],
+      "side": "left"
+    },
+    {
+      "id": "102a",
+      "row": 112,
+      "part": 3,
+      "local": [
+        "00:55.1",
+        "00:58.9"
+      ],
+      "start": 521.126621,
+      "end": 524.926621,
+      "style": "4c",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/102a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "102b",
+      "row": 113,
+      "part": 3,
+      "local": [
+        "00:58.9",
+        "01:02.7"
+      ],
+      "start": 524.926621,
+      "end": 528.726621,
+      "style": "4b",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/102b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "103",
+      "row": 114,
+      "part": 3,
+      "local": [
+        "01:02.7",
+        "01:06.2"
+      ],
+      "start": 528.726621,
+      "end": 532.226621,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/103.jpg"
+        }
+      ]
+    },
+    {
+      "id": "104",
+      "row": 115,
+      "part": 3,
+      "local": [
+        "01:06.2",
+        "01:14.4"
+      ],
+      "start": 532.226621,
+      "end": 540.426621,
+      "style": "4c",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/104.jpg"
+        }
+      ]
+    },
+    {
+      "id": "105",
+      "row": 116,
+      "part": 3,
+      "local": [
+        "01:14.4",
+        "01:19.6"
+      ],
+      "start": 540.426621,
+      "end": 545.626621,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/105.webp"
+        }
+      ]
+    },
+    {
+      "id": "106",
+      "row": 117,
+      "part": 3,
+      "local": [
+        "01:19.6",
+        "01:25.1"
+      ],
+      "start": 545.626621,
+      "end": 551.126621,
+      "style": "4c",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/106.jpg"
+        }
+      ]
+    },
+    {
+      "id": "107",
+      "row": 118,
+      "part": 3,
+      "local": [
+        "01:25.1",
+        "01:30.2"
+      ],
+      "start": 551.126621,
+      "end": 556.226621,
+      "style": "2",
+      "layout": "shots",
+      "text": "NEL RUOLO DI · PIPPO · Paolo Hendel",
+      "note": "Cắt trước: x0,y0,x1,y1 = 0.22, 0.00, 0.57, 1.00.",
+      "shots": [
+        {
+          "image": "images/107.png",
+          "crop": [
+            0.22,
+            0.0,
+            0.57,
+            1.0
+          ]
+        }
+      ],
+      "side": "right"
+    },
+    {
+      "id": "108",
+      "row": 119,
+      "part": 3,
+      "local": [
+        "01:30.2",
+        "01:34.5"
+      ],
+      "start": 556.226621,
+      "end": 560.526621,
+      "style": "4b",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/108.jpg"
+        }
+      ]
+    },
+    {
+      "id": "109",
+      "row": 120,
+      "part": 3,
+      "local": [
+        "01:34.5",
+        "01:39.2"
+      ],
+      "start": 560.526621,
+      "end": 565.226621,
+      "style": "3",
+      "layout": "shots",
+      "text": "David Riondino",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/109.jpg"
+        }
+      ]
+    },
+    {
+      "id": "110",
+      "row": 121,
+      "part": 3,
+      "local": [
+        "01:39.2",
+        "01:45.5"
+      ],
+      "start": 565.226621,
+      "end": 571.526621,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/110.jpg"
+        }
+      ]
+    },
+    {
+      "id": "111",
+      "row": 122,
+      "part": 3,
+      "local": [
+        "01:45.5",
+        "01:50.3"
+      ],
+      "start": 571.526621,
+      "end": 576.3266209999999,
+      "style": "4b",
+      "layout": "shots",
+      "text": "",
+      "note": "Cắt trước: x0,y0,x1,y1 = 0.12, 0.00, 0.44, 1.00.",
+      "shots": [
+        {
+          "image": "images/111.png",
+          "crop": [
+            0.12,
+            0.0,
+            0.44,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "112",
+      "row": 123,
+      "part": 3,
+      "local": [
+        "01:50.3",
+        "01:53.7"
+      ],
+      "start": 576.3266209999999,
+      "end": 579.726621,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/112.jpg"
+        }
+      ]
+    },
+    {
+      "id": "113",
+      "row": 124,
+      "part": 3,
+      "local": [
+        "01:53.7",
+        "01:59.1"
+      ],
+      "start": 579.726621,
+      "end": 585.126621,
+      "style": "4",
+      "layout": "shots",
+      "text": "OGGI · 74 anni",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/113.jpg"
+        }
+      ],
+      "side": "left"
+    },
+    {
+      "id": "114",
+      "row": 125,
+      "part": 3,
+      "local": [
+        "01:59.1",
+        "02:05.0"
+      ],
+      "start": 585.126621,
+      "end": 591.026621,
+      "style": "3",
+      "layout": "shots",
+      "text": "ISABELLA · Benedetta Mazzini",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/114.png"
+        }
+      ]
+    },
+    {
+      "id": "115a",
+      "row": 126,
+      "part": 3,
+      "local": [
+        "02:05.0",
+        "02:08.5"
+      ],
+      "start": 591.026621,
+      "end": 594.526621,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/115a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "115b",
+      "row": 127,
+      "part": 3,
+      "local": [
+        "02:08.5",
+        "02:12.0"
+      ],
+      "start": 594.526621,
+      "end": 598.026621,
+      "style": "4c",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/115b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "116",
+      "row": 128,
+      "part": 3,
+      "local": [
+        "02:12.0",
+        "02:14.3"
+      ],
+      "start": 598.026621,
+      "end": 600.3266209999999,
+      "style": "3",
+      "layout": "shots",
+      "text": "IL SINDACO · Bruno Santini",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/116.png"
+        }
+      ]
+    },
+    {
+      "id": "117",
+      "row": 129,
+      "part": 3,
+      "local": [
+        "02:14.3",
+        "02:19.3"
+      ],
+      "start": 600.3266209999999,
+      "end": 605.3266209999999,
+      "style": "4b",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/117.jpg"
+        }
+      ]
+    },
+    {
+      "id": "118",
+      "row": 130,
+      "part": 3,
+      "local": [
+        "02:19.3",
+        "02:24.3"
+      ],
+      "start": 605.3266209999999,
+      "end": 610.3266209999999,
+      "style": "8/9",
+      "layout": "shots",
+      "text": "«Che ce l'hai il gratta e vinci te?» — Giuliano Grande",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/118.png"
+        }
+      ],
+      "side": "right"
+    },
+    {
+      "id": "119",
+      "row": 131,
+      "part": 3,
+      "local": [
+        "02:24.3",
+        "02:29.5"
+      ],
+      "start": 610.3266209999999,
+      "end": 615.526621,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/119.png"
+        }
+      ]
+    },
+    {
+      "id": "120",
+      "row": 132,
+      "part": 3,
+      "local": [
+        "02:29.5",
+        "02:33.7"
+      ],
+      "start": 615.526621,
+      "end": 619.726621,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/120.jpg"
+        }
+      ]
+    },
+    {
+      "id": "121",
+      "row": 133,
+      "part": 3,
+      "local": [
+        "02:33.7",
+        "02:38.4"
+      ],
+      "start": 619.726621,
+      "end": 624.426621,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/121.png"
+        }
+      ]
+    },
+    {
+      "id": "122",
+      "row": 134,
+      "part": 3,
+      "local": [
+        "02:38.4",
+        "02:43.7"
+      ],
+      "start": 624.426621,
+      "end": 629.726621,
+      "style": "2",
+      "layout": "shots",
+      "text": "NEL RUOLO DI · PENELOPE · Natalia Estrada",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/122.png"
+        }
+      ],
+      "side": "left"
+    },
+    {
+      "id": "123",
+      "row": 135,
+      "part": 3,
+      "local": [
+        "02:43.7",
+        "02:47.9"
+      ],
+      "start": 629.726621,
+      "end": 633.926621,
+      "style": "4b",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/123.webp"
+        }
+      ]
+    },
+    {
+      "id": "124",
+      "row": 136,
+      "part": 3,
+      "local": [
+        "02:47.9",
+        "02:53.1"
+      ],
+      "start": 633.926621,
+      "end": 639.126621,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "Cắt trước: x0,y0,x1,y1 = 0.20, 0.16, 0.84, 0.80.",
+      "shots": [
+        {
+          "image": "images/124.jpeg",
+          "crop": [
+            0.2,
+            0.16,
+            0.84,
+            0.8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "125",
+      "row": 137,
+      "part": 3,
+      "local": [
+        "02:53.1",
+        "02:56.3"
+      ],
+      "start": 639.126621,
+      "end": 642.3266209999999,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/125.jpg"
+        }
+      ]
+    },
+    {
+      "id": "126",
+      "row": 138,
+      "part": 3,
+      "local": [
+        "02:56.3",
+        "03:01.3"
+      ],
+      "start": 642.3266209999999,
+      "end": 647.3266209999999,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/126.jpg"
+        }
+      ]
+    },
+    {
+      "id": "127",
+      "row": 139,
+      "part": 3,
+      "local": [
+        "03:01.3",
+        "03:06.0"
+      ],
+      "start": 647.3266209999999,
+      "end": 652.026621,
+      "style": "4b",
+      "layout": "shots",
+      "text": "",
+      "note": "Cắt trước: x0,y0,x1,y1 = 0.00, 0.00, 1.00, 0.88.",
+      "shots": [
+        {
+          "image": "images/127.jpg",
+          "crop": [
+            0.0,
+            0.0,
+            1.0,
+            0.88
+          ]
+        }
+      ]
+    },
+    {
+      "id": "128",
+      "row": 140,
+      "part": 3,
+      "local": [
+        "03:06.0",
+        "03:12.2"
+      ],
+      "start": 652.026621,
+      "end": 658.226621,
+      "style": "3",
+      "layout": "shots",
+      "text": "Claudio Lippi",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/128.jpg"
+        }
+      ]
+    },
+    {
+      "id": "129a",
+      "row": 141,
+      "part": 3,
+      "local": [
+        "03:12.2",
+        "03:15.6"
+      ],
+      "start": 658.226621,
+      "end": 661.626621,
+      "style": "4c",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/129a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "129b",
+      "row": 142,
+      "part": 3,
+      "local": [
+        "03:15.6",
+        "03:19.1"
+      ],
+      "start": 661.626621,
+      "end": 665.126621,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/129b.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "130",
+      "row": 143,
+      "part": 3,
+      "local": [
+        "03:19.1",
+        "03:25.2"
+      ],
+      "start": 665.126621,
+      "end": 671.226621,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/130.jpg"
+        }
+      ]
+    },
+    {
+      "id": "131",
+      "row": 144,
+      "part": 3,
+      "local": [
+        "03:25.2",
+        "03:27.9"
+      ],
+      "start": 671.226621,
+      "end": 673.926621,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/131.jpg"
+        }
+      ]
+    },
+    {
+      "id": "132",
+      "row": 145,
+      "part": 3,
+      "local": [
+        "03:27.9",
+        "03:34.4"
+      ],
+      "start": 673.926621,
+      "end": 680.426621,
+      "style": "8/9",
+      "layout": "shots",
+      "text": "«…più mi veniva voglia di tornare in sella.» — Natalia Estrada",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/132.jpg"
+        }
+      ],
+      "side": "right"
+    },
+    {
+      "id": "133",
+      "row": 146,
+      "part": 3,
+      "local": [
+        "03:34.4",
+        "03:37.3"
+      ],
+      "start": 680.426621,
+      "end": 683.3266209999999,
+      "style": "4",
+      "layout": "shots",
+      "text": "",
+      "note": "Cảnh 133 và 134 một ảnh, giữ liền, cùng vị trí. Cột chữ để trống.",
+      "shots": [
+        {
+          "image": "images/133-134.jpg"
+        }
+      ],
+      "side": "left"
+    },
+    {
+      "id": "134",
+      "row": 147,
+      "part": 3,
+      "local": [
+        "03:37.3",
+        "03:39.6"
+      ],
+      "start": 683.3266209999999,
+      "end": 685.626621,
+      "style": "4",
+      "layout": "shots",
+      "text": "OGGI · 54 anni",
+      "note": "Tiếp ảnh cảnh 133, không cắt. Chữ hiện ở đầu cảnh 134.",
+      "shots": [
+        {
+          "image": "images/133-134.jpg"
+        }
+      ],
+      "side": "left"
+    },
+    {
+      "id": "135",
+      "row": 148,
+      "part": 3,
+      "local": [
+        "03:39.6",
+        "03:44.5"
+      ],
+      "start": 685.626621,
+      "end": 690.526621,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/135.avif"
+        }
+      ]
+    },
+    {
+      "id": "136",
+      "row": 149,
+      "part": 3,
+      "local": [
+        "03:44.5",
+        "03:49.9"
+      ],
+      "start": 690.526621,
+      "end": 695.926621,
+      "style": "4b",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/136.jpg"
+        }
+      ]
+    },
+    {
+      "id": "137",
+      "row": 150,
+      "part": 3,
+      "local": [
+        "03:49.9",
+        "03:53.9"
+      ],
+      "start": 695.926621,
+      "end": 699.926621,
+      "style": "4b",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/137.webp"
+        }
+      ]
+    },
+    {
+      "id": "138a",
+      "row": 151,
+      "part": 3,
+      "local": [
+        "03:53.9",
+        "03:57.5"
+      ],
+      "start": 699.926621,
+      "end": 703.526621,
+      "style": "4",
+      "layout": "shots",
+      "text": "PENELOPE e SELVAGGIA",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/138a.jpg"
+        }
+      ],
+      "side": "right"
+    },
+    {
+      "id": "138b",
+      "row": 152,
+      "part": 3,
+      "local": [
+        "03:57.5",
+        "04:01.1"
+      ],
+      "start": 703.526621,
+      "end": 707.126621,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/138b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "139",
+      "row": 153,
+      "part": 3,
+      "local": [
+        "04:01.1",
+        "04:07.1"
+      ],
+      "start": 707.126621,
+      "end": 713.126621,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/139.jpg"
+        }
+      ]
+    },
+    {
+      "id": "140",
+      "row": 154,
+      "part": 3,
+      "local": [
+        "04:07.1",
+        "04:10.3"
+      ],
+      "start": 713.126621,
+      "end": 716.3266209999999,
+      "style": "8/9",
+      "layout": "shots",
+      "text": "«Gracias por todo, Leo.»",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/140.jpg"
+        }
+      ],
+      "side": "left"
+    },
+    {
+      "id": "141",
+      "row": 155,
+      "part": 3,
+      "local": [
+        "04:10.3",
+        "04:12.7"
+      ],
+      "start": 716.3266209999999,
+      "end": 718.726621,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/141.jpg"
+        }
+      ]
+    },
+    {
+      "id": "142",
+      "row": 156,
+      "part": 3,
+      "local": [
+        "04:12.7",
+        "04:14.9"
+      ],
+      "start": 718.726621,
+      "end": 720.9827889999999,
+      "style": "14",
+      "layout": "shots",
+      "text": "",
+      "note": "Kéo đến hết tiếng của phần.",
+      "shots": [
+        {
+          "image": "images/142.jpg"
+        }
+      ]
+    },
+    {
+      "id": "143",
+      "row": 157,
+      "part": 4,
+      "local": [
+        "00:00.0",
+        "00:05.8"
+      ],
+      "start": 720.9827889999999,
+      "end": 726.7827889999999,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/143.png"
+        }
+      ]
+    },
+    {
+      "id": "144",
+      "row": 158,
+      "part": 4,
+      "local": [
+        "00:05.8",
+        "00:11.7"
+      ],
+      "start": 726.7827889999999,
+      "end": 732.682789,
+      "style": "2",
+      "layout": "shots",
+      "text": "NEL RUOLO DI · LEVANTE · Leonardo Pieraccioni",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/144.png"
+        }
+      ],
+      "side": "right"
+    },
+    {
+      "id": "145",
+      "row": 159,
+      "part": 4,
+      "local": [
+        "00:11.7",
+        "00:17.3"
+      ],
+      "start": 732.682789,
+      "end": 738.2827889999999,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/145.png"
+        }
+      ]
+    },
+    {
+      "id": "146",
+      "row": 160,
+      "part": 4,
+      "local": [
+        "00:17.3",
+        "00:20.0"
+      ],
+      "start": 738.2827889999999,
+      "end": 740.9827889999999,
+      "style": "4c",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/146.png"
+        }
+      ]
+    },
+    {
+      "id": "147",
+      "row": 161,
+      "part": 4,
+      "local": [
+        "00:20.0",
+        "00:23.4"
+      ],
+      "start": 740.9827889999999,
+      "end": 744.3827889999999,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/147.png"
+        }
+      ]
+    },
+    {
+      "id": "148",
+      "row": 162,
+      "part": 4,
+      "local": [
+        "00:23.4",
+        "00:26.3"
+      ],
+      "start": 744.3827889999999,
+      "end": 747.2827889999999,
+      "style": "10",
+      "layout": "counter",
+      "text": "Oltre 50 MILIARDI di lire",
+      "note": "Số 50 đếm lên khoảng 1 giây rồi đứng yên.",
+      "target": 50,
+      "label": "Oltre 50 MILIARDI di lire"
+    },
+    {
+      "id": "149",
+      "row": 163,
+      "part": 4,
+      "local": [
+        "00:26.3",
+        "00:31.7"
+      ],
+      "start": 747.2827889999999,
+      "end": 752.682789,
+      "style": "8/9",
+      "layout": "shots",
+      "text": "«Sono stato davvero io a farlo o è stato un caso?»",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/149.png"
+        }
+      ],
+      "side": "left"
+    },
+    {
+      "id": "150a",
+      "row": 164,
+      "part": 4,
+      "local": [
+        "00:31.7",
+        "00:36.3"
+      ],
+      "start": 752.682789,
+      "end": 757.2827889999999,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/150a.png"
+        }
+      ]
+    },
+    {
+      "id": "150b",
+      "row": 165,
+      "part": 4,
+      "local": [
+        "00:36.3",
+        "00:41.0"
+      ],
+      "start": 757.2827889999999,
+      "end": 761.9827889999999,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/150b.png"
+        }
+      ]
+    },
+    {
+      "id": "151",
+      "row": 166,
+      "part": 4,
+      "local": [
+        "00:41.0",
+        "00:42.9"
+      ],
+      "start": 761.9827889999999,
+      "end": 763.8827889999999,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "Cắt trước: x0,y0,x1,y1 = 0.20, 0.04, 0.86, 0.60.",
+      "shots": [
+        {
+          "image": "images/151.webp",
+          "crop": [
+            0.2,
+            0.04,
+            0.86,
+            0.6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "152",
+      "row": 167,
+      "part": 4,
+      "local": [
+        "00:42.9",
+        "00:48.9"
+      ],
+      "start": 763.8827889999999,
+      "end": 769.8827889999999,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "Cắt trước: x0,y0,x1,y1 = 0.25, 0.03, 0.91, 0.69.",
+      "shots": [
+        {
+          "image": "images/152.jpg",
+          "crop": [
+            0.25,
+            0.03,
+            0.91,
+            0.69
+          ]
+        }
+      ]
+    },
+    {
+      "id": "153",
+      "row": 168,
+      "part": 4,
+      "local": [
+        "00:48.9",
+        "00:50.7"
+      ],
+      "start": 769.8827889999999,
+      "end": 771.682789,
+      "style": "4e",
+      "layout": "shots",
+      "text": "OGGI · 61 anni",
+      "note": "Cắt trước: x0,y0,x1,y1 = 0.20, 0.00, 0.90, 1.00.",
+      "shots": [
+        {
+          "image": "images/153.jpg",
+          "crop": [
+            0.2,
+            0.0,
+            0.9,
+            1.0
+          ]
+        }
+      ],
+      "side": "right"
+    },
+    {
+      "id": "154",
+      "row": 169,
+      "part": 4,
+      "local": [
+        "00:50.7",
+        "01:00.0"
+      ],
+      "start": 771.682789,
+      "end": 780.9827889999999,
+      "style": "14",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/154.jpg"
+        }
+      ]
+    },
+    {
+      "id": "155",
+      "row": 170,
+      "part": 4,
+      "local": [
+        "01:00.0",
+        "01:04.5"
+      ],
+      "start": 780.9827889999999,
+      "end": 785.4827889999999,
+      "style": "12",
+      "layout": "note",
+      "text": "Ci sono storie che restano intere proprio perché nessuno prova a ripeterle.",
+      "note": ""
+    },
+    {
+      "id": "156",
+      "row": 171,
+      "part": 4,
+      "local": [
+        "01:04.5",
+        "01:08.1"
+      ],
+      "start": 785.4827889999999,
+      "end": 789.0827889999999,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/156.png"
+        }
+      ]
+    },
+    {
+      "id": "157",
+      "row": 172,
+      "part": 4,
+      "local": [
+        "01:08.1",
+        "01:12.5"
+      ],
+      "start": 789.0827889999999,
+      "end": 793.4827889999999,
+      "style": "4e",
+      "layout": "shots",
+      "text": "Valeria Mazza",
+      "note": "Cắt trước: x0,y0,x1,y1 = 0.12, 0.03, 0.68, 0.33.",
+      "shots": [
+        {
+          "image": "images/157.jpg",
+          "crop": [
+            0.12,
+            0.03,
+            0.68,
+            0.33
+          ]
+        }
+      ],
+      "side": "left"
+    },
+    {
+      "id": "158",
+      "row": 173,
+      "part": 4,
+      "local": [
+        "01:12.5",
+        "01:16.9"
+      ],
+      "start": 793.4827889999999,
+      "end": 797.8827889999999,
+      "style": "4",
+      "layout": "shots",
+      "text": "Inés Sastre",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/158.jpg"
+        }
+      ],
+      "side": "right"
+    },
+    {
+      "id": "159",
+      "row": 174,
+      "part": 4,
+      "local": [
+        "01:16.9",
+        "01:22.2"
+      ],
+      "start": 797.8827889999999,
+      "end": 803.182789,
+      "style": "4b",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/159.jpg"
+        }
+      ]
+    },
+    {
+      "id": "160",
+      "row": 175,
+      "part": 4,
+      "local": [
+        "01:22.2",
+        "01:26.1"
+      ],
+      "start": 803.182789,
+      "end": 807.0827889999999,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/160.png"
+        }
+      ]
+    },
+    {
+      "id": "161",
+      "row": 176,
+      "part": 4,
+      "local": [
+        "01:26.1",
+        "01:30.3"
+      ],
+      "start": 807.0827889999999,
+      "end": 811.2827889999999,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/161.png"
+        }
+      ]
+    },
+    {
+      "id": "162",
+      "row": 177,
+      "part": 4,
+      "local": [
+        "01:30.3",
+        "01:33.6"
+      ],
+      "start": 811.2827889999999,
+      "end": 814.5827889999999,
+      "style": "8/9",
+      "layout": "shots",
+      "text": "«Ero una semplice modella di appena 19 anni.»",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/162.png"
+        }
+      ],
+      "side": "left"
+    },
+    {
+      "id": "163",
+      "row": 178,
+      "part": 4,
+      "local": [
+        "01:33.6",
+        "01:37.8"
+      ],
+      "start": 814.5827889999999,
+      "end": 818.7827889999999,
+      "style": "2",
+      "layout": "shots",
+      "text": "NEL RUOLO DI · CATERINA · Lorena Forteza",
+      "note": "Ảnh nhỏ: trong thẻ vai, đóng khung, phóng tối đa 2,8 lần.",
+      "shots": [
+        {
+          "image": "images/163.jpg"
+        }
+      ],
+      "side": "right"
+    },
+    {
+      "id": "164",
+      "row": 179,
+      "part": 4,
+      "local": [
+        "01:37.8",
+        "01:42.3"
+      ],
+      "start": 818.7827889999999,
+      "end": 823.2827889999999,
+      "style": "15",
+      "layout": "map",
+      "text": "Bogotá · Palma di Maiorca",
+      "note": "Bogotá và Palma di Maiorca."
+    },
+    {
+      "id": "165",
+      "row": 180,
+      "part": 4,
+      "local": [
+        "01:42.3",
+        "01:46.1"
+      ],
+      "start": 823.2827889999999,
+      "end": 827.0827889999999,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "Cảnh 165 và 166 một ảnh, giữ liền.",
+      "shots": [
+        {
+          "image": "images/165-166.png"
+        }
+      ]
+    },
+    {
+      "id": "166",
+      "row": 181,
+      "part": 4,
+      "local": [
+        "01:46.1",
+        "01:48.2"
+      ],
+      "start": 827.0827889999999,
+      "end": 829.182789,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "Tiếp ảnh cảnh 165, không cắt.",
+      "shots": [
+        {
+          "image": "images/165-166.png"
+        }
+      ]
+    },
+    {
+      "id": "167a",
+      "row": 182,
+      "part": 4,
+      "local": [
+        "01:48.2",
+        "01:52.3"
+      ],
+      "start": 829.182789,
+      "end": 833.2827889999999,
+      "style": "4c",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/167a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "167b",
+      "row": 183,
+      "part": 4,
+      "local": [
+        "01:52.3",
+        "01:56.4"
+      ],
+      "start": 833.2827889999999,
+      "end": 837.3827889999999,
+      "style": "4c",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/167b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "168",
+      "row": 184,
+      "part": 4,
+      "local": [
+        "01:56.4",
+        "02:01.6"
+      ],
+      "start": 837.3827889999999,
+      "end": 842.5827889999999,
+      "style": "8/9",
+      "layout": "shots",
+      "text": "«Ricordo tanta, troppa, frenesia.» — Lorena Forteza",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/168.png"
+        }
+      ],
+      "side": "left"
+    },
+    {
+      "id": "169",
+      "row": 185,
+      "part": 4,
+      "local": [
+        "02:01.6",
+        "02:05.8"
+      ],
+      "start": 842.5827889999999,
+      "end": 846.7827889999999,
+      "style": "4b",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/169.webp"
+        }
+      ]
+    },
+    {
+      "id": "170",
+      "row": 186,
+      "part": 4,
+      "local": [
+        "02:05.8",
+        "02:09.3"
+      ],
+      "start": 846.7827889999999,
+      "end": 850.2827889999999,
+      "style": "4",
+      "layout": "shots",
+      "text": "Intervista del 2000",
+      "note": "Cắt trước: x0,y0,x1,y1 = 0.00, 0.00, 0.98, 1.00. Không ghi OGGI.",
+      "shots": [
+        {
+          "image": "images/170.jpg",
+          "crop": [
+            0.0,
+            0.0,
+            0.98,
+            1.0
+          ]
+        }
+      ],
+      "side": "right"
+    },
+    {
+      "id": "171",
+      "row": 187,
+      "part": 4,
+      "local": [
+        "02:09.3",
+        "02:14.5"
+      ],
+      "start": 850.2827889999999,
+      "end": 855.4827889999999,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/171.jpg"
+        }
+      ]
+    },
+    {
+      "id": "172",
+      "row": 188,
+      "part": 4,
+      "local": [
+        "02:14.5",
+        "02:18.1"
+      ],
+      "start": 855.4827889999999,
+      "end": 859.0827889999999,
+      "style": "4c",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/172.jpg"
+        }
+      ]
+    },
+    {
+      "id": "173a",
+      "row": 189,
+      "part": 4,
+      "local": [
+        "02:18.1",
+        "02:22.3"
+      ],
+      "start": 859.0827889999999,
+      "end": 863.2827889999999,
+      "style": "8/9",
+      "layout": "shots",
+      "text": "«Ho seppellito la mia penna.» — Lorena Forteza, 2000",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/173a.jpeg"
+        }
+      ],
+      "side": "left"
+    },
+    {
+      "id": "173b",
+      "row": 190,
+      "part": 4,
+      "local": [
+        "02:22.3",
+        "02:26.5"
+      ],
+      "start": 863.2827889999999,
+      "end": 867.4827889999999,
+      "style": "4b",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/173b.jpg"
+        }
+      ]
+    },
+    {
+      "id": "174",
+      "row": 191,
+      "part": 4,
+      "local": [
+        "02:26.5",
+        "02:31.3"
+      ],
+      "start": 867.4827889999999,
+      "end": 872.2827889999999,
+      "style": "4",
+      "layout": "shots",
+      "text": "Intervista · gennaio 2018",
+      "note": "Phải có chữ gennaio 2018. Không thêm OGGI.",
+      "shots": [
+        {
+          "image": "images/174.jpg"
+        }
+      ],
+      "side": "right"
+    },
+    {
+      "id": "175",
+      "row": 192,
+      "part": 4,
+      "local": [
+        "02:31.3",
+        "02:36.7"
+      ],
+      "start": 872.2827889999999,
+      "end": 877.682789,
+      "style": "4c",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/175.jpg"
+        }
+      ]
+    },
+    {
+      "id": "176",
+      "row": 193,
+      "part": 4,
+      "local": [
+        "02:36.7",
+        "02:40.5"
+      ],
+      "start": 877.682789,
+      "end": 881.4827889999999,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "Cảnh 176 và 177 một ảnh, giữ liền.",
+      "shots": [
+        {
+          "image": "images/176-177.png"
+        }
+      ]
+    },
+    {
+      "id": "177",
+      "row": 194,
+      "part": 4,
+      "local": [
+        "02:40.5",
+        "02:43.8"
+      ],
+      "start": 881.4827889999999,
+      "end": 884.7827889999999,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "Tiếp ảnh cảnh 176, không cắt.",
+      "shots": [
+        {
+          "image": "images/176-177.png"
+        }
+      ]
+    },
+    {
+      "id": "178",
+      "row": 195,
+      "part": 4,
+      "local": [
+        "02:43.8",
+        "02:47.9"
+      ],
+      "start": 884.7827889999999,
+      "end": 888.8827889999999,
+      "style": "8/9",
+      "layout": "shots",
+      "text": "«Il lavoro di attrice, invece, non mi manca.»",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/178.jpg"
+        }
+      ],
+      "side": "left"
+    },
+    {
+      "id": "179",
+      "row": 196,
+      "part": 4,
+      "local": [
+        "02:47.9",
+        "02:52.7"
+      ],
+      "start": 888.8827889999999,
+      "end": 893.682789,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/179.png"
+        }
+      ]
+    },
+    {
+      "id": "180",
+      "row": 197,
+      "part": 4,
+      "local": [
+        "02:52.7",
+        "03:00.9"
+      ],
+      "start": 893.682789,
+      "end": 901.8827889999999,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/180.webp"
+        }
+      ]
+    },
+    {
+      "id": "181",
+      "row": 198,
+      "part": 4,
+      "local": [
+        "03:00.9",
+        "03:06.6"
+      ],
+      "start": 901.8827889999999,
+      "end": 907.5827889999999,
+      "style": "16",
+      "layout": "shots",
+      "text": "Con chi avete visto Il ciclone la prima volta?",
+      "note": "Cắt trước: x0,y0,x1,y1 = 0.00, 0.00, 0.98, 1.00. Cùng ảnh cảnh 31, bản nét hơn 181.jpg. Chữ trong ô đặc ở đáy, trên mặt bàn, không chạm đầu ai.",
+      "shots": [
+        {
+          "image": "images/31.jpg",
+          "crop": [
+            0.0,
+            0.0,
+            0.98,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "182",
+      "row": 199,
+      "part": 4,
+      "local": [
+        "03:06.6",
+        "03:11.4"
+      ],
+      "start": 907.5827889999999,
+      "end": 912.3827889999999,
+      "style": "3",
+      "layout": "shots",
+      "text": "",
+      "note": "Để nguyên ảnh thumbnail, không vẽ nút giả, không phóng.",
+      "shots": [
+        {
+          "image": "images/182.jpg"
+        }
+      ]
+    },
+    {
+      "id": "183",
+      "row": 200,
+      "part": 4,
+      "local": [
+        "03:11.4",
+        "03:17.7"
+      ],
+      "start": 912.3827889999999,
+      "end": 918.682789,
+      "style": "4c",
+      "layout": "shots",
+      "text": "",
+      "note": "Cắt trước: x0,y0,x1,y1 = 0.17, 0.25, 1.00, 0.95.",
+      "shots": [
+        {
+          "image": "images/183.jpg",
+          "crop": [
+            0.17,
+            0.25,
+            1.0,
+            0.95
+          ]
+        }
+      ]
+    },
+    {
+      "id": "184a",
+      "row": 201,
+      "part": 4,
+      "local": [
+        "03:17.7",
+        "03:23.3"
+      ],
+      "start": 918.682789,
+      "end": 924.2827889999999,
+      "style": "4c",
+      "layout": "shots",
+      "text": "",
+      "note": "",
+      "shots": [
+        {
+          "image": "images/184a.jpg"
+        }
+      ]
+    },
+    {
+      "id": "184b",
+      "row": 202,
+      "part": 4,
+      "local": [
+        "03:23.3",
+        "03:28.8"
+      ],
+      "start": 924.2827889999999,
+      "end": 930.1201809999999,
+      "style": "7",
+      "layout": "shots",
+      "text": "«Le ballerine sono ancora lì…»",
+      "note": "Giữ đến hết tiếng của phần 4.",
+      "shots": [
+        {
+          "image": "images/184b.jpg"
+        }
+      ]
+    }
+  ]
+}

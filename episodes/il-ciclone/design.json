@@ -1,0 +1,17 @@
+{
+  "episode": "il-ciclone",
+  "version": 3,
+  "hook": "B",
+  "first_side": "left",
+  "motion_seed": 1996,
+  "crossfade_sec": 0,
+  "caption_default": "solid-bottom-center",
+  "motif": "La riconosci?",
+  "reuse_ok": {
+    "31/142/181": "Theo bảng dựng",
+    "96/97": "Theo bảng dựng",
+    "133/134": "Theo bảng dựng",
+    "165/166": "Theo bảng dựng",
+    "176/177": "Theo bảng dựng"
+  }
+}
