@@ -2,7 +2,7 @@
 
 from pathlib import Path
 import av, cv2, numpy as np, sys, json, math
-from .ciclone_review import render, load, P, background
+from .ciclone_review import render, P
 
 cv2.setNumThreads(1)
 sb = json.load(open(P / "storyboard.json"))
@@ -47,32 +47,20 @@ def frames(s):
                 yield last
         return
     amount = 0.018 if n in ("62", "72", "154", "180") else 0.035
-    img = np.asarray(render(dict(s, reserve=1 + amount) if n in moving else s))
+    spec = dict(s, reserve=1 + amount) if n in moving else s
+    layout = render(spec)
+    img = np.asarray(layout)
     still = yuv(img)
     if n in flash:
         white = yuv(np.full_like(img, 255))
     if n in moving:
-        h, w = img.shape[:2]
-        x = y = 0
-        if n in ("46", "69", "104"):
-            mask = np.any(img != np.asarray(background()), axis=-1)
-            if n == "46":
-                mask[:, 960:] = False
-            if n == "69":
-                mask[:, :960] = False
-            x, y, w, h = cv2.boundingRect(mask.astype("uint8"))
-            if n != "46":
-                x += 14
-                y += 14
-                w -= 28
-                h -= 28
-        src = img[y : y + h, x : x + w]
+        # Transform only the photo, then composite it with the fixed design.
+        x, y, right, bottom = layout.info.get("photo_box", (0, 0, *layout.size))
+        w, h = right - x, bottom - y
+        clean = np.asarray(render(dict(spec, text=""))) if s["text"] else img
+        src = clean[y:bottom, x:right]
+        label = layout.info.get("label_box")
         canvas = img.copy()
-        if n == "62":
-            from .fanta_bocuc import label_box
-
-            _, bw, bh, *_ = label_box(s["text"])
-            src = np.asarray(render(dict(s, text="")))
     for j in range(count):
         if j < 2 and n in flash:
             yield white
@@ -89,16 +77,17 @@ def frames(s):
         t = j / (count - 1)
         z = 1 + amount * t * t * (3 - 2 * t)
         m = np.array([[z, 0, w * 0.5 * (1 - z)], [0, z, 0]])
-        cv2.warpAffine(
+        zoomed = cv2.warpAffine(
             src,
             m,
             (w, h),
-            dst=canvas[y : y + h, x : x + w],
             flags=cv2.INTER_LINEAR,
             borderMode=cv2.BORDER_REPLICATE,
         )
-        if n == "62":
-            canvas[902 : 903 + bh, 72 : 73 + bw] = img[902 : 903 + bh, 72 : 73 + bw]
+        canvas[y:bottom, x:right] = zoomed
+        if label:
+            l, t, r, b = label
+            canvas[t:b, l:r] = img[t:b, l:r]
         yield yuv(canvas)
 
 

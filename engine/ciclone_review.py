@@ -200,7 +200,16 @@ def load(s, at=2):
 
 
 def put(im, p, x, y):
-    im.paste(p, (round(x - p.width / 2), round(y - p.height / 2)))
+    left, top = round(x - p.width / 2), round(y - p.height / 2)
+    im.paste(p, (left, top))
+    if p.info.get("frame_inset"):
+        pad = p.info["frame_inset"]
+        im.info["photo_box"] = (
+            left + pad,
+            top + pad,
+            left + p.width - pad,
+            top + p.height - pad,
+        )
 
 
 def fit(p, w, h, cy=0.34, cx=0.5):
@@ -209,7 +218,10 @@ def fit(p, w, h, cy=0.34, cx=0.5):
 
 def framed(p, w, h, scale=10):
     z = min(w / p.width, h / p.height, scale)
-    return ImageOps.expand(p.resize(tuple(round(d * z) for d in p.size), L), 14, CREAM)
+    pad = 14
+    tile = ImageOps.expand(p.resize(tuple(round(d * z) for d in p.size), L), pad, CREAM)
+    tile.info["frame_inset"] = pad
+    return tile
 
 
 def line(im, x, y, t, z, w, c, limit):
@@ -362,7 +374,9 @@ def render(s, at=2):
                     "168": 0.0,
                     "178": 0.29,
                 }.get(n, 0.5)
-                im.paste(fit(p, pw, 1080, 0, center), (0 if left else 1920 - pw, 0))
+                x = 0 if left else 1920 - pw
+                im.paste(fit(p, pw, 1080, 0, center), (x, 0))
+                im.info["photo_box"] = (x, 0, x + pw, 1080)
             words(im, s, 960 + pw // 2 if left else 960 - pw // 2, 1820 - pw)
         else:
             if (
@@ -398,6 +412,8 @@ def render(s, at=2):
                     line(im, 960, 1020, t, 78, 800, WHITE, 1790)
                 else:
                     B.draw_label(im, t, 72, 902)
+                    _, bw, bh, *_ = B.label_box(t)
+                    im.info["label_box"] = (72, 902, 73 + bw, 903 + bh)
     return im
 
 
