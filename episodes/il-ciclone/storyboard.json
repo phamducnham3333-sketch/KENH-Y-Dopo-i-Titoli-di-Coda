@@ -1194,10 +1194,16 @@
       "style": "4b",
       "layout": "shots",
       "text": "",
-      "note": "",
+      "note": "Cắt trước: x0,y0,x1,y1 = 0.010, 0.010, 0.990, 0.990. ",
       "shots": [
         {
-          "image": "images/51.jpg"
+          "image": "images/51.jpg",
+          "crop": [
+            0.01,
+            0.01,
+            0.99,
+            0.99
+          ]
         }
       ]
     },
@@ -1295,7 +1301,7 @@
       "style": "3",
       "layout": "shots",
       "text": "",
-      "note": "",
+      "note": "Giữ nguyên ảnh sân khấu, không tự cắt viền.",
       "shots": [
         {
           "image": "images/56.jpg"
@@ -1491,7 +1497,7 @@
       "style": "4",
       "layout": "shots",
       "text": "Pieraccioni · Monicelli · Carlo Conti",
-      "note": "",
+      "note": "Ba tên cùng cỡ, Carlo Conti màu vàng.",
       "shots": [
         {
           "image": "images/66.jpg"
@@ -2134,10 +2140,16 @@
       "style": "4c",
       "layout": "shots",
       "text": "",
-      "note": "",
+      "note": "Cắt trước: x0,y0,x1,y1 = 0.040, 0.010, 0.950, 0.985. ",
       "shots": [
         {
-          "image": "images/93.jpg"
+          "image": "images/93.jpg",
+          "crop": [
+            0.04,
+            0.01,
+            0.95,
+            0.985
+          ]
         }
       ]
     },
@@ -2478,10 +2490,16 @@
       "style": "4b",
       "layout": "shots",
       "text": "",
-      "note": "",
+      "note": "Cắt trước: x0,y0,x1,y1 = 0.000, 0.000, 0.985, 0.985. ",
       "shots": [
         {
-          "image": "images/108.jpg"
+          "image": "images/108.jpg",
+          "crop": [
+            0.0,
+            0.0,
+            0.985,
+            0.985
+          ]
         }
       ]
     },
@@ -3082,10 +3100,16 @@
       "style": "3",
       "layout": "shots",
       "text": "",
-      "note": "",
+      "note": "Cắt trước: x0,y0,x1,y1 = 0.000, 0.000, 0.915, 1.000. ",
       "shots": [
         {
-          "image": "images/135.avif"
+          "image": "images/135.avif",
+          "crop": [
+            0.0,
+            0.0,
+            0.915,
+            1.0
+          ]
         }
       ]
     },
@@ -3221,13 +3245,19 @@
       ],
       "start": 716.3266209999999,
       "end": 718.726621,
-      "style": "3",
+      "style": "4c",
       "layout": "shots",
       "text": "",
-      "note": "",
+      "note": "Cắt trước: x0,y0,x1,y1 = 0.360, 0.380, 0.720, 1.000. ",
       "shots": [
         {
-          "image": "images/141.jpg"
+          "image": "images/141.jpg",
+          "crop": [
+            0.36,
+            0.38,
+            0.72,
+            1.0
+          ]
         }
       ]
     },
@@ -3604,10 +3634,16 @@
       "style": "4",
       "layout": "shots",
       "text": "Inés Sastre",
-      "note": "",
+      "note": "Cắt trước: x0,y0,x1,y1 = 0.000, 0.000, 1.000, 0.965. ",
       "shots": [
         {
-          "image": "images/158.jpg"
+          "image": "images/158.jpg",
+          "crop": [
+            0.0,
+            0.0,
+            1.0,
+            0.965
+          ]
         }
       ],
       "side": "right"
@@ -3782,10 +3818,16 @@
       "style": "4c",
       "layout": "shots",
       "text": "",
-      "note": "",
+      "note": "Cắt trước: x0,y0,x1,y1 = 0.000, 0.000, 0.900, 1.000. ",
       "shots": [
         {
-          "image": "images/167a.jpg"
+          "image": "images/167a.jpg",
+          "crop": [
+            0.0,
+            0.0,
+            0.9,
+            1.0
+          ]
         }
       ]
     },

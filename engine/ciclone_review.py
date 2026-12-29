@@ -143,7 +143,9 @@ def load(s, at=2):
     ref = s["shots"][0]
     f = P / ref["image"]
     n = s["id"]
-    if f.suffix == ".mp4":
+    if isinstance(at, Image.Image):
+        f = at
+    elif f.suffix == ".mp4":
         f = io.BytesIO(
             subprocess.check_output(
                 [
@@ -165,7 +167,9 @@ def load(s, at=2):
                 ]
             )
         )
-    p = ImageOps.exif_transpose(Image.open(f)).convert("RGB")
+    p = ImageOps.exif_transpose(
+        f if isinstance(f, Image.Image) else Image.open(f)
+    ).convert("RGB")
     if "crop" in ref:
         p = p.crop(
             tuple(
@@ -179,13 +183,15 @@ def load(s, at=2):
         p = ImageEnhance.Brightness(p).enhance(1.14)
     if n == "1":
         p = ImageOps.crop(p, (124, 0, 124, 0))
-    if n not in ("5", "1", "182"):
+    if n in ("122", "150b"):
+        p = p.point([round(255 * (i / 255) ** 0.76) for i in range(256)] * 3)
+    if n not in ("5", "1", "182", "56"):
         a = np.asarray(p.convert("L"))
         edges = []
         for arr in (a.T, a, a.T[::-1], a[::-1]):
             j = 0
-            for line in arr[: len(arr) // 8]:
-                if line.std() > 9 or 23 < line.mean() < 232:
+            for line in arr[: int(len(arr) * 0.02)]:
+                if line.std() > 3 or 23 < line.mean() < 232:
                     break
                 j += 1
             edges.append(j)
@@ -234,7 +240,18 @@ def words(im, s, x, width):
     k = s["style"]
     if not t:
         return
-    if k == "2":
+    if n == "66":
+        for j, name in enumerate(t.split(" · ")):
+            line(im, x, 420 + j * 150, name, 94, 800, GOLD if j == 2 else CREAM, width)
+    elif n == "28":
+        for j, r in enumerate(t.replace(", ", ",|").split("|")):
+            line(im, x, 510 + j * 125, r, 88, -1, WHITE, width)
+    elif n in ("52", "67", "77"):
+        q, _, name = t.partition(" — ")
+        line(im, x, 540 if name else 590, q, 150, 700, WHITE, width)
+        if name:
+            line(im, x, 675, name, 60, 0, GOLD, width)
+    elif k == "2":
         a, b, c = t.split(" · ")
         line(im, x, 335, a, 52, 0, CREAM, width)
         line(im, x, 500, b, 125, 900, GOLD, width)
@@ -244,7 +261,7 @@ def words(im, s, x, width):
     elif n == "148":
         for y, r, z, c in [
             (270, "Oltre", 98, WHITE),
-            (600, "50", 360, GOLD),
+            (600, str(s.get("count", 50)), 360, GOLD),
             (806, "MILIARDI", 148, WHITE),
             (930, "di lire", 90, CREAM),
         ]:
@@ -273,7 +290,7 @@ def words(im, s, x, width):
         block(im, x, 540, t, 98, 800, WHITE, width)
 
 
-def geo(im):
+def geo(im, phase):
     d = ImageDraw.Draw(im)
 
     def xy(x, y):
@@ -293,6 +310,7 @@ def geo(im):
         )
         for u in np.linspace(0, 1, 121)
     ]
+    path = path[: 1 + round(120 * phase)]
     d.line(path, INK, 16)
     d.line(path, GOLD, 10)
     for (x, y), name in [(a, "Bogotá"), (b, "Palma di Maiorca")]:
@@ -306,19 +324,29 @@ def render(s, at=2):
     k = s["style"]
     t = s["text"]
     if k == "15":
-        geo(im)
+        geo(im, s.get("phase", 1))
     elif not s.get("shots"):
         words(im, s, 960, 1680)
     else:
         p = load(s, at)
         w, h = p.size
-        cap = 3 if n == "184b" else 2.8
+        cap = 3 if n == "184b" else 2.8 / s.get("reserve", 1)
         if "side" in s:
             left = s["side"] == "left"
             pw = min(960, int(w * 1080 / h))
             if k in ["4e", "13"] or n in ["163", "140"] or h * cap < 1080:
                 pw = 960
-                put(im, framed(p, 870, 930, cap), 480 if left else 1440, 540)
+                put(
+                    im,
+                    framed(
+                        p,
+                        752 if n in "5 101 140 153 157 163".split() else 870,
+                        930,
+                        cap,
+                    ),
+                    480 if left else 1440,
+                    540,
+                )
             else:
                 center = {
                     "3": 0,
@@ -352,6 +380,9 @@ def render(s, at=2):
                     p, 1920, 1080, 0 if n in ("115a", "180", "181", "65") else 0.14
                 )
             if n == "1":
+                ImageDraw.Draw(im).rectangle(
+                    (50, 675, 98 + V.metrics("RICONOSCI?", 78, 850)[2], 926), INK
+                )
                 for y, r in [(775, "LA"), (898, "RICONOSCI?")]:
                     z = 78
                     fw = V.metrics(r, z, 850)[2]
